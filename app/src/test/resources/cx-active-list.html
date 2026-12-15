@@ -1,0 +1,2763 @@
+<html lang="zh-cn"><head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+	<meta http-equiv="Cache" content="no-cache">
+	<meta http-equiv="Pragma" content="no-cache">
+    <title>任务列表</title>
+    <script type="text/javascript" src="/widget/service-domain/serviceDomainScript?DB_STRATEGY=RANDOM"></script><script src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/outLinkInterceptor.js?v=1797019200000"></script>
+    <link rel="icon" href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/images/favicon.ico" type="image/x-icon">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/iconmoon/style.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/common.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/pop.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/style.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/student/task/list.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/course.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/ppt/ppt-list2.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/notice/viewer.min.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <link href="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/style/newPictureViewerStyle.css?v=1797019200000" type="text/css" rel="stylesheet">
+    <style>
+        .main{min-width: 1040px;min-height: 700px;background: #FFFFFF;box-shadow: 0 2px 10px 0 rgba(237,238,240,0.50);border-radius: 8px;margin:30px}
+        .popicon img{top:0px}
+        .drawLots{
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+        .iconWx {
+            width: 84px;
+            height: 84px;
+            -webkit-transform: scale(0.5);
+            -moz-transform: scale(0.5);
+            -ms-transform: scale(0.5);
+            -o-transform: scale(0.5);
+            transform: scale(0.5);
+        }
+        /* 视频/音频预览弹窗（对齐 activeList/ppt prepare 样式） */
+        #mediaPreviewMask {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(16, 26, 41, 0.76);
+            z-index: 999999;
+        }
+        #mediaPreviewMask .mediaPreviewPop {
+            display: table;
+            width: 100%;
+            height: 100%;
+        }
+        #mediaPreviewMask .mediaPreviewCon {
+            display: table-cell;
+            vertical-align: middle;
+            text-align: center;
+        }
+        #mediaPreviewMask .mediaPreviewGroupCon {
+            position: relative;
+            margin: 0 auto;
+            min-width: 362px;
+            max-width: 1120px;
+            min-height: 424px;
+            max-height: 830px;
+        }
+        #mediaPreviewMask .mediaPreviewScroll {
+            overflow: hidden;
+        }
+        #mediaPreviewMask .GroupDele {
+            width: 28px;
+            height: 28px;
+            background: url(../../xinfanya/images/quiz/GroupDele.png) no-repeat center/28px;
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            cursor: pointer;
+            z-index: 1;
+        }
+        #mediaPreviewMask .GroupDele:hover {
+            opacity: 0.7;
+        }
+        #viewPageNum{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .icon-signout-en {
+            width: 84px;
+            height: 84px;
+            -webkit-transform: scale(0.5);
+            -moz-transform: scale(0.5);
+            -ms-transform: scale(0.5);
+            -o-transform: scale(0.5);
+            transform: scale(0.5);
+            background: url(../../xinfanya/images/enImage/icons-signout_en.png) no-repeat center center / 84px 84px;
+        }
+        .icon-signout-en-g {
+            width: 84px;
+            height: 84px;
+            -webkit-transform: scale(0.5);
+            -moz-transform: scale(0.5);
+            -ms-transform: scale(0.5);
+            -o-transform: scale(0.5);
+            transform: scale(0.5);
+            background: url(../../xinfanya/images/enImage/icons-signout-g.png) no-repeat center center / 84px 84px;
+        }
+        .icon-signout-en-blue {
+            width: 84px;
+            height: 84px;
+            -webkit-transform: scale(0.5);
+            -moz-transform: scale(0.5);
+            -ms-transform: scale(0.5);
+            -o-transform: scale(0.5);
+            transform: scale(0.5);
+            background: url(../../xinfanya/images/enImage/icons-signout-blue.png) no-repeat center center / 84px 84px;
+        }
+    </style>
+    <style>
+<!--
+[v-cloak]{
+display:none;
+}
+-->
+</style>
+<style>.clearfix:after{content: " ";display: block;height: 0px;clear: both;}</style></head>
+<body style="zoom: 1; background: transparent;">
+
+    <div id="main" class="clear" style="min-width: 1060px;"><div class="main task-list"><div id="stuRenwuListFocus" tabindex="19" aria-label="任务已刷新，请按tab键" role="option" class="element-invisible-hidden"></div> <div class="top-back"><h2 id="classObjName" tabindex="20" title="网络26305网络26306">网络26305网络26306</h2></div> <div id="loadingD" style="position: absolute; top: calc(46% - 10px); left: calc(50% - 50px); display: none;"><img src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/images/common/loading2.gif"></div> <div tabindex="21" class="null-data" style="display: none;">暂无任务</div> <div class="has-content" style=""><div class="filter" style="display: none;"><span class="title">筛选</span> <span class="ipt-radio circl-choosed"><input name="group-radio" type="radio" checked="checked"><i class="icon-radio"></i></span> <div class="operate-list-group fs12 color181E33 lineheight20 inlineBlock"> 全部</div> <span class="ipt-radio circl-choosed"><input name="group-radio" type="radio"><i class="icon-radio"></i></span> <div class="operate-list-group fs12 color181E33 lineheight20 inlineBlock">已完成</div> <span class="ipt-radio circl-choosed"><input name="group-radio" type="radio"><i class="icon-radio"></i></span> <div class="operate-list-group fs12 color181E33 lineheight20 inlineBlock">未完成</div></div> <div class="bottomList"><div tabindex="22" class="status">进行中<span aria-label="8个">（8）</span></div> <ul><!----> <!----> <li taskuserid="5470977" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task1 python环境搭建</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5470978" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task2 基本语法</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5751118" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.ananas.chaoxing.com/star3/origin/1cab2ba06a66b0e77e106c5394bf5723.png" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">综合练习</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5525180" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task8 文件读写</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5525175" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task6 面向对象</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5525173" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task5 函数</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5525141" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task4 数据容器</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li><li taskuserid="5513320" onclick="activeClick(this)" onkeyup="activeRowKeyUp(this)"><div class="right-content"><img src="https://p.cldisk.com/star3/origin/918d88ad179801c9094cb2df26195f13.jpg" alt="" class="tag iconWx"> <p class="overHidden2 fl" style="margin-top: 10px;">task3 分支循环</p> <div class="clearfix"></div></div> <div class="clearfix"></div></li>  </ul> <!----> <ul></ul> <div tabindex="23" class="status">已结束<span aria-label="22个">（22）</span></div> <ul><li tabindex="24" activeid="5000189831415" activestatus="2" activetype="11" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_11_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="选人" class="tag icon-xr-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">选人</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="12月09日 20时29分" class="time">
+                                结束时间：12-09 20:29
+                            </div> <div class="clearfix"></div></li><li tabindex="25" activeid="5000189819654" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261209</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="12月09日 18时15分" class="time">
+                                结束时间：12-09 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="26" activeid="5000189737279" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261209</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="12月09日 13时45分" class="time">
+                                结束时间：12-09 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="27" activeid="5000188751166" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261202</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="12月02日 18时15分" class="time">
+                                结束时间：12-02 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="28" activeid="5000188582729" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261202</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="12月02日 13时45分" class="time">
+                                结束时间：12-02 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="29" activeid="5000183283721" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261125</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月25日 18时15分" class="time">
+                                结束时间：11-25 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="30" activeid="5000183204804" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261125</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月25日 13时45分" class="time">
+                                结束时间：11-25 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="31" activeid="5000182174179" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261118</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月18日 18时15分" class="time">
+                                结束时间：11-18 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="32" activeid="5000182096934" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261118</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月18日 13时45分" class="time">
+                                结束时间：11-18 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="33" activeid="5000181031216" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261111</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月11日 18时15分" class="time">
+                                结束时间：11-11 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="34" activeid="5000180960670" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261111</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月11日 13时45分" class="time">
+                                结束时间：11-11 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="35" activeid="5000179862002" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261104</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月04日 18时15分" class="time">
+                                结束时间：11-04 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="36" activeid="5000179786342" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261104</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月04日 13时45分" class="time">
+                                结束时间：11-04 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="37" activeid="5000179764680" activestatus="2" activetype="11" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_11_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="选人" class="tag icon-xr-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">选人</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月04日 11时38分" class="time">
+                                结束时间：11-04 11:38
+                            </div> <div class="clearfix"></div></li><li tabindex="38" activeid="5000179748187" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">1104上午</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="11月04日 10时50分" class="time">
+                                结束时间：11-04 10:50
+                            </div> <div class="clearfix"></div></li><li tabindex="39" activeid="5000178668367" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261028</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月28日 18时15分" class="time">
+                                结束时间：10-28 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="40" activeid="5000178586427" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261028</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月28日 13时45分" class="time">
+                                结束时间：10-28 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="41" activeid="5000177422827" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261021</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月21日 18时15分" class="time">
+                                结束时间：10-21 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="42" activeid="5000177160198" activestatus="2" activetype="45" content="{&quot;creatorRealName&quot;:&quot;康国胜&quot;,&quot;idCode&quot;:&quot;27C6394655F024B0BFFBF30BA8A56A93&quot;}" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <input type="hidden" class="noticeId" value="1276676510"> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_45_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="通知" class="tag icon-tz-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">《Python程序设计》通知</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月21日 15时57分" class="time">
+                                结束时间：10-21 15:57
+                            </div> <div class="clearfix"></div></li><li tabindex="43" activeid="5000177349769" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261021</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月21日 13时45分" class="time">
+                                结束时间：10-21 13:45
+                            </div> <div class="clearfix"></div></li><li tabindex="44" activeid="5000176167651" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261014</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月14日 18时15分" class="time">
+                                结束时间：10-14 18:15
+                            </div> <div class="clearfix"></div></li><li tabindex="45" activeid="5000176084904" activestatus="2" activetype="2" islook="1" userstatus="1" onclick="activeRowClick(this)" onkeyup="activeRowKeyUp(this)"><!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <!----> <div class="tag icon-tp" style="background-image: url(&quot;https://mobilelearn.chaoxing.com/front/mobile/common/images/newActiveIcon80/active_type_2_gray.png?v=7&quot;); background-size: 84px 84px; background-position: left center;"></div> <div aria-label="签到" class="tag icon-signin-g" style="background-image: url(&quot;../../xinfanya/images/common/icons-act2.png&quot;);"></div> <!----> <div class="right-content"><p class="overHidden2 fl" style="margin-top: 10px;">普通签到20261014</p> <div class="clearfix"></div> <!----></div> <!----> <div aria-label="10月14日 13时45分" class="time">
+                                结束时间：10-14 13:45
+                            </div> <div class="clearfix"></div></li></ul></div></div> <div id="stuRenwuListFocusEnd" tabindex="46" aria-label="已阅读完" role="option" data-read="已阅读完" class="element-invisible-hidden"></div></div> <div id="renwuContent" class="content" style="display: none;"><div class="box-cont"><div class="flex header"><p class="flex box-title">课堂活动 <span>待完成0个</span></p> <p class="more">更多</p></div> <ul class="flex course-list"></ul></div> <iframe src="" frameborder="0" id="renwuIframe" style="width: 100%; height: 100vh;"></iframe></div> <div class="maskDiv popPreview dialog-common stu-doc-preview" style="display: none;"><div class="preview-box"><div class="preview-head"><!----> <!----> <!----> <!----> <span class="file_name"></span> <i class="icon-com popClose popClose-Preview"></i></div> <div class="iframe-box"><iframe id="docPreviewIframe" allowfullscreen="allowfullscreen" width="100%" height="100%" src="" frameborder="0"></iframe></div> <div class="pop-btm"><div class="pop-btm-right"><div class="item-btn doc-preview-report-btn"><img src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/images/ppt/icon-report.png?v=1797019200000" alt="" class="doc-preview-report-icon"> <div class="bubble">举报</div></div> <div class="item-btn"><i class="icon icon-download5"></i> <div class="bubble">下载</div></div> <div class="item-btn"><i class="icon icon-full-screen"></i> <div class="bubble">全屏</div></div></div></div></div></div> <ul id="picCon" style="display: none;"></ul> <div id="mediaPreviewMask"><div class="mediaPreviewPop"><div class="mediaPreviewCon"><div class="mediaPreviewGroupCon"><div id="mediaPreviewClose" class="GroupDele"></div> <div id="mediaPreviewScroll" class="mediaPreviewScroll"></div></div></div></div></div></div>
+
+
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/jquery.min.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/jquery.nicescroll.min.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/axios-0.19.0.min.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/polyfill/babel.min.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/polyfill/polyfill.min.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/vue.js"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/yunpan/popPage/jquery.cookie.js?v=1797019200000"></script>
+
+
+<!-- js文件里的国际化需要的配置文件-->
+<script src="https://mobilelearn-static.chaoxing.com/mobilelearn/js/widget/jquery.i18n.properties.js?v=1797019200000" type="text/javascript"></script>
+<script src="https://mobilelearn-static.chaoxing.com/mobilelearn/js/widget/readproperties.js?v=1797019200000" type="text/javascript"></script>
+
+<!-- 页面国际化配置文件-->
+
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/language/vue-i18n.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/language/classroom-i18n-config.js?v=1797019200000"></script>
+<script type="text/javascript">loadProperties();//js里的国际化需要读取旧泛雅的preoperties文件</script>
+
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/pop.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/poplayout.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/select.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/common.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/viewer-jquery.min.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/version.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/xlPaging.js?v=1797019200000"></script>
+<script type="text/javascript" src="https://mobilelearn-static.chaoxing.com/mobilelearn/xinfanya/js/common/domain.js?v=1797019200000"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+setMainDomain();
+var fid = "1733";
+var courseId = "267565428";
+var classId = "155917502";
+var cpi = "570511780";
+var showNotStartedActive = 0;
+var _loginInfo_ = {"uid":100000001,"fid":1733,"role":"3","dxfid":549,"time":"2026-12-13 13:29:19","vc3":"REDACTED","vc":null,"_rs":1797139759379};
+var puid = _loginInfo_.uid;
+var timetable = 0;
+var isRenwu = 0;
+// ===== 329816 新版主题讨论页（仅该单位）=====
+function getRealFid() {
+    return parseInt($.cookie('fid'), 10) || 0;
+}
+
+function isTopicV3Fid() {
+    return true;
+}
+
+// ===== 184815 单位跳转新版活动列表（学生端），链接参数与本页保持一致 =====
+// 课表嵌套（timetable=1 或 kb. 同域嵌套）不跳转、保持老页面逻辑；其他 iframe（如 mooc2 课程首页）允许跳转
+(function () {
+    try {
+        if (getRealFid() !== 184815) return;
+        var isTimetable = String(timetable) === '1';
+        if (!isTimetable) {
+            try {
+                if (parent.location.href.indexOf('kb.' + document.domain) >= 0) isTimetable = true;
+            } catch (e) {}
+        }
+        if (isTimetable) return;
+        var origin = (typeof ServiceDomain !== 'undefined' && ServiceDomain.mobilelearnDomainWithProtocol)
+            ? ServiceDomain.mobilelearnDomainWithProtocol : window.location.origin;
+        window.location.replace(origin + '/ketangfront/stuActivityList' + window.location.search);
+    } catch (e) {}
+})();
+
+function getDiscussDomainFromData(respData) {
+    var domain = document.domain;
+    var discussDomain = ServiceDomain.groupwebDomainWithProtocol;
+    if (respData && respData.groupwebDomain) {
+        discussDomain = respData.groupwebDomain;
+    }
+    if (domain.indexOf('ecourse.ucas.ac.cn') > -1) {
+        discussDomain = 'http://groupweb.ecourse.ucas.ac.cn';
+    }
+    return discussDomain;
+}
+
+function buildTopicV3DiscussUrl(discussDomain, bbsid, uuid) {
+    return discussDomain + '/course/topic/v3/bbs/' + bbsid + '/' + uuid
+        + '/replysList?courseId=' + courseId + '&classId=' + classId
+        + '&isLearnSilver=0&cpi=' + (cpi || '') + '&knowledgeEnc=';
+}
+
+/** 329816 走 v3；否则学生端旧页（无 showOnScreenShare） */
+function buildStuDiscussUrl(discussDomain, respData, topicId) {
+    if (isTopicV3Fid() && respData && respData.uuid) {
+        var bbsid = respData.bbsid;
+        if (!bbsid && topicId) {
+            $.ajax({
+                url: "" + '/v2/apis/group/getBbsAndTopicUUID',
+                dataType: 'json',
+                async: false,
+                data: { topicId: topicId, courseId: courseId },
+                success: function (res) {
+                    if (res.result == 1 && res.data && res.data.bbsUuid) {
+                        bbsid = res.data.bbsUuid;
+                    }
+                }
+            });
+        }
+        if (bbsid) {
+            return buildTopicV3DiscussUrl(discussDomain, bbsid, respData.uuid);
+        }
+    }
+    return discussDomain + '/course/topicDiscuss/info?uuid=' + respData.uuid
+        + '&activeId=' + respData.activeId + '&startTime=' + respData.startTime
+        + '&timeLong=' + respData.timeLong
+        + '&activeStatus=' + respData.activeStatus + '&courseId=' + courseId;
+}
+var readingDuration=""
+var from = ""
+var ext=""
+var i18n = ClassroomI18n.create();
+var initTabIndex=0;
+var app = new Vue({
+	el: '#main',
+    i18n:i18n,
+	data: {
+		classObj: {},	//班级详情
+		activeList: [],
+		activeList1: [],
+		activeList2: [],
+		activeList0: [],
+        activeList3: [],
+        activeList4: [],
+        activeList5: [],
+		timetable: timetable,
+		topicIconUrl: '',
+		workIconUrl: '',
+        panelLogoWord: "https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/activeword.png",
+        panelLogoPDF: "https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/activepdf.png",
+        panelLogoPPT:"https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/widget/courseware/clientChildActive/pptx.png",
+        panelLogoWordEnd: "https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/activewordend.png",
+        panelLogoPDFEnd: "https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/activepdfend.png",
+        panelLogoPPTEnd:"https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn"+"/images/activepptend.png",
+        staticResourceDomainWithProtocol: "https:\/\/mobilelearn-static.chaoxing.com\/mobilelearn",
+        isIsoUnit:0,//是否是镜像课程
+        activeList1Ids:'',
+        renwuStatus:-1,
+        // 文档附件预览弹窗
+        showDocPreview: false,
+        docPreviewUrl: '',
+        docPreviewTitle: '',
+        docPreviewFileType: '',
+        docPreviewObjectId: '',
+        docPreviewResid: '',
+        docPreviewItem: null,
+        docPreviewInformation: null,
+	},
+	mounted: function() {
+		if(!fid||!courseId||!classId){
+            //参数缺失
+            $.toast({type:"failure",content:$.i18n.prop("language.parameters")});
+			return;
+		}
+		if(!_loginInfo_){
+            //请登录后再试
+            $.toast({type:"failure",content:$.i18n.prop("language.logIn")});
+			return;
+		}
+		this.loadClassInfo();
+		//console.log("loadActiveList");
+		this.loadActiveList();
+        this.getIsIsoUnit();
+		try{
+			if(parent.location.href.indexOf("kb."+document.domain)>=0){
+				//课表嵌套页面
+				this.timetable=1;
+			}
+		}catch(expp){}
+
+		if(this.timetable==1){
+			this.getTopicAndWorkUrl();
+		}
+	},
+	computed:{
+    	curTabIndex:function(){
+    		return function(){
+                initTabIndex+=1;
+        		return initTabIndex;
+    		}
+    	},
+        filteredActiveList() {
+            return this.activeList5.slice(0, 10); // 截取前10个元素
+        }
+    },
+	methods: {
+	getResourceLogo: function(active){
+		var resLogo = active.logo;
+		try {
+			var contentData = active.content;
+			if (typeof contentData == 'string') {
+				contentData = JSON.parse(contentData);
+			}
+			var resourseType = contentData.resourceType;
+			var baseUrl = ServiceDomain.mobilelearnDomainWithProtocol;
+			if (resourseType == '1001') {
+				resLogo = baseUrl + '/images/activeppt';
+			} else if (resourseType == '1002') {
+				resLogo = baseUrl + '/images/activeword';
+			} else if (resourseType == '1006') {
+				resLogo = baseUrl + '/images/activepdf';
+			} else if (resourseType == '1007') {
+				resLogo = baseUrl + '/images/activeexcel';
+			} else if (resourseType == '1008') {
+				resLogo = baseUrl + '/images/activetxt';
+			} else if (resourseType == '1004') {
+				resLogo = baseUrl + '/images/activevideo';
+			} else if (resourseType == '1005') {
+				resLogo = baseUrl + '/images/activeaudio';
+			}
+            if(resourseType == '1001' || resourseType == '1002' || resourseType == '1006' || resourseType == '1007' || resourseType == '1008'||
+                resourseType == '1004' || resourseType == '1005'
+            ){
+                if(active.status == 2){
+                    resLogo+="end.png"
+                }else {
+                    resLogo+=".png"
+                }
+            }
+		} catch(e) {}
+		return resLogo;
+	},
+		//加载班级信息
+		loadClassInfo: function(){
+			var _this=this;
+			axios.get(""+'/v2/apis/class/getClassDetail',{
+					params: {
+				  		fid : fid,
+				  		courseId : courseId,
+				  		classId : classId
+					}
+			  	})
+			  	.then(function(response){
+			  		console.log(response);
+			  		if(response.data.result==1){
+			  			_this.classObj=response.data.data;
+			  		}else{
+			  			$.toast({type:"failure",content:response.data.errorMsg});
+			  		}
+			  	}).catch(function (error) { // 请求失败处理
+			  		console.log(error);
+			  		$.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+			  	}
+			);
+		},
+		//加载活动列表
+		loadActiveList: function(){
+			$("#loadingD").show();
+			var _this=this;
+			//console.log("axios.get");
+			//console.log("fid"+fid+",courseId"+courseId+",classId"+classId);
+            $.ajax({
+                url: ""+"/v2/apis/active/student/activelist",
+                type: "GET",
+                async:'false',
+                data: {
+                    "fid":fid,
+                    "courseId":courseId,
+                    "classId":classId,
+                    "showNotStartedActive":showNotStartedActive
+                },
+                cache:false,
+                success:function(data){
+                    //$.loading.end();
+                    $("#loadingD").hide();
+                    //console.log("then");
+                    console.log(data);
+                    if(data.result==1){
+                        $("#loadingD").hide();
+                        axios.get(""+'/v2/apis/active/getData?DB_STRATEGY=DEFAULT',{
+                            params: {
+                                courseId : courseId,
+                                classId : classId
+                            }
+                        }).then(function(response){
+                            console.log(response);
+                            if(response.data.result==1){
+                                if(response.data.data && response.data.data.length>0){
+                                    _this.activeList3=response.data.data;
+                                }
+                                if((!data.data.activeList || data.data.activeList.length==0)){
+                                    if(_this.timetable==1 || (_this.activeList3 && _this.activeList3.length>0)){
+                                        $(".has-content").show();
+                                    }else{
+                                        //判断“暂无数据”是否出现时添加判断activeList4的长度
+                                        if(_this.activeList4 && _this.activeList4.length==0){
+                                            $(".null-data").show();
+                                        }
+                                    }
+                                }else{
+                                    for(j=0;j<data.data.activeList.length;j++){
+                                        var g=data.data.activeList[j];
+                                        _this.activeList.push(g);
+                                        if (!!g.status && g.status == 1) {
+                                            _this.activeList1.push(g);
+                                        } else if(!!g.status && g.status == 2){
+                                            _this.activeList2.push(g);
+                                        } else {
+                                            _this.activeList0.push(g);
+                                        }
+                                    }
+                                    if(_this.activeList1.length>0){
+                                        _this.activeList1Ids=_this.getTop100Ids(_this.activeList1).join(",");
+                                        $.ajax({
+                                            url: ""+"/v2/apis/active/getStatusData?DB_STRATEGY=COURSEID&STRATEGY_PARA=courseId",
+                                            type: "GET",
+                                            async:'false',
+                                            data: {
+                                                "activeIdStatus":_this.activeList1Ids,
+                                                "courseId":courseId,
+                                                "classId":classId,
+                                            },
+                                            cache:false,
+                                            success:function(data3){
+                                                _this.activeList5=data3.data.activeList;
+                                            }})
+                                    }
+                                    _this.$nextTick(function(){
+                                        //该段代码使得没有副标题的活动在所在行能够垂直居中
+                                        $(".bottomList ul li").each(function () {
+                                            var PLHeight = $(this).find(".right-content p.status").height();
+                                            var PHeight = $(this).find(".right-content p:first-child").height();
+                                            if(PLHeight==null){
+                                                var marginTop = (40-PHeight)/2
+                                                $(this).find(".right-content p:first-child").css("margin-top",marginTop+"px");
+                                            }
+                                        });
+                                    });
+                                    $(".has-content").show();
+                                }
+                            }else{
+                                $.toast({type:"failure",content:response.data.errorMsg});
+                            }
+                        })
+                        readingDuration=data.data.readingDuration
+                        if (readingDuration>0){//开关控制是否支持传入参数用于统计阅读时长
+                            ext = data.data.ext
+                            from = data.data.ext._from_
+                        }
+
+                    }else{
+                        $.toast({type:"failure",content:data.errorMsg});
+                    }
+                },
+                error:function () {
+                    $.loading.end();
+                    $("#loadingD").hide();
+                    $.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+                }
+            });
+            //ie不发请求
+			// axios.get(_CP_widget_+'/v2/apis/active/student/activelist',{
+			// 		params: {
+			// 	  		fid : fid,
+			// 	  		courseId : courseId,
+			// 	  		classId : classId
+			// 		}
+			//   	})
+			//   	.then(function(response){
+			//   		//$.loading.end();
+			//   		$("#loadingD").hide();
+            //         console.log("then");
+			//   		console.log(response);
+			//   		if(response.data.result==1){
+			//   			$("#loadingD").hide();
+			//   			if(!response.data.data.activeList || response.data.data.activeList.length==0){
+			//   				if(_this.timetable==1){
+			//   					$(".has-content").show();
+			//   				}else{
+			//   					$(".null-data").show();
+			//   				}
+			//   			}else{
+			//   				//_this.activeList=response.data.data.activeList;
+			//   				for(j=0;j<response.data.data.activeList.length;j++){
+			// 	  				var g=response.data.data.activeList[j];
+			// 	  				_this.activeList.push(g);
+			// 	  				if (!!g.status && g.status == 1) {
+            //                         _this.activeList1.push(g);
+            //                     } else {
+            //                         _this.activeList2.push(g);
+            //                     }
+			// 	  			}
+			//   				_this.$nextTick(function(){
+			//   					//该段代码使得没有副标题的活动在所在行能够垂直居中
+			//   					$(".bottomList ul li").each(function () {
+			//   			            var PLHeight = $(this).find(".right-content p.status").height();
+			//   			            var PHeight = $(this).find(".right-content p:first-child").height();
+			//   			            if(PLHeight==null){
+			//   			                var marginTop = (40-PHeight)/2
+			//   			                $(this).find(".right-content p:first-child").css("margin-top",marginTop+"px");
+			//   			            }
+			//   			        });
+			//   				});
+			//   				$(".has-content").show();
+			//   			}
+			//   		}else{
+			//   			$.toast({type:"failure",content:response.data.errorMsg});
+			//   		}
+			//   	}).catch(function (error) { // 请求失败处理
+			//   		//$.loading.end();
+			//   		$("#loadingD").hide();
+			//   		console.log(error);
+			//   		$.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+			//   	}
+			// );
+		},
+        getAiPracticeList(){
+            var _this=this;
+            var moocAnsDomain = ServiceDomain.moocAnsDomainWithProtocol;
+            var curProtocol=window.location.protocol;
+            var curDomain=window.location.href.split("/")[2];
+            if(isMobilelearnHost(curDomain)){
+                moocAnsDomain = curProtocol+'//'+replaceMobilelearnPrefix(curDomain,'mooc2-ans');
+            }
+            var requestAiPracticeList = function (domain) {
+                $.ajax({
+                    url: domain + '/mooc2-ans/ai-evaluate/v2/answer/activities',
+                    type: "get",
+                    dataType: "json",
+                    crossDomain: true,
+                    xhrFields: {
+                        withCredentials: true
+                    },
+                    data: {
+                        "courseid": courseId,
+                        "clazzid": classId,
+                    },
+                    success: function (json) {
+                        console.log("json=",json);
+                        if(json.status){
+                            console.log("获取AI实践活动成功");
+                            _this.activeList4=json.data;
+                            if(_this.activeList4 && _this.activeList4.length>0){
+                                $(".null-data").hide();
+                                $(".has-content").show();
+                                console.log("_this.activeList4.length大于0，显示AI实践");
+                            }
+
+                        }else{
+                            console.log("获取AI实践活动失败");
+                        }
+                    }
+                });
+            };
+            if(_this.isIsoUnit==1){
+                //镜像单位使用登记的定制域名
+                axios.get(_CP_widget_+'/v2/apis/class/getIosDomainByDomainKey?DB_STRATEGY=RANDOM',{
+                    params: {
+                        fid : fid,
+                        domianKey : "mooc2-ans"
+                    }
+                }).then(function(response){
+                    if(response.data.result==1 && response.data.data){
+                        requestAiPracticeList(response.data.data);
+                    }else{
+                        requestAiPracticeList(moocAnsDomain);
+                    }
+                }).catch(function () {
+                    //镜像域名获取失败时按默认域名兜底
+                    requestAiPracticeList(moocAnsDomain);
+                });
+            }else{
+                requestAiPracticeList(moocAnsDomain);
+            }
+        },
+        getRenWu(){
+            var _this=this;
+            if (fid != 1385 || isRenwu != 0) {
+                return;
+            }
+            //任务引擎域名，镜像单位使用登记的定制域名
+            var taskDomain = ServiceDomain.taskDomainWithProtocol;
+            if(_this.isIsoUnit==1){
+                $.ajax({
+                    url: _CP_widget_+"/v2/apis/class/getIosDomainByDomainKey",
+                    type: "get",
+                    async: false,
+                    data: {"fid": fid, "domianKey": "task", "DB_STRATEGY": "RANDOM"},
+                    success: function (obj) {
+                        if (obj.result === 1) {
+                            if (obj.data) {
+                                taskDomain = obj.data;
+                            }
+                        }
+                    },
+                    error: function () {
+                    }
+                });
+            }
+            $.ajax({
+                url: taskDomain+"/api/v1/taskEngineApi/existTask",
+                type: "get",
+                dataType: "json",
+                crossDomain: true,
+                xhrFields: {
+                    withCredentials: true
+                },
+                data: {
+                    "courseId": courseId,
+                    "classId":classId
+                },
+                success: function (json) {
+                    if(json!=null && json.status==0){
+                        _this.renwuStatus=json.status;
+                        if(_this.renwuStatus==0){
+                            $.ajax({
+                                url: taskDomain+"/api/v1/userStudyApi/getMyTaskUrl",
+                                type: "get",
+                                dataType: "json",
+                                crossDomain: true,
+                                xhrFields: {
+                                    withCredentials: true
+                                },
+                                data: {
+                                    "courseId": courseId,
+                                    "moocClassId":classId,
+                                    "from":"moocCourse"
+                                },
+                                success: function (data) {
+                                    if(data!=null && data.data){
+                                        var renwuUrl = data.data;
+                                        $(".task-list").hide();
+                                        $("#renwuContent").show();
+                                        $("#renwuIframe").attr("src",renwuUrl);
+                                    }
+                                },
+                            });
+                        }
+                    }else{
+                        console.log("获取失败");
+                    }
+                }
+            });
+        },
+        activeRenWuClick(){
+            let currentUrl = new URL(window.location.href);
+            currentUrl.searchParams.append('isRenwu', 1);
+            let newUrl = currentUrl.toString();
+            window.open(newUrl);
+        },
+		getTopicAndWorkUrl: function(){
+			var _this=this;
+			axios.get(""+'/v2/apis/class/getTopicAndWorkUrl?DB_STRATEGY=DEFAULT',{
+					params: {
+						fid : fid,
+						courseId: courseId,
+						classId: classId,
+						cpi: cpi
+					}
+			  	})
+			  	.then(function(response){
+			  		console.log(response);
+			  		if(response.data.result==1){
+			  			_this.topicIconUrl=response.data.data.topicUrl;
+			  			_this.workIconUrl=response.data.data.workUrl;
+			  		}
+			  	}).catch(function (error) { // 请求失败处理
+			  		console.log(error);
+			  		$.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+			  	}
+			);
+		},
+		//设置已读
+		updateIsLook: function(activeId){
+			var _this=this;
+			axios.get(""+'/ppt/taskAPI/updateIsLook',{
+					params: {
+						activeId : activeId,
+						uid: puid
+					}
+			  	})
+			  	.then(function(response){
+			  		//$.loading.end();
+			  		console.log(response);
+			  		if(response.data.status!=1){
+			  			//$.toast({type:"failure",content:"设置已读失败"});
+			  			console.log("设置已读失败");
+			  		}else{
+			  			console.log("设置已读成功");
+			  			//$(dom).find(".tag .redtips").remove();
+			  			var active=_this.getActiveFromActiveList(activeId);
+			  			if(active!=null){
+			  				active.isLook=1;
+			  			}
+			  		}
+			  	}).catch(function (error) { // 请求失败处理
+			  		console.log(error);
+			  		$.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+			  	}
+			);
+		},
+		//从数组中找到指定活动对应的vue元素，以便做出改变
+		getActiveFromActiveList: function(activeId){
+			var _this=this;
+			for(j=0;j<_this.activeList.length;j++){
+  				var active=_this.activeList[j];
+  				if(active.id==activeId){
+  					return active;
+  				}
+  			}
+			return null;
+		},
+        timeFormate: function (status,startTime,endTime) {//时间毫秒数转换为时间格式
+            var date = new Date(startTime);
+            if (status==1){
+                if(!startTime||startTime==""){
+                    return "";
+                }
+                date = new Date(startTime);
+            }else{
+                if(!endTime||endTime==""){
+                    return "";
+                }
+                date = new Date(endTime);
+            }
+            var year=date.getFullYear();
+            var currentYear=new Date().getFullYear();
+            if(year==currentYear){
+                //本年的不显示年份
+                return dateFormat("MM-dd HH:mm",date);
+            }else{
+                return dateFormat("yyyy-MM-dd HH:mm",date);
+            }
+        },
+        timeFormate2: function (status,startTime,endTime) {//时间毫秒数转换为时间格式
+            var date = new Date(startTime);
+            if (status==1){
+                if(!startTime||startTime==""){
+                    return "";
+                }
+                date = new Date(startTime);
+            }else{
+                if(!endTime||endTime==""){
+                    return "";
+                }
+                date = new Date(endTime);
+            }
+            var year=date.getFullYear();
+            var currentYear=new Date().getFullYear();
+            if(year==currentYear){
+                //本年的不显示年份
+                return dateFormat("MM月dd日 HH时mm分",date);
+            }else{
+                return dateFormat("yyyy年MM月dd日 HH时mm分",date);
+            }
+        },
+        //获取是否是镜像课程
+        getIsIsoUnit:function(){
+            var _this=this;
+            axios.get(_CP_widget_+'/v2/apis/class/getIsIos?DB_STRATEGY=RANDOM',{
+                params: {
+                    fid : fid,
+                    courseId : courseId
+                }
+            }).then(function(response){
+                console.log(response);
+                if(response.data.result==1){
+                    _this.isIsoUnit=response.data.data;
+                }else{
+                    $.toast({type:"failure",content:response.data.errorMsg});
+                }
+                //获取是否开通任务引擎（依赖isIsoUnit判断镜像单位）
+                _this.getRenWu();
+                _this.getAiPracticeList();
+            }).catch(function (error) { // 请求失败处理
+                    console.log(error);
+                    $.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")}); /*系统繁忙，请稍后再试*/
+                    //镜像判断失败时仍按默认域名获取任务引擎
+                    _this.getRenWu();
+                    _this.getAiPracticeList();
+                }
+            );
+        },
+        getTop100Ids(activeListId) {
+            var top100Ids = activeListId.slice(0, 100).map(item => item.id);
+            return top100Ids;
+        },
+        //获取思政资源的学生打开地址
+        getStuUrl(content){
+            try {
+                // 确保 content 是字符串并且可以解析为 JSON
+                var contentJsonObj = JSON.parse(content);
+
+                // 检查解析后的对象是否包含 teaUrl 属性
+                if (contentJsonObj && typeof contentJsonObj.stuUrl !== 'undefined') {
+                    return contentJsonObj.stuUrl;
+                } else {
+                    console.error("解析的 JSON 对象中未找到 'stuUrl' 属性");
+                    return null; // 或者返回一个默认值
+                }
+            } catch (error) {
+                console.error("解析 JSON 字符串时出错：", error);
+                return null; // 返回 null 表示解析失败
+            }
+        },
+        getActivityStyle(active, locale) {
+            let baseStyles = {};
+            let status = active.status;
+            let activeType = active.activeType;
+            if (locale !== 'en_US' && activeType==56 && active.flagLogo) {
+                baseStyles = {
+                    backgroundSize: '84px 84px',
+                    backgroundPosition: 'left'
+                };
+            }
+            switch(activeType) {
+                case 2: // 签到
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-signin-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-signin_en.png)'
+                        });
+                    }
+
+                case 5: // 主题讨论
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        if (status == 2) {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: 'url(../../xinfanya/images/enImage/icons-zttl-g.png)'
+                            });
+                        } else {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: 'url(../../xinfanya/images/enImage/icons-zttl_en.png)'
+                            });
+                        }
+                    }
+
+                case 4: // 抢答
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-qd-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-quickanswer_en.png)'
+                        });
+                    }
+
+                case 54: // 定时签到
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/common/timerSign2.png)' :
+                                'url(../../xinfanya/images/common/timerSign1.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-timesign1-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-timesign1_en.png)'
+                        });
+                    }
+
+                case 11: // 选人
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-xr-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-selectperon_en.png)'
+                        });
+                    }
+
+                case 14: // 问卷
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-questionnaire-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-questionnaire_en.png)'
+                        });
+                    }
+
+                case 17: // 直播
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-live-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-live_en.png)'
+                        });
+                    }
+
+                case 23: // 评分
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-score-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-score_en.png)'
+                        });
+                    }
+
+                case 34: // 通知
+                case 45: // 课程通知
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-notice-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-notice_en.png)'
+                        });
+                    }
+
+                case 43: // 投票
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-tp-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-tp_en.png)'
+                        });
+                    }
+
+                case 46: // 学生反馈
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/widget/widgetChatGrey.png)' :
+                                'url(../../xinfanya/images/widget/widgetChat.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-wechat-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-wechat_en.png)'
+                        });
+                    }
+
+                case 47: // 计时器
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-jsq-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-jsq_en.png)'
+                        });
+                    }
+
+                case 49: // 白板
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-bb-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-bb_en.png)'
+                        });
+                    }
+                case 50: // 新版主题讨论
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/icons-act2.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-zttl-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-zttl_en.png)'
+                        });
+                    }
+                case 59: // 抽签
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/quickAnswer/decoration-gray.png)' :
+                                'url(../../xinfanya/images/quickAnswer/drawlots.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-drawlots-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-drawlots_en.png)'
+                        });
+                    }
+                case 42 : // 随堂练习
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/quiz/quiz_gray.png)' :
+                                'url(../../xinfanya/images/quiz/quiz.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-quiz-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-quiz_en.png)'
+                        });
+                    }
+                case 35: // 分组任务
+                    if(active.isnorm==1&&active.isSpecialPersonalTask==0){
+                        if (locale !== 'en_US') {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/common/icon-fzrw-g.png)' :
+                                    'url(../../xinfanya/images/common/icons-act2.png)'
+                            });
+                        } else {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/enImage/icons-grouptask-g.png)' :
+                                    'url(../../xinfanya/images/enImage/icons-grouptask_en.png)'
+                            });
+                        }
+                    }else if(active.isnorm==1&&active.isSpecialPersonalTask==1){
+                        if (locale !== 'en_US') {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/renwu/active_type_35_1_gray.png)' :
+                                    'url(../../xinfanya/images/renwu/active_type_35_1.png)'
+                            });
+                        } else {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/enImage/icons-personTask-g.png)' :
+                                    'url(../../xinfanya/images/enImage/icons-personTask_en.png)'
+                            });
+                        }
+                    }else if(active.isnorm==0){
+                        if (locale !== 'en_US') {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/renwu/active_type_35_1_gray.png)' :
+                                    'url(../../xinfanya/images/renwu/active_type_35_1.png)'
+                            });
+                        } else {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/enImage/icons-personTask-g.png)' :
+                                    'url(../../xinfanya/images/enImage/icons-personTask_en.png)'
+                            });
+                        }
+                    }
+                case 56 : // 泛雅课堂
+                    if(active.flagLogo){
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url('+active.logo+')'
+                        });
+                    }else{
+                        if (locale !== 'en_US') {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/common/fykt-g.png)' :
+                                    'url(../../xinfanya/images/common/fykt.png)'
+                            });
+                        } else {
+                            return Object.assign({}, baseStyles, {
+                                backgroundImage: status == 2 ?
+                                    'url(../../xinfanya/images/enImage/fykt-g.png)' :
+                                    'url(../../xinfanya/images/enImage/fykt.png)'
+                            });
+                        }
+                    }
+                case 77 : // AI实践
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: 'url(../../xinfanya/images/common/aiPractice.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-aiPractice-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-aiPractice_en.png)'
+                        });
+                    }
+                case 80: // 抽签
+                    if (locale !== 'en_US') {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/quickAnswer/decoration-gray.png)' :
+                                'url(../../xinfanya/images/quickAnswer/drawlots.png)'
+                        });
+                    } else {
+                        return Object.assign({}, baseStyles, {
+                            backgroundImage: status == 2 ?
+                                'url(../../xinfanya/images/enImage/icons-drawlots-g.png)' :
+                                'url(../../xinfanya/images/enImage/icons-drawlots_en.png)'
+                        });
+                    }
+                default:
+                    return baseStyles;
+            }
+        },
+        getActivityClass(locale) {
+            return locale !== 'en_US' ? '' : 'drawLots';
+        },
+        openStuDocumentPreviewByOptions: function (options) {
+            var _this = this;
+            var objectId = options.objectId;
+            var information = options.information || {};
+            var title = options.title || '';
+            var fileType = options.fileType || '';
+            var activeId = options.activeId || '';
+            if (!objectId) {
+                $.toast({ type: 'failure', content: '文档 objectId 缺失' });
+                return;
+            }
+            if (activeId) {
+                var listExtraInfo = stuFindActiveExtraInfo(activeId);
+                if (listExtraInfo) {
+                    information.extraInfo = information.extraInfo || listExtraInfo;
+                }
+            }
+            if (options.resourceAttachment) {
+                information = stuSanitizeResourceAttachmentInformation(information);
+            }
+            var openWithPreviewUrl = function (previewUrl) {
+                previewUrl = stuEnsureHttpsPreviewUrl(previewUrl);
+                if (!previewUrl
+                    || stuIsInsecurePopupPreviewUrl(previewUrl)
+                    || !stuIsTrustedDirectPreviewUrl(previewUrl)) {
+                    $.toast({ type: 'failure', content: $.i18n.prop('language.theSystemIsBusy') || '文档预览地址获取失败，请稍后重试' });
+                    return;
+                }
+                _this.openDocumentPreviewModal({ name: title, des: information }, previewUrl, fileType, objectId, information);
+            };
+            var resolveAndOpenPreview = function () {
+                if (!options.resourceAttachment) {
+                    var directUrl = stuGetDirectDocPreviewUrlFromInformation(information);
+                    if (directUrl && stuIsTrustedDirectPreviewUrl(directUrl)
+                        && !stuShouldPreferFilePreviewUrlInPopup(directUrl, fileType)) {
+                        openWithPreviewUrl(directUrl);
+                        return;
+                    }
+                    if (options.previewUrl
+                        && !stuIsInsecurePopupPreviewUrl(options.previewUrl)
+                        && stuIsTrustedDirectPreviewUrl(stuEnsureHttpsPreviewUrl(options.previewUrl))
+                        && !stuShouldPreferFilePreviewUrlInPopup(options.previewUrl, fileType)) {
+                        openWithPreviewUrl(options.previewUrl);
+                        return;
+                    }
+                }
+                stuResolveDocPreviewUrlAsync(objectId, information, title, openWithPreviewUrl, fileType, !!options.resourceAttachment);
+            };
+            $.ajax({
+                url: _CP_widget_ + '/widget/CWareDataController/ifFieAvailable',
+                type: 'post',
+                data: { objId: objectId },
+                dataType: 'json',
+                success: function (data) {
+                    if (data.result == 0) {
+                        $.toast({ type: 'failure', content: $.i18n.prop('language.isTranscoding') });
+                        return;
+                    }
+                    resolveAndOpenPreview();
+                },
+                error: function () {
+                    $.toast({ type: 'failure', content: $.i18n.prop('language.theSystemIsBusy') });
+                }
+            });
+        },
+        openDocumentPreviewModal: function (item, previewUrl, fileType, objectId, information) {
+            this.docPreviewItem = item;
+            this.docPreviewTitle = item.name || '';
+            this.docPreviewUrl = previewUrl;
+            this.docPreviewObjectId = objectId || stuGetObjectId(information);
+            this.docPreviewResid = stuGetDocResidFromInfo(information);
+            this.docPreviewInformation = information;
+            this.docPreviewFileType = fileType || stuResolveDocFileType('', information);
+            this.showDocPreview = true;
+            $('body').addClass('popOverflow');
+        },
+        closeDocumentPreview: function () {
+            this.showDocPreview = false;
+            this.docPreviewUrl = '';
+            $('#docPreviewIframe').attr('src', '');
+            $('body').removeClass('popOverflow');
+        },
+        docPreviewFullScreen: function () {
+            var iframe = document.getElementById('docPreviewIframe');
+            if (iframe && iframe.requestFullscreen) {
+                iframe.requestFullscreen();
+            }
+        },
+        docPreviewDownload: function () {
+            var name = this.docPreviewTitle || 'file';
+            if (name.indexOf('.') < 0 && this.docPreviewItem && this.docPreviewItem.des) {
+                var des = this.docPreviewItem.des;
+                if (typeof des === 'string') {
+                    des = eval('(' + des + ')');
+                }
+                if (des.suffix) {
+                    name += '.' + des.suffix;
+                }
+            }
+            var downloadUrl = _CP_widget_ + '/widget/yunpan/proxyDownload?DB_STRATEGY=RANDOM&objectid='
+                + this.docPreviewObjectId + '&name=' + encodeURIComponent(name);
+            location.href = downloadUrl;
+        },
+        docPreviewReport: function () {
+            var _this = this;
+            var postReportForm = function (params) {
+                var reportUrl = ServiceDomain.groupwebDomainWithProtocol + '/pc/report/reportIndex';
+                if (typeof FORM_UTILS !== 'undefined' && FORM_UTILS.post) {
+                    FORM_UTILS.post(reportUrl, params, '_blank');
+                    return;
+                }
+                var script = document.createElement('script');
+                script.src = ServiceDomain.groupwebDomainWithProtocol + '/res/js/common/form.utils.js';
+                script.onload = function () {
+                    FORM_UTILS.post(reportUrl, params, '_blank');
+                };
+                script.onerror = function () {
+                    $.toast({ type: 'failure', content: '举报组件加载失败' });
+                };
+                document.head.appendChild(script);
+            };
+            var buildReportParams = function (fileInfo) {
+                var objectId = _this.docPreviewObjectId;
+                if (!objectId) {
+                    return null;
+                }
+                var info = fileInfo || _this.docPreviewInformation || {};
+                var params = [
+                    { name: 'type', value: 'clouddisk' },
+                    { name: 'sourceIdstr', value: String(objectId) }
+                ];
+                var resid = info.resid || info.residstr || _this.docPreviewResid;
+                if (resid && /^\d+$/.test(String(resid))) {
+                    params.push({ name: 'sourceId', value: String(resid) });
+                }
+                var fileName = _this.docPreviewTitle || info.name || '';
+                var suffix = info.suffix || '';
+                if (!suffix && fileName.indexOf('.') > -1) {
+                    suffix = fileName.split('.').pop().toLowerCase();
+                }
+                var sourceContent = {
+                    url: _this.docPreviewUrl || '',
+                    objectId: objectId,
+                    fileId: info.fileId || objectId,
+                    name: fileName,
+                    isfile: true
+                };
+                if (suffix) {
+                    sourceContent.suffix = suffix;
+                }
+                if (info.crc) {
+                    sourceContent.crc = info.crc;
+                }
+                if (info.size) {
+                    sourceContent.size = info.size;
+                }
+                if (resid) {
+                    sourceContent.resid = String(resid);
+                }
+                if (typeof puid !== 'undefined' && puid) {
+                    sourceContent.puid = puid;
+                }
+                params.push({
+                    name: 'sourceContent',
+                    value: encodeURIComponent(JSON.stringify(sourceContent))
+                });
+                return params;
+            };
+            var openReport = function (fileInfo) {
+                var params = buildReportParams(fileInfo);
+                if (!params) {
+                    $.toast({ type: 'failure', content: '无法举报：缺少文件信息' });
+                    return;
+                }
+                postReportForm(params);
+            };
+            if (!_this.docPreviewObjectId) {
+                $.toast({ type: 'failure', content: '无法举报：缺少文件信息' });
+                return;
+            }
+            var resid = _this.docPreviewResid || stuGetDocResidFromInfo(_this.docPreviewInformation);
+            var info = _this.docPreviewInformation || {};
+            if (resid && info.crc) {
+                openReport(info);
+                return;
+            }
+            $.ajax({
+                url: _CP_widget_ + '/v2/apis/yunpan/getYunpanFileInfo',
+                type: 'get',
+                data: {
+                    objectId: _this.docPreviewObjectId,
+                    uid: puid,
+                    DB_STRATEGY: 'RANDOM'
+                },
+                success: function (res) {
+                    if (res.result === 1 && res.data && res.data.length > 0) {
+                        var fileInfo = res.data[0];
+                        var fetchedResid = fileInfo.residstr || fileInfo.resid || '';
+                        if (fetchedResid) {
+                            _this.docPreviewResid = fetchedResid;
+                        }
+                        openReport(fileInfo);
+                    } else {
+                        openReport(_this.docPreviewInformation);
+                    }
+                },
+                error: function () {
+                    openReport(_this.docPreviewInformation);
+                }
+            });
+        },
+	},
+	filters: {
+		timeFormate: function (status,startTime,endTime) {//时间毫秒数转换为时间格式
+			var date = new Date(startTime);
+			if (status==1){
+				if(!startTime||startTime==""){
+					return "";
+				}
+				date = new Date(startTime);
+			}else{
+				if(!endTime||endTime==""){
+					return "";
+				}
+				date = new Date(endTime);
+			}
+			var year=date.getFullYear();
+			var currentYear=new Date().getFullYear();
+			if(year==currentYear){
+				//本年的不显示年份
+				return dateFormat("MM-dd HH:mm",date);
+			}else{
+				return dateFormat("yyyy-MM-dd HH:mm",date);
+			}
+		},
+        timeFormate2: function (status,startTime,endTime) {//时间毫秒数转换为时间格式
+            var date = new Date(startTime);
+            if (status==1){
+                if(!startTime||startTime==""){
+                    return "";
+                }
+                date = new Date(startTime);
+            }else{
+                if(!endTime||endTime==""){
+                    return "";
+                }
+                date = new Date(endTime);
+            }
+            var year=date.getFullYear();
+            var currentYear=new Date().getFullYear();
+            if(year==currentYear){
+                //本年的不显示年份
+                return dateFormat("MM月dd日 HH时mm分",date);
+            }else{
+                return dateFormat("yyyy年MM月dd日 HH时mm分",date);
+            }
+        },
+		getFileSize :function(obj) {//文件大小转换
+			return setFileSize(obj);
+		}
+	}
+});
+
+function stuGetDocResidFromInfo(information) {
+    if (!information) {
+        return '';
+    }
+    var resid = information.resid || information.residstr || information.resId;
+    if (resid) {
+        return resid;
+    }
+    if (information.content) {
+        var content = information.content;
+        if (typeof content === 'string') {
+            try {
+                content = eval('(' + content + ')');
+            } catch (e) {
+                return '';
+            }
+        }
+        return content.resid || content.residstr || content.resId || '';
+    }
+    return '';
+}
+
+function stuGetObjectId(information) {
+    if (!information) {
+        return '';
+    }
+    var objId = information.fileId;
+    if (typeof objId === 'undefined') {
+        objId = information.objectid;
+    }
+    if (typeof objId === 'undefined') {
+        objId = information.objectId;
+    }
+    if (typeof objId === 'undefined') {
+        objId = information.objectId2;
+    }
+    if (typeof objId === 'undefined') {
+        objId = information.pptObjectId;
+    }
+    if (typeof objId === 'undefined' && information.content) {
+        if (typeof information.content === 'string') {
+            var ziliaoContent = eval('(' + information.content + ')');
+            objId = ziliaoContent.objectId;
+        } else {
+            objId = information.content.objectId;
+        }
+    }
+    return objId;
+}
+
+function stuResolveDocFileType(activeType, information) {
+    if (activeType == '61') {
+        return 'WORD';
+    }
+    if (activeType == '62') {
+        return 'PDF';
+    }
+    if (activeType == '79') {
+        return 'EXCEL';
+    }
+    if (activeType == '51') {
+        return 'PPT';
+    }
+    if (information && information.resourceType) {
+        var resourceType = String(information.resourceType);
+        if (resourceType === '1001') {
+            return 'PPT';
+        }
+        if (resourceType === '1002') {
+            return 'WORD';
+        }
+        if (resourceType === '1006') {
+            return 'PDF';
+        }
+        if (resourceType === '1007') {
+            return 'EXCEL';
+        }
+    }
+    var suffix = (information && (information.suffix || information.name || '')).split('.').pop().toLowerCase();
+    if (['doc', 'docx'].indexOf(suffix) >= 0) {
+        return 'WORD';
+    }
+    if (['pdf'].indexOf(suffix) >= 0) {
+        return 'PDF';
+    }
+    if (['xls', 'xlsx', 'xlt', 'xlsm'].indexOf(suffix) >= 0) {
+        return 'EXCEL';
+    }
+    if (['ppt', 'pptx'].indexOf(suffix) >= 0) {
+        return 'PPT';
+    }
+    return '';
+}
+
+function stuGetDocTitleFromDom(dom) {
+    var title = $(dom).find('.course-detail p, .overHidden2').first().text();
+    return (title || '').trim();
+}
+
+function openStuDocumentPreview(options) {
+    if (typeof app !== 'undefined' && typeof app.openStuDocumentPreviewByOptions === 'function') {
+        app.openStuDocumentPreviewByOptions(options);
+        return;
+    }
+    var url = options.previewUrl || stuBuildDocPreviewUrl(options.objectId, options.information);
+    if (url) {
+        window.open(url);
+    }
+}
+
+function stuFindActiveExtraInfo(activeId) {
+    if (!activeId || typeof app === 'undefined') {
+        return null;
+    }
+    var lists = [app.activeList, app.activeList0, app.activeList1, app.activeList2,
+        app.activeList3, app.activeList4, app.activeList5];
+    for (var i = 0; i < lists.length; i++) {
+        if (!lists[i] || !lists[i].length) {
+            continue;
+        }
+        for (var j = 0; j < lists[i].length; j++) {
+            var item = lists[i][j];
+            if (String(item.id) === String(activeId)) {
+                return item.extraInfo || null;
+            }
+        }
+    }
+    return null;
+}
+
+function openStuDocumentFromDom(dom, activeType) {
+    var content = $(dom).attr('content');
+    if (!content) return;
+    var contentJson = eval('(' + content + ')');
+    var activeId = $(dom).attr('activeId') || $(dom).attr('activeid') || '';
+    var listExtraInfo = stuFindActiveExtraInfo(activeId);
+    if (listExtraInfo) {
+        contentJson.extraInfo = contentJson.extraInfo || listExtraInfo;
+    }
+    openStuDocumentPreview({
+        objectId: contentJson.pptObjectId || stuGetObjectId(contentJson),
+        title: stuGetDocTitleFromDom(dom),
+        fileType: stuResolveDocFileType(activeType, contentJson),
+        information: contentJson,
+        activeId: activeId
+    });
+}
+
+function stuEnsureHttpsPreviewUrl(url) {
+    if (!url || typeof url !== 'string') {
+        return '';
+    }
+    url = url.trim();
+    if (!url) {
+        return '';
+    }
+    if (url.indexOf('//') === 0) {
+        url = window.location.protocol + url;
+    } else if (url.indexOf('/') === 0) {
+        url = window.location.protocol + '//' + window.location.host + url;
+    }
+    if (url.indexOf('http://') === 0) {
+        url = 'https://' + url.substring(7);
+    }
+    return url;
+}
+
+function stuGetDirectDocPreviewUrlFromInformation(information) {
+    if (!information) {
+        return '';
+    }
+    var directUrl = information.url || information.previewUrl;
+    if (!directUrl && information.extraInfo && information.extraInfo.url) {
+        directUrl = information.extraInfo.url;
+    }
+    if (!directUrl && information.content) {
+        var nested = information.content;
+        if (typeof nested === 'string') {
+            try {
+                nested = eval('(' + nested + ')');
+            } catch (e) {
+                nested = null;
+            }
+        }
+        if (nested && nested.url) {
+            directUrl = nested.url;
+        }
+    }
+    return stuEnsureHttpsPreviewUrl(directUrl);
+}
+
+function stuIsInsecurePopupPreviewUrl(url) {
+    if (!url || typeof url !== 'string') {
+        return true;
+    }
+    return url.indexOf('proxyYunPanScreenFile') >= 0 || url.indexOf('http://') === 0;
+}
+
+/** 活动列表本地附件 content 中常带失效预览直链，剥离后改走 getFilePreviewUrl */
+function stuSanitizeResourceAttachmentInformation(information) {
+    information = information || {};
+    var clean = {};
+    var key;
+    for (key in information) {
+        if (Object.prototype.hasOwnProperty.call(information, key)) {
+            clean[key] = information[key];
+        }
+    }
+    delete clean.url;
+    delete clean.previewUrl;
+    if (clean.extraInfo) {
+        clean.extraInfo = $.extend({}, clean.extraInfo);
+        delete clean.extraInfo.url;
+        delete clean.extraInfo.previewUrl;
+    }
+    return clean;
+}
+
+/** 弹窗 iframe 不使用 pan-yz/screen、proxy 或 PPT 的 objectShowPreview 直链 */
+function stuShouldPreferFilePreviewUrlInPopup(url, fileType) {
+    if (!url || typeof url !== 'string') {
+        return false;
+    }
+    var lower = url.toLowerCase();
+    if (fileType === 'PPT' && lower.indexOf('objectshowpreview') >= 0) {
+        return true;
+    }
+    return lower.indexOf('proxyyunpanscreenfile') >= 0
+        || lower.indexOf('pan-yz.chaoxing.com/screen/') >= 0;
+}
+
+function stuIsTrustedDirectPreviewUrl(url) {
+    if (!url || typeof url !== 'string') {
+        return false;
+    }
+    url = url.trim();
+    if (!url || stuIsInsecurePopupPreviewUrl(url)) {
+        return false;
+    }
+    var lower = url.toLowerCase();
+    if (lower.indexOf('objectshowpreview') >= 0) {
+        return lower.indexOf('_token=') >= 0 || lower.indexOf('enc=') >= 0;
+    }
+    if (lower.indexOf('pan-yz.chaoxing.com/preview/') >= 0
+        || lower.indexOf('pan-yz.chaoxing.com/screen/') >= 0) {
+        return lower.indexOf('_token=') >= 0 || lower.indexOf('enc=') >= 0;
+    }
+    return true;
+}
+
+function stuGetDocPreviewFileName(information, title) {
+    information = information || {};
+    var fileName = information.name || information.fileName || '';
+    var suffix = information.suffix || '';
+    if (!fileName && title) {
+        fileName = title;
+    }
+    if (!suffix && fileName.indexOf('.') > -1) {
+        return fileName;
+    }
+    if (suffix && fileName.indexOf('.') < 0) {
+        fileName = fileName ? (fileName + '.' + suffix) : ('file.' + suffix);
+    }
+    return fileName || 'file';
+}
+
+function stuAppendReadingExtToPreviewUrl(url) {
+    if (readingDuration > 0 && ext && url) {
+        url += (url.indexOf('?') > 0 ? '&' : '?') + 'ext=' + encodeURIComponent(JSON.stringify(ext));
+    }
+    return url;
+}
+
+function stuBuildDocPreviewUrl(objId, information) {
+    information = information || {};
+    var url = stuGetDirectDocPreviewUrlFromInformation(information);
+    if (!url) {
+        url = ServiceDomain.mobilelearnDomainWithProtocol
+            + '/widget/yunpan/proxyYunPanScreenFile?DB_STRATEGY=DEFAULT&objectId=' + objId;
+        if (information.fid != null && information.isMirror == 1) {
+            url = ServiceDomain.mobilelearnDomainWithProtocol
+                + '/widget/yunpan/proxyYunPanScreenFile?DB_STRATEGY=DEFAULT&isMirror=1&fid='
+                + information.fid + '&objectId=' + objId;
+        }
+    }
+    return stuAppendReadingExtToPreviewUrl(url);
+}
+
+function stuRequestFilePreviewUrl(objectId, information, title, callback) {
+    var fileName = stuGetDocPreviewFileName(information, title);
+    var previewPuid = (typeof puid !== 'undefined' && puid) ? puid : ($.cookie('_uid') || '');
+    var previewData = {
+        objectId: objectId,
+        fn: fileName,
+        puid: previewPuid,
+        DB_STRATEGY: 'RANDOM'
+    };
+    if (information.fid != null && information.isMirror == 1) {
+        previewData.fid = information.fid;
+        previewData.isMirror = 1;
+    }
+    $.ajax({
+        url: _CP_widget_ + '/v2/apis/yunpan/getFilePreviewUrl',
+        type: 'get',
+        data: previewData,
+        success: function (obj) {
+            if (obj.result === 1 && obj.data) {
+                callback(stuEnsureHttpsPreviewUrl(obj.data));
+                return;
+            }
+            callback('');
+        },
+        error: function () {
+            callback('');
+        }
+    });
+}
+
+function stuResolveDocPreviewUrlAsync(objectId, information, title, callback, fileType, skipDirectUrl) {
+    information = information || {};
+    if (!skipDirectUrl) {
+        var directUrl = stuGetDirectDocPreviewUrlFromInformation(information);
+        if (directUrl && stuIsTrustedDirectPreviewUrl(directUrl)
+            && !stuShouldPreferFilePreviewUrlInPopup(directUrl, fileType)) {
+            callback(directUrl);
+            return;
+        }
+    }
+    stuRequestFilePreviewUrl(objectId, information, title, callback);
+}
+
+function stuOpenDocPreviewOrWindow(options) {
+    openStuDocumentPreview(options);
+}
+
+$(function () {
+    setTimeout(function () {
+        $('#stuRenwuListFocus').focus()
+    }, 10)
+
+    if(timetable==1){
+        $(".task-list").css("margin", "0 30px 30px 30px");
+    }
+    // 图片预览初始化
+    initLookBigImgActive("#picCon");
+    // 图片查看器工具栏按钮事件绑定（使用委托事件，因工具栏 DOM 在 showBigImg 时动态创建）
+    $(document).on('click', '#viewPrev', function() {
+        if (typeof viewer != 'undefined' && viewer) { viewer.prev(); unactiveViewBtn(); }
+    });
+    $(document).on('click', '#viewNext', function() {
+        if (typeof viewer != 'undefined' && viewer) { viewer.next(); unactiveViewBtn(); }
+    });
+    $(document).on('click', '#viewZoomIn', function() {
+        if (typeof viewer != 'undefined' && viewer) viewer.zoom(0.1);
+    });
+    $(document).on('click', '#viewZoomOut', function() {
+        if (typeof viewer != 'undefined' && viewer) viewer.zoom(-0.1);
+    });
+    $(document).on('click', '#viewFlip', function() {
+        if (typeof viewer != 'undefined' && viewer) viewer.rotate(-90);
+    });
+    $(document).on('click', '#viewClose', function() {
+        if (typeof viewer != 'undefined' && viewer) {
+            viewer.hide();
+            $('.viewBtnWrap').fullFadeOut();
+        }
+    });
+    // 媒体预览弹窗关闭（视频/音频）
+    $('#mediaPreviewClose').on('click', function () {
+        $('#mediaPreviewMask').hide();
+        $('#mediaPreviewScroll').empty();
+        $('body').removeClass('popOverflow');
+    });
+    $('#mediaPreviewMask').on('click', function (e) {
+        if ($(e.target).is('#mediaPreviewMask')) {
+            $('#mediaPreviewMask').hide();
+            $('#mediaPreviewScroll').empty();
+            $('body').removeClass('popOverflow');
+        }
+    });
+})
+
+
+function dateFormat(fmt, date) {
+    var ret;
+    var opt = {
+        "yyyy": date.getFullYear().toString(),        // 年
+        "MM": (date.getMonth() + 1).toString(),     // 月
+        "dd": date.getDate().toString(),            // 日
+        "HH": date.getHours().toString(),           // 时
+        "mm": date.getMinutes().toString(),         // 分
+        "ss": date.getSeconds().toString()          // 秒
+        // 有其他格式化字符需求可以继续添加，必须转化成字符串
+    };
+    for (var k in opt) {
+        ret = new RegExp("(" + k + ")").exec(fmt);
+        if (ret) {
+            fmt = fmt.replace(ret[1], (ret[1].length == 1) ? (opt[k]) : (opt[k].padStart(ret[1].length, "0")))
+        };
+    };
+    return fmt;
+}
+
+//打开通知
+function openNotice(noticeId){
+	axios.get(""+'/v2/apis/notice/getUuid',{
+			params: {
+				noticeId : noticeId
+			}
+	  	})
+	  	.then(function(response){
+	  		//$.loading.end();
+	  		console.log(response);
+	  		if(response.data.result==1){
+                var domain = document.domain;
+                //var noticeDomain = 'https://notice.chaoxing.com'
+                //if (domain.indexOf('ecourse.ucas.ac.cn') > -1) {
+                //    noticeDomain = 'http://notice.ecourse.ucas.ac.cn'
+                //}
+                var url = "//"+ ServiceDomain.noticeDomain + "/pc/course/notice/"+response.data.data+"/detail"
+                window.open(url);
+	  			//window.open("https://notice.chaoxing.com/pc/course/notice/"+response.data.data+"/detail");
+	  		}else{
+	  			$.toast({type:"failure",content:response.data.errorMsg});
+	  		}
+	  	}).catch(function (error) { // 请求失败处理
+	  		console.log(error);
+	  		$.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+	  	}
+	);
+}
+
+//打开主题讨论
+function openDiscuss(activeId, topicId) {
+    var openUrl = function (url) {
+        window.open(url);
+    };
+    if (/Apple/.test(navigator.vendor)) {
+        var newWindow = window.open('', '_blank');
+        openUrl = function (url) {
+            setTimeout(function () {
+                newWindow.location.href = url;
+            }, 100);
+        };
+    }
+    $.ajax({
+        url: "" + '/v2/apis/discuss/getTopicDiscussInfo',
+        dataType: 'json',
+        async: false,
+        data: { activeId: activeId },
+        success: function (data) {
+            if (data.result == 1) {
+                var discussDomain = getDiscussDomainFromData(data.data);
+                var url = buildStuDiscussUrl(discussDomain, data.data, topicId);
+                openUrl(url);
+            } else if (data.result == 0) {
+                $.toast({ type: 'failure', content: data.errorMsg });
+            }
+        }
+    });
+}
+//任务引擎跳转新页面
+function activeClick(dom) {
+    let taskUserId = $(dom).attr("taskUserId");
+    //任务引擎域名，镜像单位使用登记的定制域名
+    var taskDomain = ServiceDomain.taskDomainWithProtocol;
+    var useIosDomain = false;
+    if(app.isIsoUnit==1){
+        $.ajax({
+            url: _CP_widget_+"/v2/apis/class/getIosDomainByDomainKey",
+            type: "get",
+            async: false,
+            data: {"fid": fid, "domianKey": "task", "DB_STRATEGY": "RANDOM"},
+            success: function (obj) {
+                if (obj.result === 1) {
+                    if (obj.data) {
+                        taskDomain = obj.data;
+                        useIosDomain = true;
+                    }
+                }
+            },
+            error: function () {
+            }
+        });
+    }
+    var url2 = taskDomain+"/api/v1/middlePageApi/jumpStudyPlanList?taskId="+taskUserId+"&moocClassId="+classId;
+    if(useIosDomain){
+        //镜像单位直接使用登记的定制域名
+        window.location.href = url2;
+        return;
+    }
+    var currentDomain = window.location.hostname;
+    var domainParts = currentDomain.split('.');
+    if (domainParts.length >= 2) {
+        var mainDomain = domainParts.slice(1).join('.');
+        var newUrl = url2.replace(/https?:\/\/task\.[^\/]+/, '//task.' + mainDomain);
+        window.location.href = newUrl;
+    } else {
+        window.location.href = url2.replace(/^https?:/, '');
+    }
+}
+
+//AI实践跳转新页面
+function openAiPractice(dom) {
+    let aiPracticeUrl = $(dom).attr("aiPracticeUrl");
+    window.open(aiPracticeUrl, '_blank');
+}
+
+//学生点击已被删除的活动，提示toast
+var ACTIVE_DELETED_TOAST_MSG = "已被删除，请刷新后查看";
+/**
+ * 点击活动进入详情前校验是否已删除（widget t_ppt_active.isdelete）
+ * @returns {boolean} true=可继续跳转
+ */
+function checkActiveExistsBeforeNavigate(activeId) {
+    if (!activeId) {
+        return false;
+    }
+    var canNavigate = false;
+    $.ajax({
+        url: "" + "/v2/apis/active/getIsDeleteActive",
+        type: "get",
+        data: {
+            activeId: activeId,
+            DB_STRATEGY: "PRIMARY_KEY",
+            STRATEGY_PARA: "activeId"
+        },
+        dataType: "json",
+        xhrFields: { withCredentials: true },
+        crossDomain: true,
+        async: false,
+        success: function (data) {
+            if (data && data.result == 1) {
+                canNavigate = true;
+            } else {
+                $.toast({ type: "failure", content: ACTIVE_DELETED_TOAST_MSG });
+            }
+        },
+        error: function () {
+            $.toast({ type: "failure", content: "" + $.i18n.prop("language.theSystemIsBusy") });
+        }
+    });
+    return canNavigate;
+}
+
+//点击活动，打开活动详情页
+function activeRowClick(dom){
+	var activeId=$(dom).attr("activeId");
+	var activeType=$(dom).attr("activeType");
+	var activeStatus=$(dom).attr("activeStatus");
+	var isLook=$(dom).attr("isLook");
+	var userStatus=$(dom).attr("userStatus");
+    var signCode=$(dom).attr("signCode");
+    var meetUuid=$(dom).attr("meetUuid");
+
+    if (!activeId || !activeType) {
+        $.toast({ type: "failure", content: $.i18n.prop("language.operationFailed") });
+        return;
+    }
+    // ② 删除校验
+    if (!checkActiveExistsBeforeNavigate(activeId)) {
+        return;
+    }
+
+    if(activeStatus==0){
+    	$.toast({type:"warning", content: $.i18n.prop("language.activityNotStarted")});
+    	return;
+    }
+
+	if(!isLook||isLook!=1){
+		//设置已读
+		app.updateIsLook(activeId);
+	}
+	console.log("打开活动详情页：activeId= "+ activeId +", activeType= "+ activeType +", activeStatus= "+ activeStatus +", userStatus= "+ userStatus);
+	switch(activeType){
+		case '82':	//分组讨论
+            window.location.href = ""+'/page/groupDiscuss/student/detail.html?'+$.param({activeId: activeId, courseId: courseId, classId: classId, fid: fid, cpi: cpi, timetable: timetable});
+			break;
+		case '2':	//签到
+            window.location.href = ""+"/page/sign/signIn?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+
+			break;
+        case '56':	//在线课堂
+            var meetUuidParam = (meetUuid && meetUuid != "null") ? meetUuid : classId;
+            var url = ServiceDomain.superClassDomainWithProtocol+ "/app/meet/index?courseId="+courseId+"&classId="+classId+"&uuid="+meetUuidParam+"&inviteCode="+signCode+"&v=v2";
+            window.open(url);
+            break;
+		case '5':	//主题讨论
+            var topicId = $(dom).find('.topicId').val() || '';
+            openDiscuss(activeId, topicId);
+			break;
+        case '50':	// 主题讨论
+            // location.href = "/page/topicDiscuss/reply_discuss?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&cpi="+cpi+"&showOnScreenShare=true";
+            var url = ""+"/page/topicDiscuss/student/stu_reply_discuss?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&cpi="+cpi+"&showOnScreenShare=true"+"&timetable="+timetable;
+            window.open(url);
+            break;
+		case '17':	//直播
+			var liveId=$(dom).find(".liveId").val();
+			if(!!liveId){
+				//window.open("https://zhibo.chaoxing.com/"+liveId);
+				openLivePage(liveId);
+			}
+			break;
+        case '35':	//分组任务
+            axios.get(""+'/v2/apis/taskStu/getActiveInfoForMe',{
+                params: {
+                    fid : fid,
+                    courseId : courseId,
+                    activeId : activeId
+                }
+            }).then(function(response){
+                //$.loading.end();
+                $("#loadingD").hide();
+                console.log(response);
+                if(response.data.result==1){
+                    var isNorm = response.data.data.isNorm;
+                    var toAnswerPage =response.data.data.toAnswerPage;
+                    var notInClass = response.data.data.notInClass;
+                    var useNoteEditor = response.data.data.useNoteEditor;
+                    // var isDelete = response.data.data.isDelete;
+                    // if(isDelete!=null&&isDelete!=undefined&&isDelete==1){
+                    //     //任务已删除
+                    //     $.toast({type:"failure",content:"分组任务已删除"});
+                    //     return;
+                    // }
+                    if(notInClass==1){//任务发放时不在班级
+                        //任务发放时您未加入班级
+                        $.toast({type:"warning",content:$.i18n.prop("language.notInTheClass")});
+                        return;
+                    }
+                    if(notInClass==2){//任务发放时不在班级
+                        //任务发放时您未加入班级
+                        $.toast({type:"warning",content:$.i18n.prop("language.notInTheClass2")});
+                        return;
+                    }
+                    var url = "";
+                    if(isNorm==1){//分组的
+                        if(useNoteEditor==1){
+                            if(toAnswerPage==1){
+                                url = ""+'/page/renwuNew/stu/taskDetailStuForAnswer_new?activeId='+activeId+'&courseId='+courseId+"&classId="+classId+"&fid="+fid+"&timetable="+timetable;
+                                if (fid == 184815) {
+                                    // url = ""+'/page/renwuNew/stu/taskDetailStuForAnswerByCooperate?activeId='+activeId+'&courseId='+courseId+"&classId="+classId+"&fid="+fid+"&timetable="+timetable;
+                                }
+                            }else{
+                                url=""+'/page/renwuNew/stu/taskDetailStuAndAnsDetail_new?courseId='+courseId+'&classId='+classId+'&activeId='+activeId+'&fid='+fid+"&timetable="+timetable;
+                                if (fid == 184815) {//先固定写死后续再改 //FIXME
+                                    // url = ""+'/page/renwuNew/stu/taskDetailStuAndAnsDetailByCooperate?courseId='+courseId+'&classId='+classId+'&activeId='+activeId+'&fid='+fid+"&timetable="+timetable;
+                                }
+                            }
+                        }else{
+                            if(toAnswerPage==1){
+                                url = ""+'/page/renwu/stu/taskDetailStuForAnswer?activeId='+activeId+'&courseId='+courseId+"&classId="+classId+"&fid="+fid+"&timetable="+timetable;
+                            }else{
+                                url=""+'/page/renwu/stu/taskDetailStuAndAnsDetail?courseId='+courseId+'&classId='+classId+'&activeId='+activeId+'&fid='+fid+"&timetable="+timetable;
+                            }
+                        }
+                    }else{
+                        if(useNoteEditor==1) {
+                            if (toAnswerPage == 1) {
+                                url = ""+'/page/renwuNew/notGroup/taskDetailStuForAnswerNotGroup_new?courseId=' + courseId + '&classId=' + classId + '&activeId=' + activeId + '&fid=' + fid +"&timetable="+timetable;
+                            } else {
+                                url = ""+'/page/renwuNew/notGroup/taskDetailStuAndAnsDetailNotGroup_new?courseId=' + courseId + '&classId=' + classId + '&activeId=' + activeId + '&fid=' + fid +"&timetable="+timetable;
+                            }
+                        }else{
+                            if (toAnswerPage == 1) {
+                                url = ""+'/page/renwu/notGroup/taskDetailStuForAnswerNotGroup?courseId=' + courseId + '&classId=' + classId + '&activeId=' + activeId + '&fid=' + fid +"&timetable="+timetable;
+                            } else {
+                                url = ""+'/page/renwu/notGroup/taskDetailStuAndAnsDetailNotGroup?courseId=' + courseId + '&classId=' + classId + '&activeId=' + activeId + '&fid=' + fid +"&timetable="+timetable;
+                            }
+                        }
+                    }
+                    window.location.href = url;
+                }else{
+                    $.toast({type:"failure",content:response.data.errorMsg});
+                }
+            }).catch(function (error) { // 请求失败处理
+                    console.log(error);
+                    $.toast({type:"failure",content:""+$.i18n.prop("language.theSystemIsBusy")});/*系统繁忙，请稍后再试*/
+                }
+            );
+            break;
+		case '45':	//通知
+			var noticeId=$(dom).find(".noticeId").val();
+			var content=$(dom).attr("content");
+			console.log(">>"+content);
+			if(!!noticeId){
+				var idCode=null;
+				var content=$(dom).attr("content");
+				if(!!content&&content!=''){
+					var contentJson = eval('('+content+')')
+					if(!!contentJson.idCode){
+						idCode = contentJson.idCode;
+					}
+				}
+				if(idCode!=null){
+                    if(app.isIsoUnit==1){
+                        var curProtocol=window.location.protocol;
+                        var curDomain=window.location.href.split("/")[2];
+                        axios.get(_CP_widget_+'/v2/apis/class/getIosDomainByDomainKey?DB_STRATEGY=RANDOM',{
+                            params: {
+                                fid : fid,
+                                domianKey : "notice"
+                            }
+                        }).then(function(response){
+                            if(response.data.result==1){
+                                var getDomain = "";
+                                if(response.data.data==""){
+                                    getDomain=curProtocol+'//'+curDomain.replace('mobilelearn','notice')
+                                }else{
+                                    getDomain = response.data.data;
+                                }
+                                var url = getDomain+ "/pc/course/notice/"+idCode+"/detail"
+                                window.open(url)
+                            }else{
+                                $.toast({type:"failure",content:response.data.errorMsg});
+                            }
+                        });
+                    }else{
+                        var url = "//"+ServiceDomain.noticeDomain+ "/pc/course/notice/"+idCode+"/detail"
+                        window.open(url);
+                    }
+				}else{
+					openNotice(noticeId);
+				}
+			}
+			break;
+        case '14'://问卷
+            var url = ""+"/page/quiz/stu/answerQuestion?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '83'://截图提问
+            var url = ""+"/page/quiz/stu/screenshotQuestionAnswer?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '42'://测验
+            url = ""+"/page/quiz/stu/answerQuestion2?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '43'://投票
+            var url = ""+"/page/qvote/stu/answerQvote?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '59'://抽签
+            $.ajax({
+                url: ""+"/v2/apis/drawLots/stuShowDrawLots?DB_STRATEGY=PRIMARY_KEY&STRATEGY_PARA=activeId",
+                async:'false',
+                data: {"activeId":activeId,"classId":classId,"courseId":courseId,"fid":fid,},
+                success:function(data){
+                    if (data.result == 1) {
+                        var url = data.data.url;
+                        window.location.href = url;
+                    }
+                }
+            });
+            break;
+        case '80'://新版抽签
+            window.location.href = ""+"/widget/drawLotsMicroAPP/proxyDrawLots3?activeId=" + activeId+ "&classId=" + classId + "&courseId=" + courseId+"&fid="+fid + "&DB_STRATEGY=PRIMARY_KEY&STRATEGY_PARA=activeId"
+            break;
+        case '11'://选人
+            var url = ""+"/page/selectperson/stuSelectPerson?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '49'://白板
+            window.open(""+"/page/whiteboard/stuWhiteBoard?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid);
+            break;
+        case '4'://抢答
+            var url = ""+"/page/answer/stuAnswer?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '23'://评分
+            var url = ""+"/page/score/stuScoreAnswer?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&userStatus="+userStatus+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '46'://学生反馈
+            $.ajax({
+                url: ""+"/v2/apis/feedback/getFeedbackInfo",
+                dataType:"json",
+                async:'false',
+                data: {"activeId":activeId},
+                success:function(data){
+                    if (data.result == 1) {
+                        var url = data.data.screenUrl;
+                        window.location.href = url;
+                    }
+                }
+            });
+            break;
+        case '48'://章节
+            var chapterId = $(dom).find(".chapterId").val();
+            if(!chapterId) {
+               return
+            }
+            if(/Apple/.test(navigator.vendor)) {
+                //解决苹果safari浏览器在回调函数中无法执行window.open的问题
+                var newWindow = window.open("", "_blank");
+                $.ajax({
+                    url: ""+'/v2/apis/chapter/getChapterUrl?DB_STRATEGY=RANDOM',
+                    data: {'courseId': courseId, 'classId': classId, 'chapterId': chapterId},
+                    type: "get",
+                    async: 'false',
+                    cache: false,
+                    success: function (data) {
+                        if (data.result == 1) {
+                            var url = data.data.url;
+                            if (!url) {
+                                return;
+                            }
+                            if (!!cpi) {
+                                url += "&cpi=" + cpi
+                            }
+                            setTimeout(function(){
+                                newWindow.location.href=url;
+                            },100);
+                        }
+                    },
+                    error: function (e) {
+                        console.log(e)
+                    }
+                })
+            }else{
+                $.ajax({
+                    url: ""+'/v2/apis/chapter/getChapterUrl?DB_STRATEGY=RANDOM',
+                    data: {'courseId': courseId, 'classId': classId, 'chapterId': chapterId},
+                    type: "get",
+                    async: 'false',
+                    cache: false,
+                    success: function (data) {
+                        if (data.result == 1) {
+                            var url = data.data.url;
+                            if (!url) {
+                                return;
+                            }
+                            if (!!cpi) {
+                                url += "&cpi=" + cpi
+                            }
+                            window.open(url);
+                        }
+                    },
+                    error: function (e) {
+                        console.log(e)
+                    }
+                })
+            }
+            break;
+        case '57':
+            var teachPlanId = $(dom).find(".teachPlanId").val();
+            $.ajax({
+                url: ""+"/v2/apis/ppt/getPptInfo",
+                dataType: "json",
+                data: {"activeId": teachPlanId},
+                async: 'false',
+                success: function (data) {
+                    if (data.result == 1 && !!data.data && !!data.data.objectId) {
+                        stuOpenDocPreviewOrWindow({
+                            objectId: data.data.objectId,
+                            title: stuGetDocTitleFromDom(dom),
+                            fileType: 'PPT',
+                            information: data.data,
+                            activeId: teachPlanId
+                        });
+                    }
+                }
+            });
+            break;
+        case '58':
+            var teachPlanId = $(dom).find(".teachPlanId").val();
+            var url = ""+"/page/ppt/stuTeachingplan?teachingPlanId=" + teachPlanId + "&classId=" + classId + "&fid=" + fid + "&courseId=" + courseId+"&timetable="+timetable;
+            window.open(url)
+            break;
+        case '60':
+            if(activeStatus == 2){
+                $.toast({type:"failure",content:""+$.i18n.prop("language.ended")});/* 教案已结束*/
+            }else{
+                var teachPlanId = $(dom).find(".teachPlanId").val();
+                var url = ""+"/page/ppt/stuTeachingplanV2?teachingPlanId=" + teachPlanId + "&classId=" + classId + "&fid=" + fid + "&courseId=" + courseId +"&activeId="+activeId+"&timetable="+timetable;
+                window.open(url);
+            }
+            break;
+        case '44'://资源型活动打开
+            readResourceActive(dom);
+            break;
+        case '51': //查看同步课堂
+
+            if (activeStatus != 2) {
+                if(/Apple/.test(navigator.vendor)) {
+                    //解决苹果safari浏览器在回调函数中无法执行window.open的问题
+                    var newWindow = window.open("", "_blank");
+                    $.ajax({
+                        url: ""+"/widget/screenClassroom/getSyncByActiveId?DB_STRATEGY=DEFAULT",
+                        type: "post",
+                        dataType: "json",
+                        async: 'false',
+                        data: {"activeId": activeId},
+                        success: function (obj) {
+                            if (obj.result == 1) {
+                                var code = obj.data.inviteCode;
+                                var url = ServiceDomain.xxtClassDomainWithProtocol + "/" + code;
+                                setTimeout(function () {
+                                    newWindow.location.href = url;
+                                }, 100);
+                            }
+                        }
+                    });
+                }else{
+                    $.ajax({
+                        url: ""+"/widget/screenClassroom/getSyncByActiveId?DB_STRATEGY=DEFAULT",
+                        type: "post",
+                        dataType: "json",
+                        async: 'false',
+                        data: {"activeId": activeId},
+                        success: function (obj) {
+                            if (obj.result == 1) {
+                                var code = obj.data.inviteCode;
+                                var url = ServiceDomain.xxtClassDomainWithProtocol + "/" + code+"?stu="+1;
+                                window.open(url)
+                            }
+                        }
+                    });
+                }
+            } else {
+                var otherId = $(dom).find(".otherId").val();
+                if(/Apple/.test(navigator.vendor)) {
+                    //解决苹果safari浏览器在回调函数中无法执行window.open的问题
+                    var newWindow = window.open("", "_blank");
+                    $.ajax({
+                        url: ""+"/widget/coursewareCommon/getClassroomPlanById?DB_STRATEGY=PRIMARY_KEY&STRATEGY_PARA=pptId",
+                        type: "post",
+                        dataType: "json",
+                        async: 'false',
+                        data: {"pptId": otherId},
+                        success: function (obj) {
+                            if (obj.result == 1) {
+                                var des = obj.data.des;
+                                var extinfo = eval('(' + des + ')')
+                                stuOpenDocPreviewOrWindow({
+                                    objectId: extinfo.objectId,
+                                    title: stuGetDocTitleFromDom(dom),
+                                    fileType: 'PPT',
+                                    information: extinfo,
+                                    activeId: otherId
+                                });
+                            }
+                        }
+                    });
+                }else{
+                    $.ajax({
+                        url: ""+"/widget/coursewareCommon/getClassroomPlanById?DB_STRATEGY=PRIMARY_KEY&STRATEGY_PARA=pptId",
+                        type: "post",
+                        dataType: "json",
+                        async: 'false',
+                        data: {"pptId": otherId},
+                        success: function (obj) {
+                            if (obj.result == 1) {
+                                var des = obj.data.des;
+                                var extinfo = eval('(' + des + ')')
+                                var objId = extinfo.objectId;
+                                // var url = "//" + ServiceDomain.cloudDomain + "/screen/file_" + objId;
+                                stuOpenDocPreviewOrWindow({
+                                    objectId: extinfo.objectId,
+                                    title: stuGetDocTitleFromDom(dom),
+                                    fileType: 'PPT',
+                                    information: extinfo,
+                                    activeId: otherId
+                                });
+                            }
+                        }
+                    });
+                }
+
+
+            }
+            break;
+        case '61':	//word活动查看
+            openStuDocumentFromDom(dom, '61');
+            break;
+
+        case '62':	//pdf活动查看
+            openStuDocumentFromDom(dom, '62');
+            break;
+        case '79':	//excel活动查看
+            openStuDocumentFromDom(dom, '79');
+            break;
+        case '63':	//外部网页活动
+            var content=$(dom).attr("content");
+            if(!!content&&content!=''){
+                var contentJson = eval('('+content+')')
+                var url = contentJson.stuUrl;
+                window.open(url)
+            }
+            break;
+        case '64': //腾讯会议
+            var content=$(dom).attr("content");
+            if(!!content&&content!=''){
+                var contentJson = eval('('+content+')')
+                var url = contentJson.stuUrl;
+                $.ajax({
+                    url: _CP_widget_+"/v2/apis/tencentMeeting/getdesEncrypt?DB_STRATEGY=COURSEID&STRATEGY_PARA=courseId",
+                    dataType:"json",
+                    async:'false',
+                    data: {
+                        courseId : courseId
+                    },
+                    success:function(data){
+                        if (data.result == 1) {
+                            var enc=data.data.enc;
+                            if(url.indexOf("?")>0){
+                                url=url+"&enc="+enc;
+                            }else{
+                                url=url+"?enc="+enc;
+                            }
+                            window.open(url)
+                        }else{
+                            jsBridge.postNotification('CLIENT_DISPLAY_MESSAGE', {'message':$.i18n.prop("language.operationfailedAndTry")}) ;//操作失败，请稍后重试
+                        }
+                    }
+                })
+            }
+            break;
+        case '68'://测验
+            var url = ""+"/page/interactivepractice/stu/answerQu?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            window.location.href = url;
+            break;
+        case '74':	//签退
+            window.location.href = ""+"/page/sign/signIn?courseId="+courseId+"&classId="+classId+"&activeId="+activeId+"&fid="+fid+"&timetable="+timetable;
+            break;
+        case '75':	// 外部网页活动--思政资源
+            //直接打开思政资源
+            var content = $(dom).attr("content");
+            if(!!content&&content!=''){
+                var contentJson = eval('('+content+')')
+                var url = contentJson.stuUrl;
+                window.open(url)
+            }
+            break;
+        default:
+			var content=$(dom).attr("content");
+			if(!!content&&content!=''){
+				var contentJson = eval('('+content+')')
+				var url = contentJson.stuUrl;
+				if (!url) {
+					break;
+				}
+				if(url.indexOf("?")!=-1){
+					url += "&fid="+fid+"&courseId="+courseId+"&classId="+classId+"&activeId="+activeId;
+				}else{
+					url += "?fid="+fid+"&courseId="+courseId+"&classId="+classId+"&activeId="+activeId;
+				}
+				window.open(url)
+			}
+			break;
+    }
+}
+
+function readResourceActive(dom) {
+    var data=$(dom).attr("content");
+    if (!data) {
+        return;
+    }
+    if (typeof(data)=="string"){
+        data = eval('(' + data + ')');
+    }
+    if (!data.resourceData) {
+        return;
+    }
+    var resourceData = data.resourceData;
+    if (typeof(resourceData)=="string"){
+        resourceData = eval('(' + resourceData + ')');
+    }
+    var content = resourceData.content;
+    if (typeof(content)=="string"){
+        content = eval('(' + content + ')');
+    }
+    var mirrorDomain = "//"+ ServiceDomain.cloudDomain;
+    var url = "";
+    if (data.resourceType=="1001"||data.resourceType=="1002"
+        ||data.resourceType=="1006"||data.resourceType=="1007") {//文档
+        var objId = content.objectId;
+        var fileTypeMap = {'1001':'PPT','1002':'WORD','1006':'PDF','1007':'EXCEL'};
+        var fileType = fileTypeMap[String(data.resourceType)] || '';
+        stuOpenDocPreviewOrWindow({
+            objectId: objId,
+            title: stuGetDocTitleFromDom(dom),
+            fileType: fileType,
+            information: content,
+            resourceAttachment: true
+        });
+        return;
+    }else if (data.resourceType=="1003"){//图片
+        var objId = content.objectId;
+        if (content.fid!=null &&content.isMirror!=null && content.isMirror==1) {
+            $.ajax({
+                url: _CP_widget_+"/v2/apis/class/getIosDomainByDomainKey",
+                type: "get",
+                async: false,
+                data: {"fid": content.fid, "domianKey": "picture", "DB_STRATEGY": "RANDOM"},
+                success: function (obj) {
+                    if (obj.result === 1) {
+                        if (obj.data) {
+                            mirrorDomain = obj.data;
+                        }
+                    }
+                    url = mirrorDomain +'/star3/origin/'+ objId +'.'+content.suffix;
+                },
+                error: function () {
+                }
+            });
+        }else{
+            url=ServiceDomain.picDomainWithProtocol+'/star3/origin/'+ objId +'.'+content.suffix;
+        }
+        showBigImg(url);
+        return;
+
+    } else if (data.resourceType=="1004"){//视频
+        var objId = content.objectId;
+        var fileName = content.name || stuGetDocTitleFromDom(dom) || '';
+        $.ajax({
+            url: ""+"/v2/apis/yunpan/getFilePreviewUrl",
+            type: "get",
+            async:false,
+            data: {"objectId": objId, "fn": fileName, "puid": _loginInfo_.uid, "DB_STRATEGY": "RANDOM"},
+            success: function (result) {
+                if (result.result === 1 && result.data) {
+                    openMediaPreview(result.data, '1004');
+                } else {
+                    $.toast({type:"failure",content:$.i18n.prop("language.openSupported")});
+                }
+            }
+        })
+        return;
+    }else if (data.resourceType=="1005"){//音频
+        var objId = content.objectId;
+        var fileName = content.name || stuGetDocTitleFromDom(dom) || '';
+        $.ajax({
+            url: ""+"/v2/apis/yunpan/getFilePreviewUrl",
+            type: "get",
+            async:false,
+            data: {"objectId": objId, "fn": fileName, "puid": _loginInfo_.uid, "DB_STRATEGY": "RANDOM"},
+            success: function (result) {
+                if (result.result === 1 && result.data) {
+                    openMediaPreview(result.data, '1005');
+                } else {
+                    $.toast({type:"failure",content:$.i18n.prop("language.openSupported")});
+                }
+            }
+        })
+        return;
+
+    }else if (data.resourceType=="1"){//专题
+        var subjectDomain = ServiceDomain.moocApiDomainWithProtocol;
+        if (content.fid!=null &&content.isMirror!=null && content.isMirror==1) {
+            $.ajax({
+                url: _CP_widget_+"/v2/apis/class/getIosDomainByDomainKey",
+                type: "get",
+                async: false,
+                data: {"fid": content.fid, "domianKey": "picture", "DB_STRATEGY": "RANDOM"},
+                success: function (obj) {
+                    if (obj.result === 1) {
+                        if (obj.data) {
+                            subjectDomain = obj.data;
+                        }
+                    }
+                },
+                error: function () {
+                }
+            });
+        }
+        if (!!content.aid && content.aid.indexOf('mooc_') > -1) {
+            var aid = content.aid.substring(5);
+            url = subjectDomain+"/course/" + aid+".html";
+            if (readingDuration>0){
+                url = subjectDomain+"/course/" + aid+".html"+"?_from_="+from;
+            }
+        }else if (!!content.appurl) {
+            url = content.appurl;
+            if (readingDuration>0){
+                url = content.appurl+"?ext="+encodeURIComponent(JSON.stringify(ext));
+            }
+        }else if (!!content.sourceConfig && !!content.sourceConfig.chapterId && content.sourceConfig.id) {
+            url = subjectDomain+"/ztnodedetailcontroller/visitnodedetail?courseId="+ content.sourceConfig.id +"&knowledgeId="
+                + content.sourceConfig.chapterId +"&_from_=&rtag=";
+            if (readingDuration>0){
+                url = subjectDomain+"/ztnodedetailcontroller/visitnodedetail?courseId="+ content.sourceConfig.id +"&knowledgeId="
+                    + content.sourceConfig.chapterId +"&_from_="+from+"&rtag=";
+            }
+        }
+    }else if (data.resourceType=="3"){//话题
+        if (!!content.shareUrl) {
+            url = content.shareUrl
+        }
+    }else if (data.resourceType=="4"){//笔记
+        var cid = content.cid;
+        var noteDomain = ServiceDomain.noteDomainWithProtocol
+
+        // url = ServiceDomain.noteDomainWithProtocol+"/pc/note_note/noteDetailLatest/" + cid;
+        $.ajax({
+            url: _CP_widget_+"/v2/apis/class/getIosDomainByDomainKey",
+            type: "get",
+            async:false,
+            data: {"fid": fid, "domianKey": "noteyd", "DB_STRATEGY": "RANDOM"},
+            success: function (obj) {
+                if (obj.result === 1) {
+                    if (obj.data) {
+                        noteDomain = obj.data;
+                    }
+                }
+                url = noteDomain+"/pc/note_note/noteDetailLatest/" + cid;
+            },
+            error: function () {
+            }
+        });
+        if (readingDuration>0){
+            url = noteDomain+"/pc/note_note/noteDetailLatest/" + cid+"?_from_="+from;
+        }
+    }else if (data.resourceType=="5"){//网页链接
+        url = content.resUrl;
+    }else if (data.resourceType=="2"){//期刊
+        url = content.appurl;
+    }else if (data.resourceType=="0"){//速课
+        url = content.url;
+    }
+    if (!url) {
+        //暂不支持打开
+        $.toast({type:"failure",content:$.i18n.prop("language.openSupported")});
+        return;
+    }
+    window.open(url);
+}
+
+// 打开视频/音频预览弹框（对齐 activeList/ppt prepare 逻辑）
+function openMediaPreview(url, resourceType) {
+    $('#mediaPreviewScroll').empty();
+    if (resourceType === '1005') { // 音频
+        $('#mediaPreviewMask .mediaPreviewGroupCon').css('width', '362px');
+        var width = '362px', height = '424px';
+    } else { // 视频 (1004)
+        $('#mediaPreviewMask .mediaPreviewGroupCon').css('width', '');
+        var width = '1120px', height = '830px';
+    }
+    var $iframe = $('<iframe>', {
+        src: url,
+        width: width,
+        height: height,
+        scrolling: 'auto',
+        allowfullscreen: 'true',
+        allowtransparency: 'true',
+        frameborder: '0'
+    });
+    $('#mediaPreviewScroll').append($iframe);
+    $('#mediaPreviewMask').show();
+    $('body').addClass('popOverflow');
+}
+
+function openCurrentUrl(dom){
+	var url=$(dom).attr("targetUrl");
+	if(url!=''){
+		window.open(url);
+	}
+}
+
+function openLivePage(liveId){
+	$.ajax({
+        url: "https://zhibo.chaoxing.com/apis/live/encryptLiveId",
+        type: "get",
+        dataType:"json",
+        data: {"liveIds":liveId},
+        success:function(res){
+            if(res.result==1){
+            	var liveJson=res.data[0];
+            	window.open("https://zhibo.chaoxing.com/"+liveJson.encryptLiveId);
+            }
+        },
+        complete:function(){
+
+        },
+        error:function(XMLHttpRequest, textStatus){
+        }
+    });
+}
+
+function activeRowKeyUp(obj){
+	var keyCode = event.keyCode || event.which;
+    if (keyCode == "13") {
+        $(obj).trigger("click");
+    }
+}
+/* ]]> */
+</script>
+<div class="viewBtnWrap">
+               <div id="viewBtnWrap_div">
+                   <div class="nextPage_div">
+                       <div id="viewPrev"></div>
+                       <div class="viewBtn" id="viewPageNum"><span id="imgIndex"></span>/<span id="imgNumber"></span></div>
+                       <div id="viewNext"></div>
+                   </div>
+                   <div class="proportion_div">
+                       <div class="viewBtn" id="viewZoomOut"></div>
+                       <div><span id="proportion">100%</span></div>
+                       <div class="viewBtn" id="viewZoomIn"></div>
+                   </div>
+                   <div>
+                       <div class="viewBtn" id="viewFlip"></div>
+                   </div>
+                   <div class="viewBtn" id="viewClose" style="position: fixed; top: 2.5rem;right: 1.5rem;"></div>
+              </div>
+          </div></body></html>

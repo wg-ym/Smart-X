@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  学习通登录成功后，网页端脚本会把地址跳到 http://i.mooc.chaoxing.com/...
+  这里是明文 http，targetSdk 37 默认禁止明文流量，会把登录后的 WebView 拦成错误页。
+  只对学习通相关域名放行明文，其它流量仍强制 https。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">chaoxing.com</domain>
+        <domain includeSubdomains="true">chaoxing.cn</domain>
+    </domain-config>
+</network-security-config>

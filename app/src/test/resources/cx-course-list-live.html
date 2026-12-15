@@ -1,0 +1,3095 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>课程</title>
+    <link href="/mooc2-ans/style/common.css?v=2025-0523-1038" type="text/css" rel="stylesheet">
+    <link href="/mooc2-ans/js/tcmanage/lib/cropper/cropper.css" type="text/css" rel="stylesheet">
+    <link href="//mooc-res2.chaoxing.com/mooc2-ans/style/pop.css?v=2023-0608-1100" type="text/css" rel="stylesheet">
+    <link href="/mooc2-ans/css/iconmoon/style.css?v=2023-1109-07" type="text/css" rel="stylesheet">
+    <link href="/mooc2-ans/css/tcmanage/style.css?v=2021" type="text/css" rel="stylesheet">
+    <link href="/mooc2-ans/css/courselist/course.css?v=2026-1125-1435" type="text/css" rel="stylesheet">
+    <link href="//mooc-res2.chaoxing.com/mooc2-ans/css/courselist/studyPlanAssistant.css?v=2026-0923-1000" type="text/css" rel="stylesheet">
+    <link href="/mooc2-ans/js/statistic/lib/layui-v2.5.4/layui/css/modules/layer/default/layer.css" type="text/css" rel="stylesheet">
+    <script src="/mooc2-ans/static/js/domain.js"></script>
+    <script src="/mooc2-ans/js/courselist/pcClientCourse.js?v=2023-0601"></script>
+    <style type="text/css">
+        body{background:transparent!important;}
+        /*.content .main{min-width: 890px;box-shadow: 0 0 8px 0 #DADEE6;}*/
+        .box{background: #F2F4F7}
+        .back_to_top{right:40px!important;}
+        .layui-layer-iframe iframe{border-radius:10px;}
+        .experience{display:inline-block;padding:0 10px;height:28px;border:1px solid #e1e7f0;background: #F6F9FE;text-align:center;line-height:28px;font-size:14px;color:#5C7499;border-radius: 30px;margin-left: 20px;position: absolute;right: 37px;top: 15px;}
+		.experience:hover{opacity:0.7}
+        /*无障碍屏蔽聚焦黑框*/
+        .tab_index_style{outline: none;}
+        .floatLayer a img{width: 24px;height: 24px;}
+        .floatLayer {position: fixed;z-index: 9;right: 0px;display: block;width: 132px;}
+        .floatLayer a {display: block;width: 132px;height: 50px;line-height: 50px;margin-bottom: 20px;font-size: 16px;color: #3A8BFF;background: #ffffff;border-radius: 32px;-webkit-box-shadow: 0px 2px 10px 0px rgba(31, 35, 41, 0.1);box-shadow: 0px 2px 10px 0px rgba(31, 35, 41, 0.1);}
+        .floatLayer a img {float: left;margin: 13px 8px 13px 18px;width: 24px;height: 24px;}
+        .floatLayer a:hover img, .floatLayer a:hover span {opacity: 0.7;}
+        .color-white {color: #FFFFFF;}
+        .floatLayer .update-notice{position:relative}
+        .floatLayer .update-notice a{position:relative}
+        .floatLayer .update-notice .mark-red{position:absolute;width:8px;height:8px;background:#F33F34;top:8px;right:10px;border-radius:50%}
+        .floatLayer .update-notice .notice-tip{position:absolute;top:5px;left:-103px;background:#3A8BFF;border-radius:4px;padding:10px;line-height:20px}
+        .floatLayer .update-notice .notice-tip:after{content:'';position:absolute;top:13px;right:-7px;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:7px solid #3A8BFF}
+    </style>
+<style>.clearfix:after{content: " ";display: block;height: 0px;clear: both;}</style><link id="layuicss-layer" rel="stylesheet" href="https://mooc2-ans.chaoxing.com/mooc2-ans/js/statistic/lib/layui-v2.5.4/layui/css/modules/layer/default/layer.css?v=3.1.1" media="all"></head>
+<body>
+<script type="text/javascript" class="clearfix">
+    I18N_Config = {
+        examReport_all: '\u5168\u90E8',
+        examReport_stdDevTip: '\u6570\u503C\u8D8A\u5C0F\uFF0C\u8BF4\u660E{0}\u5B66\u751F\u6210\u7EE9\u5206\u5E03\u8D8A\u96C6\u4E2D\u3001\u6574\u4F53\u6C34\u5E73\u8D8A\u5747\u8861\uFF1B\u6570\u503C\u8D8A\u5927\uFF0C\u5219\u4EE3\u8868\u5B66\u751F\u95F4\u6210\u7EE9\u5DEE\u8DDD\u8D8A\u663E\u8457\uFF0C\u5206\u5316\u7A0B\u5EA6\u8D8A\u9AD8\u3002\u8BA1\u7B97\u516C\u5F0F\uFF1A\u03C3 = \u221A[\u03A3(x\u1D62 - \u03BC)\u00B2 \/ N]\uFF08\u03C3 \u4E3A{0}\u6807\u51C6\u5DEE\uFF0Cx\u1D62\u4E3A\u5355\u4E2A\u5B66\u751F\u6210\u7EE9\uFF0C\u03BC \u4E3A{0}\u5E73\u5747\u5206\uFF0CN \u4E3A{0}\u4EBA\u6570\uFF0C\u03A3 \u4E3A\u6C42\u548C\uFF09',
+        examReport_difficultyTip: '\u5355\u9898\u96BE\u5EA6 = \u8BE5\u9898\u8003\u751F\u603B\u5F97\u5206 \u00F7\uFF08\u8BE5\u9898\u6EE1\u5206 \u00D7 \u8003\u751F\u603B\u6570\uFF09\uFF0C\u6570\u503C\u8D8A\u63A5\u8FD1 1 \u4EE3\u8868\u9898\u76EE\u8D8A\u7B80\u5355\u3002',
+        examReport_discriminationTip: '\u9898\u76EE\u533A\u5206\u5EA6=\uFF08\u9AD8\u5206\u6BB5\u4EBA\u7FA4\u5E73\u5747\u5206-\u4F4E\u5206\u6BB5\u4EBA\u7FA4\u5E73\u5747\u5206\uFF09\/\u9898\u76EE\u603B\u5206\u3002\u9898\u76EE\u533A\u5206\u5EA6\u4ECB\u4E8E-1~+1\u4E4B\u95F4\uFF0C\u8D8A\u63A5\u8FD1 1\u8BF4\u660E\u8BE5\u9898\u9274\u522B\u5B66\u751F\u6C34\u5E73\u7684\u80FD\u529B\u8D8A\u5F3A\u3002',
+        examReport_scoreRateTip: '\u5355\u9898\u5F97\u5206\u7387=\u8BE5\u9898\u5B66\u751F\u7684\u5E73\u5747\u5206\/\u8BE5\u9898\u6EE1\u5206',
+        examReport_median: '\u4E2D\u4F4D\u6570',
+        examReport_ZDF: '\u6700\u4F4E\u5206',
+        examReport_ZGF: '\u6700\u9AD8\u5206',
+        examReport_actions: '\u64CD\u4F5C',
+        examReport_allClasses: '\u5168\u90E8\u73ED\u7EA7',
+        examReport_allGroups: '\u5168\u90E8\u5C0F\u7EC4',
+        examReport_masteryRate: '\u638C\u63E1\u7387',
+        examReport_allStudents: '\u5168\u4F53',
+        examReport_answerDetail: '\u7B54\u9898\u8BE6\u60C5',
+        examReport_answerDistribution: '\u5355\u9898\u5F97\u5206\u7387\u5206\u5E03',
+        examReport_average: '\u5E73\u5747\u5206',
+        examReport_banji: '\u73ED\u7EA7',
+        examReport_classRank: '\u73ED\u7EA7\u6392\u540D',
+        examReport_classRankChange: '\u73ED\u7EA7\u6392\u540D\u8FDB\u9000',
+        examReport_collapse: '\u6536\u8D77',
+        examReport_comparisonScore: '\u5BF9\u6BD4\u8003\u8BD5\u6210\u7EE9',
+        examReport_currentScore: '\u672C\u6B21\u6210\u7EE9',
+        examReport_difficulty: '\u96BE\u5EA6',
+        examReport_difficultyLevel: '\u96BE\u6613\u5EA6',
+        examReport_discrimination: '\u533A\u5206\u5EA6',
+        examReport_examDuration: '{0}\u5206\u949F',
+        examReport_examTime: '\u8003\u8BD5\u7528\u65F6',
+        examReport_expand: '\u5C55\u5F00',
+        examReport_exportAccepted: '\u5DF2\u63D0\u4EA4\u5BFC\u51FA\u4EFB\u52A1',
+        examReport_exportFailed: '\u5BFC\u51FA\u5931\u8D25',
+        examReport_exportPartial: '\u90E8\u5206\u5BFC\u51FA\u4EFB\u52A1\u672A\u63D0\u4EA4\u6210\u529F',
+        examReport_fullScore: '\u6EE1\u5206',
+        examReport_incorrectCount: '\u9519\u8BEF\u4EBA\u6570',
+        examReport_knowledgePoint: '\u77E5\u8BC6\u70B9',
+        examReport_locale: 'zh-CN',
+        examReport_maxCompareExams: '\u6700\u591A\u9009\u62E95\u573A\u8003\u8BD5',
+        examReport_maxGrades: '\u6700\u591A\u6DFB\u52A010\u4E2A\u7B49\u7EA7\u5206\u5E03',
+        examReport_maxRankBands: '\u6700\u591A\u6DFB\u52A05\u4E2A\u540D\u6B21\u6BB5',
+        examReport_maxScoreBands: '\u6700\u591A\u6DFB\u52A010\u4E2A\u5206\u6570\u6BB5',
+        examReport_maxScoreRules: '\u6700\u591A\u6DFB\u52A010\u4E2A\u6210\u7EE9\u7EDF\u8BA1\u89C4\u5219',
+        examReport_name: '\u59D3\u540D',
+        examReport_noGroups: '\u6682\u65E0\u5206\u7EC4',
+        examReport_nodata: '\u6682\u65E0\u6570\u636E',
+        examReport_objective: '\u5BA2\u89C2\u9898',
+        examReport_overallRank: '\u603B\u6392\u540D',
+        examReport_overallRankChange: '\u603B\u6392\u540D\u8FDB\u9000',
+        examReport_participantsCount: '\u53C2\u8003\u4EBA\u6570',
+        examReport_pchoose: '\u8BF7\u9009\u62E9',
+        examReport_people: '\u4EBA\u6570',
+        examReport_peopleCount: '{0}\u4EBA',
+        examReport_pointsShare: '\u5206\u503C\u5360\u6BD4',
+        examReport_question: '\u9898\u76EE',
+        examReport_questionNumber: '\u9898\u53F7',
+        examReport_questionType: '\u9898\u578B',
+        examReport_questionTypeShare: '\u9898\u578B\u5360\u6BD4',
+        examReport_saveFailed: '\u4FDD\u5B58\u7EDF\u8BA1\u8BBE\u7F6E\u5931\u8D25\uFF0C\u8BF7\u91CD\u8BD5',
+        examReport_score: '\u5206\u6570',
+        examReport_scoreRate: '\u5F97\u5206\u7387',
+        examReport_scoreValue: '\u5206\u503C',
+        examReport_share: '\u5360\u6BD4',
+        examReport_singleQuestion: '\u7B2C{0}\u9898',
+        examReport_standardDeviation: '\u6807\u51C6\u5DEE',
+        examReport_stuNo: '\u5B66\u53F7',
+        examReport_studentNumber: '\u5B66\u53F7\/\u5DE5\u53F7',
+        examReport_studentReport: '\u5B66\u751F\u5B66\u60C5',
+        examReport_subjective: '\u4E3B\u89C2\u9898',
+        examReport_submittedScore: '\u6210\u7EE9',
+        examReport_submittedTotal: '\u5DF2\u63D0\u4EA4\/\u603B\u4EBA\u6570',
+        examReport_tScore: 'T\u503C',
+        examReport_tScoreChange: 'T\u503C\u53D8\u5316',
+        examReport_topicDistribution: '\u77E5\u8BC6\u70B9\u5206\u5E03',
+        examReport_zScore: 'Z\u503C',
+        examReport_scoreRules: '\u6210\u7EE9\u7EDF\u8BA1\u89C4\u5219',
+        examReport_scoreBand: '\u5206\u6570\u6BB5',
+        examReport_rank: '\u540D\u6B21',
+        examReport_majorProgress: '\u5927\u5E45\u8FDB\u6B65',
+        examReport_majorDecline: '\u5927\u5E45\u9000\u6B65',
+        examReport_passThreshold: '\u5408\u683C\u4E34\u754C\u5206',
+        examReport_variableResults: '\u6CE2\u52A8\u751F',
+        examReport_rangeOrder: '{0}{1}\u5DE6\u8FB9\u5206\u6570\u9700\u5C0F\u4E8E\u7B49\u4E8E\u53F3\u8FB9\u5206\u6570',
+        examReport_duplicateRange: '{0}{1}\u91CD\u590D',
+        examReport_overlappingRange: '{0}{1}\u7684\u6700\u5927\u503C\u9700\u5C0F\u4E8E\u7B49\u4E8E\u4E0A\u4E00\u4E2A\u5206\u6570\u6BB5\u7684\u6700\u5C0F\u503C',
+        examReport_duplicatePercentage: '{0}{1}\u767E\u5206\u6BD4\u91CD\u590D',
+        examReport_gradeDistribution: '\u7B49\u7EA7\u5206\u5E03',
+        examReport_requiredRow: '\u7B2C{0}\u662F\u5FC5\u586B\u9879',
+        examReport_requiredField: '{0}\u662F\u5FC5\u586B\u9879',
+        examReport_chooseClassGroups: '\u8BF7\u9009\u62E9\u73ED\u7EA7 {0}\u8003\u751F\u5206\u7EC4',
+        examReport_maxClassGroups: '\u73ED\u7EA7{0}\u9700\u5C11\u4E8E50\u4E2A\u5206\u7EC4',
+        examReport_noMatch: '\u6CA1\u6709\u7ED3\u679C\u5339\u914D',
+        examReport_syncSuccess: '\u540C\u6B65\u6210\u529F',
+        examReport_integerRange: '\u8BF7\u8F93\u51650-100\u7684\u6574\u6570',
+        examReport_descending: '\u9700\u4ECE\u4E0A\u5230\u4E0B\u4F9D\u6B21\u9012\u51CF',
+        examReport_frequentMistakesRequired: '\u9AD8\u9891\u9519\u9898\u662F\u5FC5\u586B\u9879',
+        examReport_chooseClasses: '\u8BF7\u9009\u62E9\u7EDF\u8BA1\u73ED\u7EA7',
+        examReport_maxClasses: '\u9700\u5C11\u4E8E100\u4E2A\u73ED\u7EA7',
+        examReport_chooseExportTables: '\u8BF7\u9009\u62E9\u5BFC\u51FA\u8868\u683C',
+        examReport_chooseSubject: '\u8BF7\u9009\u62E9\u5B66\u79D1',
+        examReport_randomPaperExportUnsupported: '\u968F\u673A\u7EC4\u5377\u6682\u4E0D\u652F\u6301\u5BFC\u51FA',
+        examReport_regenerateSuccess: '\u91CD\u65B0\u751F\u6210\u6210\u529F',
+        examReport_view: '\u67E5\u770B',
+        examReport_firstPage: '\u9996\u9875',
+        examReport_lastPage: '\u5C3E\u9875',
+        examReport_classRankThis: '\u672C\u6B21\u73ED\u7EA7\u6392\u540D',
+        examReport_classRankProgress: '\u73ED\u7EA7\u6392\u540D\u8FDB\u6B65',
+        examReport_classRankDecline: '\u73ED\u7EA7\u6392\u540D\u9000\u6B65',
+        examReport_rankRange: '\u6CE2\u52A8\u8303\u56F4',
+        examReport_submittedCount: '\u5DF2\u4EA4\u4EBA\u6570',
+        examReport_absentCount: '\u672A\u4EA4\u4EBA\u6570',
+        examReport_nameWithScope: '{0}\u540D\u79F0',
+        examReport_aboveAverage: '\u8D85\u5747',
+        examReport_compareAverage: '\u6BD4\u5747',
+        examReport_comprehensiveLevel: '\u7EFC\u5408\u6C34\u5E73',
+        examReport_rankAmongAll: '\u5168\u4F53\u6392\u540D',
+        examReport_top3Percent: '\u524D3%',
+        examReport_top3PercentRank: '\u524D3%\u6392\u540D',
+        examReport_top27Percent: '\u524D27%',
+        examReport_top27PercentRank: '\u524D27%\u6392\u540D',
+        examReport_bottom27Percent: '\u540E27%',
+        examReport_bottom27PercentRank: '\u540E27%\u6392\u540D',
+        examReport_viewAnswerDetail: '\u67E5\u770B\u4F5C\u7B54',
+        examReport_examName: '\u8003\u8BD5\u540D\u79F0',
+        examReport_examCode: '\u8003\u8BD5\u7801',
+        examReport_examStartTime: '\u8003\u8BD5\u5F00\u59CB\u65F6\u95F4',
+        examReport_examEndTime: '\u8003\u8BD5\u7ED3\u675F\u65F6\u95F4',
+        examReport_peopleCountInParens: '\uFF08{0}\u4EBA\uFF09',
+        examReport_unassignedCollege: '\u672A\u5206\u5B66\u9662',
+        examReport_unassignedMajor: '\u672A\u5206\u4E13\u4E1A',
+        examReport_unassignedClass: '\u672A\u5206\u73ED\u7EA7',
+        examReport_paginationTotal: '\u5171 {0} \u6761',
+        examReport_paginationPerPage: '{0} \u6761\/\u9875',
+        examReport_paginationSkipPrefix: '\u5230\u7B2C',
+        examReport_paginationPageSuffix: '\u9875',
+        examReport_paginationConfirm: '\u786E\u5B9A',
+        examReport_scoreRangeLabel: '{0}\u5206',
+        examReport_topPercent: '\u524D{0}%',
+        examReport_topRanks: '\u524D{0}\u540D',
+        examReport_bottomRanks: '\u540E{0}\u540D',
+        examReport_allSubjectTotal: '\u5168\u79D1\u603B\u5206',
+        examReport_allPaperTotal: '\u5168\u5377\u603B\u5206',
+        'aiEval_scoreLevelBelow': '%score%分以下',
+        'aiEval_scoreLevelAbove': '%score%分以上',
+        'aiEval_scoreLevelRange': '%start% ~ %end%分',
+        'aiEval_scoreLevelNameRequired': '请输入等级名称',
+        'aiEval_scoreLevelStudentDisplay': '学生端显示',
+        'aiEval_scoreLevelShowScore': '仅显示分数',
+        'aiEval_scoreLevelShowLevel': '仅显示等级',
+        'aiEval_scoreLevelShowBoth': '显示分数和等级',
+        'aiEval_scoreLevelTitle': '评分等级',
+        'aiEval_scoreLevelDefault1': '一般',
+        'aiEval_scoreLevelDefault2': '良好',
+        'aiEval_scoreLevelDefault3': '优秀',
+        'aiEval_scoreLevelNew': '新等级',
+        'aiEval_scoreLevelThreshold': '分数分界',
+        'aiEval_scoreLevelName': '等级名称',
+        'aiEval_scoreLevelAdd': '添加等级',
+        'aiEval_scoreLevelInvalid': '请填写有效的评分等级标尺',
+        'aiEval_openPlatformSubmitted': '同步成功',
+        'aiEval_openPlatformAgreementRequired': '请先阅读并勾选同意协议',
+        'aiEval_openPlatformEditLocked': '保存失败：任务已同步至案例库，不支持编辑，请先取消同步',
+        'aiEval_openPlatformSaveReview': '该实践正在同步审核中，请先撤回同步申请',
+        'aiEval_teacherEditDenied': '无权限编辑此AI实践',
+        'aiEval_openPlatformSavePublic': '该实践已在开放平台公开，请先下架',
+        'aiEval_openPlatformSaveFirst': '请先保存任务后同步',
+        'aiEval_openPlatformIncomplete': '请完善任务信息后同步',
+        'aiEval_openPlatformSynced': '同步成功',
+        'aiEval_openPlatformWithdrawn': '撤回成功',
+        'aiEval_openPlatformOfflined': '下架成功',
+        'aiEval_openPlatformRejectedOnce': '同步申请审核驳回，请修改内容后重新提交',
+        'aiEval_openPlatformStateChanged': '任务开放状态已变化，请按最新状态重新操作',
+        'aiEval_publicWarningMsg': '当您发布内容至开放平台后，将对所有互联网用户可见并可被引用，请确保您的信息中不包含任何敏感或私人数据。公开状态下，内容将无法修改，若要进行修改，请取消发布后再编辑',
+        'aiEval_excelFileRequired': '请选择一份非空的 XLSX 文件',
+        'aiEval_excelFileTooLarge': 'Excel 文件不能超过 5 MB',
+        'aiEval_excelImportFailed': 'Excel 上传或解析失败，请重试',
+        'aiEval_excelNoContent': '未能解析到有效内容，请核对文件后重试',
+        'aiEval_excelCardGrouped': '作品卡片不支持分组模板，请使用不分组的模板',
+        'aiEval_excelGroupingDisabled': '当前课程未开通分组功能，请使用不分组的模板',
+        'excelExport': 'Excel模板下载',
+        'dragFile':'将excel、ti文件拖拽到此区域',
+        'templateImport':'模板导入',
+        'allQue':'全部题目',
+        'chapterTotal':'共',
+        'SJT':'题',
+        'fileAndQue':'文件夹/题目',
+        'createdTime':'创建时间',
+        'rename':'重命名',
+        'move':'移动到',
+        'Tips':'提示',
+        'Tip':'提示',
+        'batchRecover':'批量还原题库？',
+        'cancle':'取消',
+        'delete':'删除',
+        'recover':'恢复',
+        'batchDelete':'批量删除题目？',
+        'confirmDelete':'确认删除？',
+        'inputContent':'请输入试题的题干',
+        'enterTheQuestion':'请输入题干',
+        'createTime': '创建时间',
+        'or': '或',
+        'more': '更多',
+        'edit': '编辑',
+        'newQuestionType': '新建题型',
+        'restore': '恢复',
+        'recoverQuestion': '还原题库？',
+        'deleteLittleQue': '您确定删除该小题吗？',
+        'enterQueContent': '请输入本题的题干',
+        'unCheckAll': '取消全选',
+        'selectAll3': '全选',
+        'enteroption': '请输入选项的内容',
+        'choiceNotSame': '选项不能重复',
+        'choiceNoAnswer': '请设置正确答案',
+        'courseTip4':'删除后学生将无法学习课程，确认删除？',
+        'exit':'退出',
+        'CourseTip6':'退出后，将无法查看和使用自己在本课私有文件夹下的所有资料。确认退出教学团队？',
+        'contentNotSame':'题干内容不能相同',
+        'allQuestionTypes':'全部题型',
+        'allCourseLabel':'全部标签',
+        'allCourse':'全部课程',
+        'checkAllTopic':'全选知识点',
+        'QuitTip':'退出',
+        'haveCheck': '已选',
+        'Refresh': '刷新',
+        'drogsort': '拖动可排序',
+        'RefreshSuccess': '刷新成功',
+        'tiao': '条',
+        'smartTip1': '条数据，成功导入',
+        'smartTip2': '失败导入',
+        'smartTip3': '条，第',
+        'smartTip4': '条未导入，请检查这些试题的格式是否正确',
+        'smartTip5': '选项重复题目',
+        'smartTip6': '条选项重复，我们将过滤选项重复题目',
+        'smartTip7': '过滤题目',
+        'smartTip8': '条内容重复或内容过长，我们将过滤这些题目，请悉知',
+        'individual': '个',
+        'allData':'全部文件',
+        'total':'共',
+        'single':'个',
+        'correctRate':'正确率',
+		'objectiveQuestionCorrectRate':'客观题正确率',
+        'correct':'正确',
+        'doWrong':'错误',
+        'subScorePercent':'主观题平均分',
+        'scorePercent':'得分率',
+        'halfCorrect':'半对',
+        'rightScorePercent':'正确率/得分率',
+        'statisticalDetails':'统计详情',
+        'people':'人',
+        'score':'分',
+        'percent':'百分比',
+        'topicwork':'题目',
+        'questionContent':'题目',
+        'Nofilesyet':'暂无文件',
+        'newKnowledgePoints':'新建知识点',
+        'dataTopicTip':'请先完成当前知识点操作',
+        'editor':'编辑',
+        'addtopic':'添加同级知识点',
+        'addtopic2': '添加同级知识点',
+        'addtopic1':'添加知识点',
+        'noDataTopic':'暂无知识点',
+        'noSearchResults':'暂无匹配结果',
+        'dataTopicTip2': '请输入知识点',
+        'addTopicSuccess': '添加知识点成功',
+        'addTopicfail': '添加知识点失败',
+        'inputDataTopic': '请输入知识点',
+        'editTopicSuccess': '编辑知识点成功',
+        'editTopicfail': '编辑知识点失败',
+        'deleteTopicSuc': '删除知识点成功',
+        'deleteTopicFa': '删除知识点失败',
+        'setDataTopicSuc': '设置知识点成功',
+        'setDataTopicFail': '设置知识点失败',
+        'associatedKnowledge': '关联知识点',
+        'addLevel':'添加同级',
+        'addSub':'添加子级',
+        'synchronizedSuc':'同步成功',
+        'linkSuc': '关联成功',
+        'formatIncorrect':'文件格式不正确',
+        'Importing': '导入中',
+        'topicTIp4': '成功导入',
+        'strip': '条',
+        'unlock1': '取消锁定',
+        'confirmUnlock': '确认取消锁定？',
+        'QN': '确认',
+        'choiceNotEmpty': '选项内容不能为空',
+        'notAllowScore': '该题分数不合法',
+        'addBellow': '请在本题下添加小题',
+        'contentOverLength': '题干内容超出最大长度，请修改题干内容',
+        'answerOverLength': '答案内容超出最大长度，请修改答案内容',
+        'fixQuestionNo': '第',
+        'childQuestion': '小题',
+        'sametypesamename': '同一题型类型不允许创建重名题型',
+        'typenamemaxlength': '题型名称长度不能超过',
+        'typenamemaxlength2': '个字符',
+        'entertypename': '请输入题型名称',
+        'newQuestionType': '新建题型',
+        'clearWrongQueNotic': '错题清空后不可恢复，确认清空？',
+        'clear': '清空',
+        'deleteWrongQue': '确认删除题目？',
+        'lock1': '加锁',
+        'relationsetting': '关系设置',
+        'addassociations': '添加关联',
+        'addfront': '添加前置',
+        'addpost': '添加后置',
+        'addlabel': '添加标签',
+        'propertyedit': '属性编辑',
+        'approvalSynchronizedSuc': '已发送申请',
+        'allCourseTarget': '全部课程目标',
+        'allCourseLabel': '全部标签',
+        'language': 'chinese',
+        'setWeightSucc': '设置权重成功',
+        'weightTip1': '签到0分数值必须小于满分数值',
+        'totalScore': '成绩权重总和为',
+        'saveSuccess': '保存成功',
+        'workUrgeStudentRequired': '\u8BF7\u9009\u62E9\u7763\u4FC3\u5B66\u751F',
+        'saveFailed': '保存失败',
+        'weightSaveTip': '你的线下权重之和不为100%，请重新设定！',
+        'weightEmptyTip': '添加项内容不能为空，请删除该项或为该项输入有效值',
+		'offlineWeightEqual': '等权',
+		'offlineWeightApproximately': '约',
+        'customWeightTip1': '请输入自定义权重名称',
+        'customWeightTip2': '权重描述文字不能超过50字',
+        'customWeightTip3': '自定义权重不能超过50个',
+        'customWeightTip4': '自定义权重名称不能重复',
+        'customWeightTip5': '权重名请不要超过20个字',
+        'customWeightTip6': '请输入线下权重名称',
+        'customWeightTip7': '名称请不要超过20个字',
+        'customWeightTip8': '请输入0-1440的整数',
+        'customWeightTip9': '请输入0-99的整数',
+        'customWeightTip10': '请选择任务点类型',
+        'customWeightTip11': '权重总和应该是100',
+        'customWeightTip12': '直播满分时长需大于0',
+        'customWeightTip13': '直播观看比例需大于0',
+        'customWeightTip14': '章节学习次数满分值需要大于0',
+        'customWeightTip15': '阅读满分时长需大于0',
+        'customWeightTip16': '泛雅课堂满分时长需大于0',
+        'customWeightTip16_1': '泛雅课堂满分时长比例需大于0',
+        'customWeightTip17': '0分数值必须小于满分数值',
+        'customWeightTip18': '请输入正确的数值',
+        'customWeightTip19': '请输入0-',
+        'customWeightTip20': '之间的整数',
+        'videoJob': '视频',
+        'audioJob': '音频',
+        'chapterJob': '章节测验',
+        'bookJob': '图书',
+        'documentJob': '文档',
+        'microcourseJob': '速课',
+        'otherTaskJob': '其他(阅读、直播、在线课堂)',
+        'Participation': '参与',
+        'activeLast': '可以获得相应分数，积分达',
+        'ClassActive': '类型的课堂活动',
+        'ClassActive1': '类型的课堂活动以及',
+        'voteScore': '投票',
+        'quizScore': '随堂练习',
+        'evaluateScore': '评分',
+        'questionnaireScore': '问卷',
+        'pickScore': '选人',
+        'discussScore': '主题讨论',
+        'handleScore': '教师加分',
+        'answerScore': '抢答',
+        'screenshotQuestionScore': '截图提问',
+        'WeightTipPrefix1': '按完成',
+        'WeightTipSuffix1': '类型的任务点个数计分，全部完成得满分',
+        'errorTip2': '请输入0-100之间的整数',
+        'errorTip3': '请输入1-100之间的整数',
+        'modifySuc': '修改成功',
+        'modifyFail': '修改失败',
+        'setupFailed': '设置失败',
+        'noChoiceTip': '请选择题目',
+        'packup': '收起',
+        'viewmore': '显示更多',
+        'writeRightRange': '请重新输入正确率范围',
+        'writeSearchTopic': '请选择要查询的知识点',
+        'writeSearchCourse': '请选择要查询课程',
+        'writeSearchQtype': '请选择题目题型',
+        'writeSearchEasy': '请选择题目难易度',
+        'writeSearchCourseTarget': '请选择课程目标',
+        'writeSearchCourseLabel': '请选择课程标签',
+        'allEasy': '全部难度',
+        'allTopic': '全部知识点',
+        'addfolder': '新建文件夹',
+        'Set': '权限设置',
+        'smartOverSize1': '题库中超过',
+        'smartOverSize2': '道题，暂不支持智能导入',
+        'search': '搜索',
+        'operationFailed': '操作失败',
+        'operateSuccess': '操作成功',
+        'operateFailed': '操作失败',
+        'root': '根目录',
+        'chooseDir':'请选择其他目录',
+        'seeDownloadCenter':'可前往下载中心查看进度并下载',
+        'chooseOperate':'请选择要操作的内容',
+        'chooseYunpanDir':'请选择云盘文件',
+        'chooseItem':'请选择要操作的内容',
+        'chooseCourse':'请选择课程',
+        'dirNameNotNull':'文件名不能为空',
+        'dirNameNotNull':'文件名不能为空',
+        'paramNotRight':'参数不正确',
+        'dirCantMoveList':'目录不允许批量移动',
+        'chooseDirDirect':'请重新选择文件位置',
+        'dirCantMove0':'此文件夹已在要移动到的目标文件夹中',
+        'dirCantMove1':'此文件夹已在要移动到的目标文件夹中',
+        'dirCantMove2':'父文件夹不能移动到里面的子文件夹中',
+        'queIsInIt':'此试题已在要移动到的目标文件夹中',
+        'inputTypeName':'请输入题型名称',
+        'typeNameOverLengt':'typeNameOverLengt',
+        'qtypeExists':'该题型已存在',
+        'chooseUpdateTyp':'chooseUpdateTyp',
+        'confirmSet':'确认修改为',
+        'chooseTeamTeacher':'请选择共享教师团队成员',
+        'chooseLockItem':'请选择要锁定的数据',
+        'yunpanFailed':'获取云盘列表失败',
+        'root':'根目录',
+        'shareDir':'共享给我的文件夹',
+        'chooseQue':'请先选择题目',
+        'pageShow':'每页显示',
+        'page':'页',
+        'qbankPageJump':'跳转',
+        'qbankPageJumpRange':'请输入1-{0}之间的页码',
+        'qbankPageJumpCurrent':'当前已是第{0}页',
+        'confirm':'确定',
+        'createFailedTip':'试卷创建失败，请联系客服。',
+        'ti':'题',
+        'moveSuc':'移动完成',
+        'moveError':'移动失败',
+        'topSuc':'置顶成功',
+        'cancelTopSuc':'取消置顶成功',
+        'selectMoveFile':'请选择需要移动的文件',
+        'delSuc':'删除成功',
+        'delError':'删除失败',
+        'addSuc':'添加成功',
+        'courseDataToast1':'请输入文件名',
+        'courseDataToast2':'文件名的正确长度为2-100个字',
+        'courseDataToast3':'名称已被使用，请使用其他名称',
+        'courseDataToast4':'重命名失败',
+        'courseDataToast5':'请选择文件',
+        'courseDataToast6':'请选择需要删除的文件',
+        'courseDataToast7':'请选择需要设置权限的资料',
+        'courseDataToast8':'数量超出限制',
+        'courseDataToast9':'下载失败',
+        'courseDataToast10':'请选择需要下载的文件',
+        'courseDataToast11':'请选择笔记',
+        'courseDataToast12':'笔记格式错误, 请联系管理员!',
+        'courseDataToast13':'分享的资源链接 禁止重复分享,请在原资源下进行分享操作',
+        'courseDataToast14':'设置成功',
+        'courseDataToast15':'设置失败',
+        'courseDataToast16':'获取预览地址失败',
+        'courseDataToast17':'添加成功',
+        'courseDataToast18':'添加失败',
+        'courseDataToast19':'获取文件夹失败',
+        'courseDataToast20':'请输入文件名',
+        'courseDataToast21':'文件名的正确长度为2-100个字',
+        'courseDataToast22':'取消添加失败',
+        'courseDataToast23':'取消添加',
+        'courseDataToast24':'请输入搜索内容',
+        'courseDataToast25':'未找到视频',
+        'courseDataToast26':'已成功添加',
+        'courseDataToast27':'设置权限成功',
+        'courseDataToast28':'设置权限失败',
+        'courseDataToast29':'新建文件夹失败',
+        'courseDataToast30':'获取云盘列表失败',
+        'courseDataToast31':'获取笔记列表失败',
+        'courseDataToast32':'请选择笔记',
+        'courseDataToast33':'最多支持10个笔记',
+        'courseDataToast34':'该笔记已存在',
+        'courseDataToast35':'添加笔记成功',
+        'courseDataToast36':'添加笔记失败',
+        'courseDataToast37':'最多支持50个文件',
+        'courseDataToast38':'该文件已存在',
+        'courseDataToast39':'添加云盘资源成功',
+        'courseDataToast40':'添加云盘资源失败',
+        'courseDataToast41':'获取失败',
+        'courseDataToast42':'获取云盘列表失败',
+        'courseDataToast43':'请选择云盘文件',
+        'courseDataToast44':'复制到云盘失败',
+        'courseDataToast45':'请输入查询条件',
+        'courseDataToast46':'排序失败',
+        'courseDataToast47':'下载失败',
+        'courseDataToast48':'请选择需要下载的文件',
+        'courseDataToast49':'条',
+        'courseDataToast50':'置顶失败',
+        'courseDataToast51':'取消置顶失败',
+        'courseDataToast52':'共享给我的文件夹',
+        'courseDataToast62':'链接最大长度为1024',
+        'courseDataToast63':'最多支持创建',
+        'courseDataToast64':'级文件夹',
+        'addSuccess':'添加成功',
+        'choiceSameTip':'选项不能相同',
+        'saveWorkTip':'保存成功',
+        'Newfolder':'新建文件夹',
+        'createPaperSuccessTips' : '创建考试成功，请去试卷库发布',
+        'deleteQuestionTypeTips' : '您确定删除吗？删除该道小题以后，您的试卷将不会再出现该题！',
+        'deletesuccess' : '删除成功！',
+        'addFirst' : '请在下面添加第一组数据',
+        'addSecond' : '请在下面添加第二组数据',
+        'enterScore' : '请输入分数',
+        'enterMoudleScore' : '请输入数字格式的分数',
+        'scoreOver0' : '分数要大于0',
+        'questionSetScore' : '按题设分',
+        'blankSetScore' : '按空设分',
+        'blankItemScoreRequired' : '每空分值必填且大于0',
+        'testC' : '请输入试题的内容！',
+        'enterChoice' : '请输入选项的答案',
+        'enterChoiceScore' : '请输入选项的分数',
+        'questionexplation' : '题型说明',
+        'movingTips' : '正在移动...',
+        'moveSuccess' : '移动成功',
+        'addSonQuestion' : '请添加小题',
+        'choiceAnswer' : '请选择答案',
+        'setRightAnswer' : '请设置正确答案',
+        'sameChoice' : '选项不能相同',
+        'enterAnswers' : '请输入答案',
+        'createTip' : '当前题目未保存，是否先保存题目再继续操作？',
+        'createTip2' : '保存并继续',
+        'continue' : '继续',
+        'add' : '添加',
+        'studentAnswerLimit' : '学生答案字数限制，最少字数不能大于最多字数',
+        'paperPublishTips1' : '当前页面存在未保存的题目，您确定继续操作吗？',
+        'paperPublishTips2' : '数据加载中...',
+        'paperPublishTips3' : '请先添加题目!',
+        'paperPublishTips4' : '您确定删除吗？',
+        'paperPublishTips5' : '当前大题下，有',
+        'paperPublishTips6' : '个小题，如果您删除大题将同时删除了该题型下所有小题!',
+        'paperPublishTips7' : '您确定删除吗？如果您删除大题将同时删除了该题型下所有的小题！',
+        'paperPublishTips8' : '删除题型失败',
+        'paperPublishTips9' : '删除题目失败',
+        'paperPublishTips10' : '分值不合法，请重新输入',
+        'paperPublishTips11' : '最多保留一位小数',
+        'paperPublishTips12' : '正在修改题型分数...',
+        'paperPublishTips13' : '请添加答案',
+        'paperPublishTips14' : '第 {0} 空答案',
+        'paperPublishTips15' : '正在保存...',
+        'paperPublishTips16' : '试卷名称不能为空！',
+        'paperPublishTips17' : '第一组数据里面选项内容为空!',
+        'paperPublishTips18' : '第一组数据选项不能相同',
+        'paperPublishTips19' : '第二组数据里面选项内容为空!',
+        'paperPublishTips20' : '第二组数据选项不能相同!',
+        'paperPublishTips21' : '请添加选项',
+        'paperPublishTips22' : '选项内容为空',
+        'paperPublishTips23' : '选项内容不能相同',
+        'paperPublishTips24' : '无选项',
+        'paperPublishTips25' : '请调整总分或任选题数，使总分能被任选题数整除且小题分数最多保留一位小数',
+        'paperPublishTips26' : '请设置最多选项数量',
+        'paperPublishTips27' : '更新标题成功',
+        'paperPublishTips28' : '更新标题失败',
+        'paperPublishTips29' : '题目保存成功。修改答案后学生分数会同步校正',
+        'reviseExceedThresholdTip' : '题目保存成功。若班级人数超过5000人则无法同步校正学生分数，请联系客服处理',
+        'paperPublishTips30' : '题型说明',
+        'paperPublishTips31' : '题干中空的数量不等于小题数量：题干中空的数量为：',
+        'paperPublishTips31_1' : '；小题数量为',
+        'paperPublishTips32' : '题干小题需连续编号',
+        'paperPublishTips33' : '请添加题干',
+        'paperPublishTips34' : '题干内容不能为空',
+        'paperPublishTips35' : '请设置答案',
+        'UploadSuc' : '上传成功',
+        'UploadError' : '添加到资料失败',
+        'checkAll': '全选',
+        'allclazz': '全部班级',
+        'addQuestionTip' : '点击题型按钮添加题目',
+        'ducutip': '系统将自动通知未交学生，督促其完成作业',
+        'ducuok': '督促',
+        'popCancel': '取消',
+        'allsubtip': '学生全部提交',
+        "pleaseEnterPassword":'请输入密码',
+        "passwordLengthTips":'密码长度不够',
+        "passwordCheckTips":'密码必须由数字和字母组成',
+        "tickPaper":'请勾选要移动的试卷',
+        "deletetesttips":'删除后可在回收站还原',
+        "revert":'还原',
+        "folder":'文件夹',
+        "examinationPaper":'试卷',
+        "deleteLibrary":'删除后无法恢复，确认删除？',
+        "checkPaper":'请勾选试卷',
+        "restorePaper":'还原试卷',
+        "now":'正在',
+        "recycleAll":'回收站全部试卷，可能需要一些时间...',
+        "restoreAll":'还原全部试卷',
+        "parentMoveCheck":'父文件夹不能移动到里面的子文件夹中!',
+        "alreadyExist":'此文件已在要移动到的目标文件夹中！',
+        "moveSelf":'文件夹不能移动至文件夹自身!',
+        "restoringPaperTips":'正在还原回收站全部考试，可能需要一些时间...',
+        "reversionTest":'还原考试',
+        "restoreAllTests":'还原全部考试',
+        "enterFolder":'请输入文件夹名称',
+        "enterPaper":'请输入试卷名称',
+        "importSuccess":'导入成功',
+        "importFailed":'导入失败，请稍后重试',
+        "selectFile":'请选择上传文件',
+        "word2007support":'暂不支持word2007',
+        "synchronization":'已发起列表数据同步，请稍后...',
+        'updateExamTimeTip': '修改设置后，可能会影响进行中的考试，确认修改？',
+        "randomNotSupportEvaluation":'随机抽题考试不支持生生互评!',
+        "class1":'班',
+        "zu":'组',
+        "setLimitTime":'请设置考试限时',
+        "timeLimitIncorrect":'限时提交设置不正确',
+        "sendSuccess":'发送成功',
+        "sendFail":'发送失败',
+        "zeroconfirm":'总分为0,确认要提交批阅结果吗？',
+
+        "paperPublishPCTips":'paperPublishPCTips',
+        "paperPublishPCTips1":'含有不支持的表情或字符',
+        "paperPublishPCTips2":'随机抽题考试不支持生生互评',
+        "paperPublishPCTips3":'随机抽题数量不能大于或等于题目总数量',
+        "paperPublishPCTips4":'您输入的完成任务点百分比不正确',
+        "paperPublishPCTips5":'请选择发放班级',
+        "paperPublishPCTips6":'请选择发放时间',
+        "paperPublishPCTips7":'请选择截止时间',
+        "paperPublishPCTips8":'考试结束时间小于开始时间',
+        "paperPublishPCTips9":'考试限时设置不正确',
+
+        "paperPublishPCTips10":'请选择定时发放时间',
+        "paperPublishPCTips11":'考试通知时间需早于考试开始时间',
+        "paperPublishPCTips12":'时限不能大于起始时间差',
+        "paperPublishPCTips13":'及格标准不能大于试卷满分',
+        "paperPublishPCTips14":'交卷时间限制需大于1分钟',
+        "paperPublishPCTips15":'交卷时间限制不能大于或等于考试限定时间',
+        "paperPublishPCTips16":'请设置考试码有效期',
+        "paperPublishPCTips17":'请输入互评开始时间',
+        "paperPublishPCTips18":'请输入互评结束时间',
+        "paperPublishPCTips19":'互评开始时间不能大于互评结束时间',
+
+        "paperPublishPCTips20":'互评开始时间必须大于考试结束时间',
+        "paperPublishPCTips21":'互评数量只能是1-9的整数',
+        "paperPublishPCTips22":'请先设置考试结束时间',
+        "paperPublishPCTips23":'互评开始时间需大于考试结束时间',
+        "paperPublishPCTips24":'互评结束时间小于互评开始时间',
+        "paperPublishPCTips25":'请输入正确的ip地址',
+        "paperPublishPCTips26":'请先设置互评开始时间',
+        "paperPublishPCTips27":'限时提交设置不正确',
+        "paperPublishPCTips28":'限时提交必须小于考试限时',
+        "paperPublishPCTips29":'限时进入设置不正确',
+        "paperPublishPCTips30":'限时进入必须小于考试限时',
+        "paperPublishPCTips31":'发放时间不能早于',
+        "paperPublishPCTips32":'有效期不能超过',
+        "paperPublishPCTips33":'限时进入设置不能大于8位数，请重新设置',
+        "paperPublishPCTips34":'请选择发放对象',
+        "paperPublishPCTips35":'请输入指定ip',
+        "paperPublishPCTips36":'确认发布考试？',
+        "paperPublishPCTips37_1":'当前试卷共',
+        "paperPublishPCTips37_2":'题，满分',
+        "paperPublishPCTips37_3":'分。发布后不可修改题量和分值，确认发布考试？',
+        'curSetting': '当前设置',
+        "unCheckDifferQuestionOption":'需先取消勾选“重做时重新抽题”设置项',
+        "unCheckKeepLastAnswerOption":'需先取消勾选“学生重考保留前一次考试的作答记录”设置项',
+        "retainOldTopicRelationTip2":'关联知识点后，题目中已关联的知识点将不会保留，会替换为新的知识点，确认关联?',
+        "changeMarkLimitTip":'已有学生参与互评，不支持修改评分范围',
+        "markLimitMinSet":'请设置学生主观题评分范围最小值',
+        "markLimitMaxSet":'请设置学生主观题评分范围最大值',
+        "markLimitMinBetween":'评分范围最小值需在0-100之间',
+        "markLimitMaxBetween":'评分范围最大值需在0-100之间',
+        "markLimitLessThanMax":'评分范围最小值需小于最大值',
+        "placeholderTitle":'输入题干（作文提纲，写作要求，中译英文本等）',
+        "writingplaceholder":'输入题干（作文提纲，写作要求等）',
+        "qbankOk":'知道了',
+        "recycleOk":'确定全部还原？',
+        "recycleOk1":'删除后无法恢复，确认全部删除？',
+        "Putaway": '收起',
+        "Spread": '展开',
+        "topicTipsAllDelete": '确认删除？',
+        "topicTIp6": '若该知识点下存在子级知识点将一并删除，确认删除？',
+        "courseDataTopicRelationTip": '关联知识点后，资料中已关联的知识点将不会保留，会替换为新的知识点，确认关联?',
+        "createSucc": '创建成功',
+        "invalidAction": '无效的操作',
+        "selfTestFailed": '自测试卷生成失败',
+        'exit2':'退出',
+        'questionNotEmpty':'题目不能为空，请先添加题目',
+        'settingNotSave':'当前设置内容未保存，若退出当前页面，可能不会保存您的设置内容',
+        'saveAndExit':'退出并保存',
+        'publish':'发布',
+        'forbidInputTextTips':'请设置允许学生上传的附件类型',
+        'weChatForbidInputTextTips':'微信作答不支持上传附件，请勾选拍照/录像或允许学生输入文本',
+        'gradeStandardTips':'请选择年级标准',
+        'literaryFormTips':'请选择文体',
+        'ruleTips':'请输入评分规则',
+        'Tuda':'答案',
+        'rightChoice':'对',
+        'wrongChoice':'错',
+        'knowledgePoint2':'知识点',
+        'pblScore':'分',
+        'emptyAnswer':'答案为空',
+        'emptyOptionValue':'选项内容为空',
+        'smartCommentNew1': '1.本功能支持导入基础题型：单选题、多选题、填空题、判断题、简答题、组合题型、完型填空、共用选项题。',
+        'smartCommentNew2': '2.若要导入组合题型、完型填空和共用选项题题型，请在题目前后使用一对“{{”、“}}”将内容标出；大题题干和小题题干之间不需要空行；大题和小题题干都需标注题号；小题答案可跟在小题题干后，并用空格与题干内容隔开。范例可参考推荐格式。',
+        'smartCommentNew3': '3.若要导入其他名称题型，可在题干前用“【自定义的题型名称】”标出，如：【名词解释】风雅颂。',
+        'smartCommentNew4': '4.导入支持文本、图片、公式(建议使用DOCX格式文档)。题目结构支持识别答案解析、难易度、知识点、课程目标。',
+        'smartCommentNew5': '5.若识别有误，可在左侧修改题目内容后重新识别，或下载推荐格式，按格式修改后重新导入识别。',
+        'smartCommentNew6': '6.支持编辑区直接输入文本',
+        'addTopicSuccessNew': '添加成功',
+        'addTopicFailTip': '添加失败',
+        'delTopicSuccess': '删除成功',
+        'delTopicFailTip': '删除失败',
+        'setTopicSuccess': '设置成功',
+        'setTopicFail': '设置失败',
+        'editTopicSuccessNew': '编辑成功',
+        'delTopic': '确认删除？',
+        'delTopic2': '若该分类下存在子级分类或知识点将一并删除，确认删除？',
+        'deleteTip1': '若该知识点下存在子级知识点将一并删除，确认删除？',
+        'editTopicFailV2': '编辑失败',
+        'addTopicFail': '添加知识点失败',
+        'scorePointsenterName': '请输入得分点',
+        'scorePointssaveName': '请保存得分点',
+        'scorePointsless10': '请输入少于10个得分点',
+        'scorePointsranging1_100': '请输入1-100的整数',
+        'scorePointsduplicates': '得分点有重复',
+        'scorePointsless50': '得分点名称需少于50个字',
+        'procedureCaseTips':'程序题用例输出不能为空',
+        'importCdTip2':'最多导入 100 个资料文件',
+        'noTopics':'暂无知识点',
+        'Noresultsfound':'暂无搜索结果',
+        'Selected':'已选',
+        'importCdTip6':'请选择要导入的资料',
+        'noContent':'暂无内容',
+        'importFailure':'导入失败',
+        'folderEmpty':'暂不支持下载空文件夹',
+        'finishStandardIntervalTimeNotice':'时间最小值为24小时，最大值为99。只允许填写正整数。',
+        'blankMutexTip':'学生作答每空答案顺序打乱也判正确',
+        'the':'第',
+        'saveQuestionTips':'请先保存当前题目',
+        'saveScoreTips':'需大于0且小于等于100',
+        'appForbidLowversionEnterNotes':'本次考试教师已设置禁止使用低版本手机APP考试，请升级最新版本',
+        'noSupportText' : '含有不支持的表情或字符',
+        'paperRepetitionInutTip': '请输入试卷重复率',
+        'piece': '份',
+        'endDrawing': '结束绘制',
+        'drawingArea': '绘制区域',
+        'globalView2': '全局显示',
+        'navigationView2': '导航显示',
+        'pchoose': '请选择',
+        'noData2': '无数据',
+        'resourceDatabase': '资源已添加到本课资料库',
+        'updateSuccess': '更新成功',
+        'filesLargerk': '文件大于500k',
+        'fileSize1': '文件大小不对。您只能上传小于等于',
+        'fileSize2': '尺寸的图片',
+        'uploadPictures2': '请上传图片',
+        'imageType': '图片类型必须是.gif,jpeg,jpg,png中的一种',
+        'uploadFailed': '上传失败',
+        'courseHeaderLogoOnlySupportFormat': '仅支持jpg/jpeg/gif/png格式',
+        'selectImportFile': '请选择要导入的文件',
+        'importing2': '从云盘导入只能选取一个文件！',
+        'unrecognizedKnowledge': '未识别到知识点',
+        'parseFailed': '识别失败',
+        'identificationSuccessful': '识别成功',
+        'aiImportNameEmpty': '知识点/分类名称不能为空',
+        'aiImportCategoryDuplicate': '分类名称重复',
+        'aiImportTopicDuplicate': '知识点名称重复',
+        'aiImportSetChild': '设为子级',
+        'aiImportSetSibling': '设为同级',
+        'aiImportNoMoveTarget': '未选择移动区域',
+        'aiImportMoveSuccess': '移动成功',
+        'aiImportFileFormatUnsupported': '文件格式不支持',
+        'smartImportUploadingTip': '题目上传中，请勿关闭页面',
+        'smartImportParseFailed': '文件解析失败，请检查文档格式',
+        'aiImportPleaseImportFile': '请先导入文件',
+        'aiImportGeneratingGraph': '正在生成图谱',
+        'aiImportFileSizeLimit': '文件大小不能超过{0}Mb',
+        'aiImportDetectedCategoryDuplicate': '检测到分类重复，分类名称为：{0}',
+        'aiImportDetectedTopicDuplicate': '检测到知识点重复，知识点名称为：{0}',
+        'aiImportParsingFile': '正在解析文件',
+        'aiImportGenerateGraph': '生成图谱',
+        'aiImportLoading': '正在加载，请稍后…',
+        'aiImportAllFiles': '全部文件',
+        'aiImportMaterialListFailed': '获取资料列表失败',
+        'aiImportTotalPrefix': '共',
+        'aiImportItemUnit': '个',
+        'aiImportNoFiles': '暂无文件',
+        'aiImportSharedFolder': '共享给我的文件夹',
+        'search2': '搜索',
+        'currentProgress': '正在同步，当前进度',
+        'syncing': '正在同步，请稍后查看',
+        'averageCompletionRate2': '平均完成率',
+        'averageMasteryRate2': '平均掌握率',
+        'SHing': '审核中',
+        'pleaseSelect': '请选择知识点',
+        'exportingImage': '图片导出中，请等待...',
+        'preceding2': '设为前置',
+        'following2': '设为后置',
+        'relating2': '设置关联',
+        'cancelPreceding': '取消前置',
+        'cancelFollowing': '取消后置',
+        'cancelRelating': '取消关联',
+        'outlineCollapseAll': '全部收起',
+        'outlineExpandAll': '全部展开',
+        'outlineDefaultOnly': '仅默认大纲模式支持转换',
+        'outlineNewSkillPoint': '新建技能点',
+        'outlineOperationFailedRetry': '操作失败，请重试',
+        'outlineSelectKnowledgePoint': '请选择知识点',
+        'outlineSelectMoveKnowledgePoint': '请选择要移动的知识点',
+        'outlineSelectCourse': '请选择课程',
+        'outlineSelectClass': '请选择班级',
+        'outlineSelectSyncCourse': '请选择要同步的课程',
+        'outlineMicroCourseImportUnavailable': '微课资源导入暂不可用，请稍后再试',
+        'outlineSelectKnowledgePoints': '请选择知识点',
+        'outlineEnterName': '请输入名称',
+        'outlineTeachingObjectivesTooLong': '教学目标超出500字',
+        'outlineParentHidden': '父级节点已隐藏，请先显示父级节点',
+        'outlineParentOpen': '父级节点已隐藏，请先显示父级节点',
+        'outlineWaitPreviousOperation': '请等待上一个操作完成',
+        'outlineGetFailedRetry': '获取数据失败，请重试',
+        'outlineRelationEdit': '编辑关系',
+        'outlinePrecedingKnowledgePoint': '前置知识点',
+        'outlineFollowingKnowledgePoint': '后置知识点',
+        'outlineRelatedKnowledgePoint': '关联知识点',
+        'outlineTextOverLimit': '已超出{0}个字',
+        'aiPaperQuesNumLimit': '当前试卷题量上限为{0}',
+        'aiPaperCheckEasyNum': '{0}\u8BF7\u8BBE\u7F6E{1}\u7684\u9898\u91CF\uFF08\u9700\u5927\u4E8E0\uFF09',
+        'aiPaperCheckEasyRequired': '{0}\u8BF7\u52FE\u9009\u96BE\u5EA6\u5E76\u8BBE\u7F6E\u9898\u91CF',
+        'aiPaperCheckScoreInput': '\u8BF7\u8F93\u5165\u5206\u503C',
+        'aiPaperCheckScoreBad': '\u5206\u6570\u9700\u5927\u4E8E0',
+        'aiPaperCheckScoreRequired': '{0}\u8BF7\u8BBE\u7F6E\u5206\u503C',
+        'aiPaperCheckScorePositive': '{0}\u5206\u503C\u9700\u5927\u4E8E0',
+        'aiPaperCheckTopicEmpty': '\u77E5\u8BC6\u70B9\u4E0D\u80FD\u4E3A\u7A7A',
+        'aiPaperCheckMasteryRate': '\u8BF7\u8F93\u5165\u77E5\u8BC6\u70B9\u5E73\u5747\u638C\u63E1\u7387',
+        'aiPaperCheckMasteryRateRange': '\u8BF7\u8F93\u51650-100\u7684\u6574\u6570',
+        'aiPaperCheckDecimal': '\u6700\u591A\u4FDD\u7559\u4E00\u4F4D\u5C0F\u6570',
+        'aiPaperCheckQuesNumEmpty': '\u8BF7\u8F93\u5165\u9898\u91CF',
+        'aiPaperCheckScoreEmpty': '\u8BF7\u8F93\u5165\u5206\u6570',
+        'aiPaperCheckPromptTooLong': '\u5F53\u524D\u8F93\u5165\u5185\u5BB9\u8D85\u8FC7{0}\u5B57\uFF0C\u8BF7\u4FEE\u6539\u540E\u91CD\u8BD5',
+        'aiPaperCheckPromptEmpty': '\u8BF7\u8F93\u5165\u5185\u5BB9...',
+        'aiPaperCheckTitleEmpty': '\u8BF7\u8F93\u5165\u9898\u76EE\u7684\u9898\u5E72',
+        'aiPaperCheckTitleTooLong': '\u9898\u5E72\u5185\u5BB9\u8D85\u51FA\u6700\u5927\u957F\u5EA6\uFF0C\u8BF7\u4FEE\u6539\u9898\u5E72\u5185\u5BB9',
+        'aiPaperCheckChoiceMax': '{0}\u6700\u591A{1}\u4E2A\u9009\u9879',
+        'aiPaperCheckBlankMax': '\u586B\u7A7A\u9898\u6700\u591A{0}\u4E2A\u7B54\u6848',
+        'aiPaperInputOption': '\u8F93\u5165\u9009\u9879\u5185\u5BB9',
+        'enterAnswer': '\u8F93\u5165\u7B54\u6848',
+        'aiPaperBlankIndex': '\u7B2C{0}\u7A7A',
+        'KnowledgePoints': '\u77E5\u8BC6\u70B9\uFF1A',
+        'aiPaperSavePaperSuccess': '\u5DF2\u52A0\u5165\u8BD5\u5377\u5E93',
+        'aiPaperSaveWorkSuccess': '\u5DF2\u52A0\u5165\u4F5C\u4E1A\u5E93',
+        'aiPaperDeleteHistoryConfirm': '\u786E\u8BA4\u5220\u9664\uFF1F',
+        'aiPaperDemandGrade': '\u9002\u7528\u5E74\u7EA7\u4E3A{0}',
+        'aiPaperDemandDifficulty': '\u96BE\u6613\u5EA6\u4E3A{0}',
+        'aiPaperDemandBias': '\u9898\u76EE\u504F\u5411{0}',
+        'aiPaperDemandLanguage': '\u51FA\u9898\u8BED\u8A00\u4E3A{0}\u3002',
+        'aiPaperDemandTypes': '\u9898\u578B\u5305\u542B{0}',
+        'aiPaperDemandQuesNum': '\u9898\u91CF\u5171{0}\u9053',
+        'aiPaperDemandScore': '\u6BCF\u9898{0}\u5206',
+        'aiPaperDemandTypeItem': '{0}{1}\u9053\uFF0C\u6BCF\u9898{2}\u5206',
+        'aiPaperDemandTypeItemDiff': '{0}{1}\u9053\uFF0C\u6BCF\u9898{2}\u5206\uFF0C\u96BE\u5EA6\u4E3A{3}',
+        'aiPaperDemandPrefix': '\u7EC4\u5377\u8981\u6C42\uFF1A',
+        'aiPaperDemandSuffix': '\u3002',
+        'aiPaperDemandJoiner': '\uFF0C',
+        'aiPaperGeneratingOutline': '\u6B63\u5728\u751F\u6210\u8BD5\u5377\u5927\u7EB2\u2026',
+        'aiPaperGeneratingWorkOutline': '\u6B63\u5728\u751F\u6210\u4F5C\u4E1A\u5927\u7EB2\u2026',
+        'aiPaperEasyViewTotal': '\u5171{0}\u9898',
+        'aiPaperEasyViewItem': '{0}{1}\u9898',
+        'aiPaperEasyViewWrap': '{0}\uFF08{1}\uFF09',
+        'aiPaperEasyViewJoiner': '\u3001',
+        'aiPaperSaving': '\u6B63\u5728\u4FDD\u5B58...',
+        'aiPaperLoadFail': '\u52A0\u8F7D\u5931\u8D25',
+        'multiplyChoice': '\u591A\u9009\u9898',
+        'blank': '\u586B\u7A7A\u9898',
+        'trueOrFalse': '\u5224\u65AD\u9898',
+        'Theanswercantbeempty': '\u7B54\u6848\u4E0D\u80FD\u4E3A\u7A7A',
+        'aiQuestion_setAnswer': '\u8BF7\u8BBE\u7F6E\u9898\u76EE\u7B54\u6848',
+        'aiQuestion_singleAnswer': '\u5355\u9009\u9898\u53EA\u80FD\u6709\u4E00\u4E2A\u7B54\u6848',
+        'outlineTopicNameInvalid': '知识点名称不符合要求',
+        'outlineTeachingObjectiveMaxLength': '教学目标不能超过500字',
+        'outlineImportErrorData': '请下载“导出错误数据”模板，修正文件中的问题并重新导入',
+        'xmindImportErrorCount': 'XMind 导入发现问题，请下载错误明细',
+        'outlineSelectChapter': '请选择章节',
+        'outlineUnsupportedFile': '暂不支持该格式文件',
+        'outlineRecycleBinSelectKnowledgePoint': '请选择知识点',
+        'topicTIp6': '若该知识点下存在子级知识点将一并删除，确认删除？',
+        'topicTipsAllDelete': '确认删除？',
+        'outlineLabelColon': '标签：',
+        'outlineRelationColon': '关联：',
+        'outlineShow': '显示',
+        'outlineHide': '隐藏',
+        'outlineOperationSuccess': '操作成功',
+        'outlineUnderReview': '已提交审核',
+        'outlineDeleteSuccess': '删除成功',
+        'outlineMaxTopicCount': '知识点数量已达到上限',
+        'outlineLevelRelationError': '知识点层级关系错误',
+        'outlineRelationTextTooLong': '关系描述不能超过20个字符',
+        'outlineSearchResultPrefix': '搜索“',
+        'outlineSearchResultSuffix': '”的结果：',
+        'outlineSearchResultTotal': '共',
+        'outlineExpandDescription': '展开',
+        'outlineCollapseDescription': '收起',
+        'outlineInputContent': '输入内容',
+        'outlineNewKnowledgePoint': '新建知识点',
+        'outlineMaxTopicPrefix': '知识点数量不能超过',
+        'outlineKnowledgePointUnit': '个',
+        'outlineMaxLevelPrefix': '层级不能超过',
+        'outlineLevelUnit': '级',
+        'outlineCannotAddChild': '技能点不支持添加子级',
+        'outlineSetRelation': '设置关联',
+        'outlineSetPreceding': '设为前置',
+        'outlineSetFollowing': '设为后置',
+        'outlineTooManyExport': '最多导出20个知识点',
+        'outlinePreviewParamError': '预览参数错误',
+        'outlineSourceCourse': '的来源课程',
+        'outlineConvertLoading': '转换中，请稍候',
+        'outlineDeleteLoading': '正在删除，请稍候',
+        'outlineDoNotClosePage': '请勿关闭页面',
+        'outlineCountUnit': '个',
+        'all2': '全部',
+        'totalScorePercentage': '分数百分比总和不能超过100%',
+        'addSys': '加分制',
+        'subtractSys': '减分制',
+        'scoreRuleAdd':'最高得',
+        'equalsAdd':'符合时加',
+        'scoreRuleSubtract':'最高扣',
+        'noEqualsSubtract':'不符合时扣',
+        'sonNoInputTips':'每个维度需至少添加一条得分点',
+        'resetval':'已设置',
+        'noEqualsSubtract':'不符合时扣',
+        'data2':'数据',
+        'importResult':'\u5171{0}\u6761{1}\uFF0C\u6210\u529F\u5BFC\u5165<span style=color: green>{2}<\/span>\u6761\u3002',
+        'importResult2':'\u5931\u8D25\u5BFC\u5165<span style=color: red>{0}<\/span>\u6761,',
+        'importResult3':'\u91CD\u590D\u5BFC\u5165<span style=color: red>{0}<\/span>\u6761\uFF0C<span style=color: red>\u7B2C{1}<\/span>\u884C\u91CD\u590D\uFF0C',
+        'importResult4':'我们将过滤这些数据。',
+        '重点':'重点',
+        '难点':'难点',
+        '考点':'考点',
+        '课程思政':'课程思政',
+        'parametersError':'参数有误请稍后重试',
+        'chooseKnowledge':'选择知识点',
+        'MobileKnowledgePoints':'选择移动的知识点',
+        'outlevel':'超出',
+        'hierarchicalLimit':'级层级限制',
+        'descriptionMaxLength':'输入已达上限：字',
+        'cdOnlyOne':'最多支持1个文件夹',
+        'cdCannotMixSelect':'文件夹和文件不支持混选',
+        'psubvolumeTitle':'请输入分卷名称',
+        'psubvolumeTitleTips':'分卷名称需小于20个字',
+        'psubvolumeDescriptionTips':'分卷描述需小于80个字',
+        'psubvolumeTitleCheck':'分卷名称不允许重复',
+        'pdelete':'请选择删除方式',
+        'pchoosegroup':'请选择分卷',
+        'checklr':'左边分数需小于等于右边分数',
+        'repeatSet':'重复设置',
+        'checkSection':'的最大值需小于等于上一个分数段的最小值',
+        'mustInput':'是必填项',
+        'examLevel':'考试等级',
+        'onlyOneClass':'部分可见，请至少选择一个班级',
+        'answerAiTips':'请您输入参考答案或得分点，作为AI批阅的评分标准。',
+        'reviewDimensionCheckTips':'维度评分比例和需等于100',
+        'ranging0_100':'请输入0-100的整数',
+        'scoreRuleTips1':'从基础分开始，根据作文的优点进行加分，最终得出总分（不超过满分）',
+        'scoreRuleTips2':'从满分开始，根据作文的不足之处进行扣分，最终得出总分（不低于最低分）',
+        'baseScore':'基础分',
+        'ZDF':'最低分',
+        'ZGF':'最高分',
+        'undoBackChooseTips':'请选择要撤销打回考试的学生',
+        'limitwords50':'字数不能超过50！',
+        'aiRemarkTips':'重新采用后，需点击页面下方【提交】保存最终分值。',
+        'tokenExpired':'验证超时，请刷新页面重试。',
+        'selectType':'请选择活动类型',
+        'allowStuDown':'允许学生下载',
+        'successTip':'复制成功',
+        'copyPaperLoading':'正在复制试卷......',
+        'randomPaperPublishLimitTip':'组卷下子卷数量超过200套暂不支持发布',
+        'randomPaperNoQbankPermission': '当前教师无题库权限，不支持随机组卷，请手动创建试卷或联系建课教师申请权限后使用',
+        'randomWorkNoQbankPermission': '当前教师无题库权限，不支持随机组卷，请手动创建作业或联系建课教师申请权限后使用',
+		'courseKnowledgePoints': '课程知识点',
+        'scoreMoreThan100': '存在分数大于100的参数',
+        'scoreBetween': '分数应在0-100之间',
+        courseCloneProcessing: '\u6B63\u5728\u5904\u7406\uFF0C\u60A8\u53EF\u4EE5\u7A0D\u540E\u5728\u201D\u6211\u7684\u8BFE\u7A0B\u201C\u5217\u8868\u4E2D\u70B9\u51FB\u67E5\u770B',
+        startCourseAgainMaintenance: '\u7CFB\u7EDF\u5347\u7EA7\u7EF4\u62A4\u4E2D\uFF0C\u7ED9\u60A8\u5E26\u6765\u7684\u4E0D\u4FBF\u656C\u8BF7\u8C05\u89E3',
+        'importCoursePrompt': '导入中，请稍后查看',
+        'importCourseAIPrompt': '导入中，AI助教知识库导入预计次日完成，请勿重复操作',
+        'point': '分',
+        'gradeTips': '等级设置需小于满分',
+        'pleaseEnter': '请输入',
+        'questionScore': '每题分数',
+        'randomSaveTips': '。已设置随机抽题，抽题后共',
+        'checkTips':'按题型抽题自定义分值总分需等于试卷总分，试卷总分',
+        'singleQuesLimitTime':'单题限时',
+        'groupLimitTime':'分卷限时',
+        'groupLimitTimeSaveTips1':'所有分卷统一限时：请输入限时',
+        'groupLimitTimeSaveTips2':'分卷限时总时长是',
+        'groupLimitTimeSaveTips3':'分钟，考试限时需大于',
+        'groupLimitTimeSaveTips4':'按分卷限时：请输入限时',
+        'minute':'分钟',
+        'groupLimitTips1':'该分组共',
+        'groupLimitTips2':'人，超过分组发放上限（',
+        'groupLimitTips3':'），将按',
+        'groupLimitTips4':'人发放。',
+        'publishLoadingTips':'发放中，请稍候…',
+        'publishUpdateLoadingTips':'修改中，请稍候…',
+        'examCommitmentCopyPending':'承诺书正在生成，请稍后再保存。',
+        'examCommitmentCopyFailed':'承诺书复制失败，请重新勾选后重试。',
+        'examCommitmentInvalidUrl':'承诺书地址无效，请取消后重新勾选。',
+        'bookTypeNotSupport':'该图书暂不支持加入资料，请尝试其他图书',
+        'batchScoreTips0':'本次作业及格标准为',
+        'batchScoreTips1':'分，共',
+        'batchScoreTips2':'名学生未达及格线，将被打回重做，是否确认？',
+        'batchScoreTips3':'分，该学生未达及格线，将被打回重做，是否确认？',
+        'batchScoreInvigilationMarkedTip':'被监考标记学生不支持批阅，请修改选中范围后重试',
+        'confirmAndReturn':'确认并打回',
+        'maxPaperTitleLengthTip':'试卷标题限字符以内',
+        'uploadFailedReason1':'类型不支持',
+        'mostSelect':'最多选',
+        'workquestion':'道题',
+        'pleaseChooseAiMarkRule':'请选择批阅规则',
+        'people2':'人',
+        'distributed':'已发放',
+        'comingSoon':'敬请期待',
+        'oralPracticeDesc2':'当前课程未开通此功能',
+        'featureUnavailable':'当前课程未开通此功能',
+        'submittedName':'姓名',
+        'studentIdAccount':'学号/工号',
+        'examReceiveTime':'领取时间',
+        'submittedTime':'提交时间',
+        'examConsumeTime':'考试用时',
+        'IP':'提交ip',
+        'status':'状态',
+        'reviewTime':'批阅时间',
+        'reviewer':'批阅人',
+        'submittedScore':'成绩',
+        'invigilationMark':'监考标记',
+        'Mark':'标记',
+        'operation':'操作',
+        'all':'全部',
+        'marking':'待批阅',
+        'completed':'已完成',
+        'received':'已领取',
+        'notReceived':'未查看',
+        'redo':'待重做',
+        'allgroups':'全部分组',
+        'nogrouping':'未分组',
+        'invigilation':'监考详情',
+        'return':'打回',
+        'puyue':'批阅',
+        'look':'查看',
+        'undoBack':'撤销打回',
+        'supervise':'督促',
+        'addtime':'加时',
+        'evaluationNumber':'互评份数',
+        'evaluationStudent':'互评学生',
+        'evaluationedStudent':'被互评的学生',
+        'nodata':'暂无数据',
+        'replaceQuestion':'换一题',
+        'topicRateErrorTip':'知识点掌握率和完成率之和不足100%',
+        'students':'学生',
+        'cancel':'取消',
+        'addAttachment':'添加附件',
+        'aiEval_oneClickEnhance': '一键完善',
+        'aiEval_fillTaskInfo': '填写任务信息',
+        'aiEval_generateRoleSettings': '生成角色设定',
+        'aiEval_generateEvaluationCriteria': '生成评分标准',
+        'aiEval_setWorkRequirements': '设置作品要求',
+        'aiEval_taskNameLabel': '任务名称',
+        'aiEval_taskNamePlaceholder': '请输入任务名称',
+        'aiEval_taskRequirementsLabel': '任务要求',
+        'aiEval_taskRequirementsPlaceholder': '请输入任务要求',
+        'aiEval_uploadAttachment': '上传附件',
+        'aiEval_lenient': '宽松',
+        'aiEval_moderatelyLenient': '较为宽松',
+        'aiEval_moderate': '适中',
+        'aiEval_moderatelyStrict': '较为严苛',
+        'aiEval_strict': '严苛',
+        'aiEval_card': '卡片',
+        'aiEval_type': '类型',
+        'aiEval_type_audio': '音频',
+        'aiEval_type_video': '视频',
+        'aiEval_type_document': '文档',
+        'aiEval_type_image': '图片',
+        'aiEval_type_cad': 'CAD',
+        'aiEval_cadRequirements': '仅支持单个 10MB 以内的 DWG 文件',
+        'aiEval_cadSubmissionSettings': 'CAD提交设置',
+        'aiEval_cadPlugin': '启用中望 CAD 评分插件',
+        'aiEval_cadPluginDescription': '开启后，使用中望 CAD 评分标准包进行自动评分',
+        'aiEval_cadStandardPackageRequired': '发布前需上传 ZIP 评分标准包（10MB以内）',
+        'aiEval_cadStandardPackageLabel': '评分标准包',
+        'aiEval_cadSelectedPackage': '已选择：',
+        'aiEval_selectCadStandardPackage': '选择 ZIP 评分标准包',
+        'aiEval_cadStandardPackageInvalid': 'CAD评分标准包仅支持单个 10MB 以内的 ZIP 文件',
+        'aiEval_cadMultiCardUnsupported': '多卡片模式不支持 CAD 类型',
+        'aiEval_cadConfigInvalid': 'CAD配置格式错误',
+        'aiEval_cadPluginUnavailable': '当前课程未开放 CAD 评分插件',
+        'aiEval_cadPublishPackageRequired': '开启 CAD 评分插件后必须上传有效的 ZIP 评分标准包',
+        'aiEval_cadTypeError': '仅支持 DWG 文件',
+        'aiEval_cadConvertFailed': 'DWG转换失败，请重新解析',
+        'aiEval_cadRetry': '重新解析',
+        'aiEval_cadUploading': '上传中，正在转换 DWG 文件',
+        'aiEval_cadParsing': 'CAD 解析中，请稍后查看',
+        'aiEval_cadParseFailed': 'CAD 解析失败，请检查 DWG 文件或联系教师后重试',
+        'aiEval_cadMetadataFailed': 'CAD 图形信息提取失败，请重新解析',
+        'aiEval_cadExpired': 'CAD 解析结果已过期，请重新解析',
+        'aiEval_cadParseReady': 'CAD 解析完成，等待最终评估',
+        'aiEval_cadEvaluating': '最终评价生成中，请稍后查看',
+        'aiEval_cadCompleted': '最终评价已完成',
+        'aiEval_evaluationCriteria': '评估参考',
+        'aiEval_addEvaluationCriteria': '添加评估参考',
+        'aiEval_precisionBasic': '基础',
+        'aiEval_precisionStandard': '标准',
+        'aiEval_precisionDetailed': '精细',
+        'aiEval_precisionUltimate': '极致',
+        'aiEval_visualContentAnalysis': '画面内容分析',
+        'aiEval_audioVideoAnalysis': '音视频综合分析',
+        'aiEval_selectVideoAnalysisPresetFor': '【{0}】请选择视频分析预设',
+        'aiEval_selectVideoAnalysisModeFor': '【{0}】请选择视频分析模式',
+        'aiEval_selectVideoAnalysisPrecisionFor': '【{0}】请选择视频分析精度',
+        'aiEval_selectVideoDurationLimitFor': '【{0}】请选择视频时长上限',
+        'aiEval_precisionDurationMismatchFor': '【{0}】视频分析精度与时长不匹配',
+        'aiEval_selectAnalysisPrecision': '请选择分析精度',
+        'aiEval_selectAnalysisModeFirst': '请先选择分析模式',
+        'aiEval_precisionHint': '{0}精度，最佳适配时长为{1}分钟以内的视频',
+        'aiEval_minutes': '{0}分钟',
+        'aiEval_pleaseSelect': '请选择',
+        'aiEval_unmatched': '未匹配',
+        'aiEval_loadVideoPresetsFailed': '加载视频分析预设失败',
+        'aiEval_referenceFilesSameType': '评估参考只支持上传同一类型的文件',
+        'aiEval_cardWithNumber': '卡片{0}',
+        'aiEval_pastedAttachment': '粘贴附件',
+        'aiEval_parsingStatus': '解析中...',
+        'aiEval_parseFailedStatus': '解析失败',
+        'aiEval_dimension': '评分维度',
+        'aiEval_score': '分数',
+        'aiEval_dimensionDescription': '维度描述',
+        'aiEval_addCriteria': '添加评分标准',
+        'aiEval_scoringMode': '评分模式',
+        'aiEval_publishSet': '发放设置',
+        'aiEval_targetAudience': '发放对象',
+        'aiEval_selectClass': '选择班级',
+        'aiEval_passingScore': '达标标准',
+        'aiEval_completionCriteria': '达标标准',
+        'aiEval_scoreThresholdLabel': 'AI实践成绩达到',
+        'aiEval_score1': '得分',
+        'aiEval_scoreInputSuffix': '分',
+        'aiEval_strengths': '优点',
+        'aiEval_weaknesses': '缺点',
+        'aiEval_thresholdDescription': '达到标准分数后，认为学生完成了此实践任务，并按任务完成个数/任务完成率统计综合成绩',
+        'aiEval_validPeriod': '有效时段',
+        'aiEval_selectStartTime': '请选择开始时间',
+        'aiEval_selectEndTime': '请选择结束时间',
+        'aiEval_scoreRule': '分数要求',
+        'aiEval_multipleAttempts': '学生多次练习',
+        'aiEval_use': '取',
+        'aiEval_useAverage': '平均分',
+        'aiEval_useHighest': '最高分',
+        'aiEval_useLast': '最后一次练习分数',
+        'aiEval_asFinalScore': '为最终成绩',
+        'aiEval_advancedSettings': '高级设置',
+        'aiEval_resultVisible': '任务截止后才能看到评估结果',
+        'aiEval_resultViewPermission': '成绩权限',
+        'aiEval_resultViewAfterSubmit': '任务提交后即可查看评估结果',
+        'aiEval_resultViewAfterDeadline': '任务截止后才能查看评估结果',
+        'aiEval_resultViewForbidden': '不允许学生查看评估结果',
+        'aiEval_resultViewDeadlineRequired': '未设置任务截止时间，不能选择任务截止后查看评估结果',
+        'aiEval_resultViewChangedAfterSubmit': '成绩权限已改为“任务提交后即可查看评估结果”',
+        'aiEval_resultViewChangedAfterDeadline': '成绩权限已改为“任务截止后才能查看评估结果”',
+        'aiEval_reminderBeforePrefix': '任务结束前',
+        'aiEval_reminderBeforeSuffix': '小时发通知提醒未交学生',
+        'aiEval_repeatReminderPrefix': '每隔',
+        'aiEval_repeatReminderSuffix': '小时再次发送提醒',
+        'aiEval_repeatReminderTip': '重复提醒时间不可超过总时间，若学生已完成任务，将不再提醒',
+        'aiEval_reminderIntegerRange': '请输入1～72的整数',
+        'aiEval_firstReminderMax': '首次提醒时间不能超过72小时',
+        'aiEval_repeatReminderMax': '重复提醒间隔不能超过72小时',
+        'aiEval_repeatLessThanFirst': '重复提醒间隔必须小于首次提醒时间',
+        'aiEval_repeatMaxCount': '最多可重复提醒10次',
+        'aiEval_firstReminderRequired': '请设置首次提醒时间',
+        'aiEval_repeatReminderRequired': '请设置重复提醒间隔',
+        'aiEval_reminderEndTimeRequired': '开启截止提醒必须设置截止时间',
+        'aiEval_firstReminderMustBeFuture': '提醒首次触发时间不能早于当前时间',
+        'aiEval_notAllowPaste': '学生练习不允许粘贴内容到对话框',
+        'aiEval_notAllowPasteTips': '本练习不允许粘贴外部内容，请手动输入进行对话',
+        'aiEval_continueUpload': '继续上传',
+        'aiEval_reupload': '重新上传',
+        'aiEval_videoTranscoding': '视频转码中...',
+        'aiEval_audioTranscoding': '音频转码中...',
+        'aiEval_videoUploading': '视频上传中...',
+        'aiEval_answerRecords': '作答记录',
+        'aiEval_currentScore': '本次得分',
+        'aiEval_scoreHistory': '历史记录',
+        'aiEval_setupVoiceCall': '设置语音通话',
+        'aiEval_setDialogueForm': '设置对话形式',
+        'aiEval_onlineSearchOnlyText': '联网搜索仅支持文字对话，已自动关闭',
+        'aiEval_issueFeedback': '问题反馈',
+        'aiEval_feedbackDesc': '请描述你的问题或建议',
+        'aiEval_feedbackTips': '我们将收集您的反馈以及问题，为您提供更好的帮助',
+        'aiEval_evaluateCompleted': '评估完成',
+        'aiEval_resultViewingForbiddenCompleted': '评估已完成',
+        'aiEval_evalResultLater': '评估已完成，请在任务截止后查看评估结果',
+        'aiEval_evaluateSaveFailed': '评估失败，保存结果失败',
+        'aiEval_evaluateFailed': '评估失败，请稍后再试',
+        'aiEval_evaluateUnknownError': '评估失败，未知错误',
+        'aiEval_enterTitle': '请输入标题',
+        'aiEval_titleTooLong': '标题不能大于',
+        'aiEval_enterRequirement': '请输入要求',
+        'aiEval_requirementTooLong': '要求不能大于',
+        'aiEval_tooLongSuffix': '个字符',
+        'aiEval_pleaseAddCriteria': '请添加评分标准',
+        'aiEval_pleaseInput': '请输入',
+        'aiEval_dimensionName': '维度名称',
+        'aiEval_dimensionDesc': '维度描述',
+        'aiEval_scoreInt': '整数分数',
+        'aiEval_totalScoreMustBe100': '评分标准总分必须为100',
+        'aiEval_enterWorkRequirement': '请输入作品要求',
+        'aiEval_minCards': '作品最少添加',
+        'aiEval_maxCards': '作品最多添加',
+        'aiEval_maxCardsSuffix': '个',
+        'aiEval_saveCardTitle': '请保存作品要求标题',
+        'aiEval_enterCardTitle': '请输入作品要求标题',
+        'aiEval_cardTitleTooLong': '作品要求标题不能大于',
+        'aiEval_selectRequirementType': '请选择要求类型',
+        'aiEval_invalidUploadQuantity': '上传数量不正确',
+        'aiEval_enterCardSubmission': '请输入提交要求',
+        'aiEval_submissionTooLong': '提交要求不能大于',
+        'aiEval_saveFail': '保存失败,请稍后再试',
+        'aiEval_saveSuccess': '保存成功',
+        'aiEval_saveSuccessToLibrary': '保存成功，请去实践库继续编辑或发布',
+        'aiEval_saveSyncing': '已保存，正在同步……',
+        'aiEval_syncTriggerFailed': '源任务保存成功、同步触发失败',
+        'aiEval_loadFail': '加载失败',
+        'aiEval_maxUploadFiles': '最多允许上传',
+        'aiEval_fileTypeInconsistent': '上传的文件类型不一致，请选择相同类型的文件。',
+        'aiEval_fileTypeMismatch': '上传的作品类型不符合当前要求，请重新上传',
+        'aiEval_fileCardTypeMismatch': '“{0}”中的作品类型不符合当前要求，请重新上传',
+        'aiEval_maxUploadFilesSuffix': '个文件',
+        'aiEval_selectFiles': '请选择要上传的文件',
+        'aiEval_imageTooLarge': '存在超过10MB的图片',
+        'aiEval_fileParseFail': '存在解析失败的文件',
+        'aiEval_fileParsing': '附件解析中，请等待解析完成后再保存或发布',
+        'aiEval_mediaUploadDisabled': '当前不允许上传视频或音频',
+        'aiEval_maxKnowledgePoints': '最多关联5个知识点',
+        'aiEval_modifySuccess': '修改成功',
+        'aiEval_modifyFail': '修改失败,请稍后再试',
+        'aiEval_notSupportType': '不支持的文件类型。仅支持',
+        'aiEval_maxImageSize': '图片最大支持10MB',
+        'aiEval_maxDocumentSize': '文档最大支持10MB',
+        'aiEval_maxWordPdfSize': 'Word/PDF最大支持10MB',
+        'aiEval_maxPresentationSize': 'PPT最大支持100MB',
+        'aiEval_fileSizeTooLarge': '文件大小超过限制',
+        'aiEval_maxAudioSize': '音频最大支持100MB',
+        'aiEval_maxVideoSize': '视频最大支持1GB',
+        'aiEval_confirmCloseEval': '正在评估中，确定要退出吗？',
+        'aiEval_uploadSuccess': '上传成功',
+        'aiEval_deleteSuccess': '删除成功',
+        'viewSettings': '查看设置',
+        'aiEval_editTask': '编辑任务',
+
+        'aiEval_english': '英语',
+        'aiEval_japanese': '日语',
+        'aiEval_spanish': '西班牙语',
+        'aiEval_thai': '泰语',
+        'aiEval_vietnamese': '越南语',
+        'aiEval_mandarin': '普通话',
+        'aiEval_french': '法语',
+        'aiEval_german': '德语',
+        'aiEval_korean': '韩语',
+        'aiEval_russian': '俄语',
+        'aiEval_italian': '意大利语',
+        'aiEval_arabic': '阿拉伯语',
+        'aiEval_scenarioDialogue': '情景对话',
+        'aiEval_wordReadingPractice': '单词跟读',
+        'aiEval_encouraging': '亲切鼓励',
+        'aiEval_neutral': '中性客观',
+        'aiEval_rigorousProfessional': '严谨专业',
+        'aiEval_word': '单词',
+        'enterTip2': '请输入标题',
+        'aiEval_oralTip1': '\u8F93\u5165\u5305\u542B\u975E\u6CD5\u5B57\u7B26\uFF0C\u8BF7\u53EA\u8F93\u5165\u5B57\u6BCD\u3001\u9017\u53F7\u3001\u7A7A\u683C\u548C\u6487\u53F7\uFF08\u5982\uFF1Aits\uFF09',
+        'aiEval_oralTip2': '出题要求最大可录入1000个字符，请修改后重试',
+        'aiEval_oralTip3': '最大可录入50个单词，请修改后重试',
+        'aiEval_oralTip4': '请录入',
+        'aiEval_oralTip5': '词语内容过长，请减少字数',
+        'aiEval_oralTip6': '请输入音标',
+        'aiEval_oralTip7': '请上传音频文件',
+        'aiEval_oralTip8': '生成单词失败',
+        'aiEval_oralTip9': '请求失败',
+        'aiEval_oralTip10': '网络异常',
+        'aiEval_oralTip11': '请输入单词',
+        'aiEval_oralTip12': '快速录入成功',
+        'aiEval_oralTip13': '快速录入超时，请减少数量或分批录入 ',
+        'aiEval_oralTip14': '第',
+        'aiEval_oralTip15': '个单词',
+        'aiEval_oralTip16': '快速导入单词',
+        'aiEval_oralTip17': '处理失败',
+        'aiEval_oralTip18': '请输入有效单词',
+        'aiEval_oralTip19': '合成失败，已跳过',
+        'aiEval_oralTip20': '操作失败：只允许单词跟读合成语音',
+        'aiEval_oralTip21': '参数错误',
+        'aiEval_oralTip22': '未授权',
+        'aiEval_oralTip23': '标题不能大于',
+        'aiEval_oralTip24': 'AI的对话要求不能大于',
+        'aiEval_oralTip25': '请选择语言',
+        'aiEval_oralTip26': '开场白不能大于',
+        'aiEval_oralTip27': '请输入对话要求',
+        'aiEval_oralTip28': '对话要求不能大于',
+        'aiEval_oralTip29': '请输入AI的对话要求',
+        'aiEval_oralTip30': '请选择音色',
+        'aiEval_oralTip31': '请完善评分标准',
+        'aiEval_oralTip32': '评分标准不能大于',
+        'aiEval_oralTip33': '任务说明不能大于',
+        'aiEval_oralTip34': '请录入朗读内容',
+        'volumeSettingCheck':'请设置分卷组卷信息',
+        
+        'aiEval_settingMethod':'设置方式',
+        'aiEval_setRatingDetails':'设置评分明细',
+        'aiEval_assessmentAppSettings':'设置评估应用',
+        'aiEval_publishFailedTryAgainLater':'发布失败,请稍后再试',
+        'aiEval_updatePublishSettingsFailedTryAgainLater':'修改发布设置失败,请稍后再试',
+        'aiEval_pleaseSetTargetStandard':'请设置达标标准',
+        'aiEval_targetStandardError':'达标标准设置错误',
+        'aiEval_targetStandardRangeError':'达标标准请输入0~100的数字',
+        'aiEval_scoreRequirementError':'分数要求设置错误',
+        'aiEval_selectStartDate':'请选择开始日期',
+        'aiEval_endDateAfterStartDateError':'结束时间必须晚于开始时间',
+        
+        'aiEval_queryFailedTryAgain':'查询失败,请稍后再试',
+        'aiEval_publishedTaskCannotDelete':'已发布的任务，无法删除',
+        'aiEval_deleteFailedTryAgain':'删除失败,请稍后再试',
+        'aiEval_restoreFailedTryAgain':'还原失败,请稍后再试',
+        'aiEval_taskInfoIncomplete':'请完善任务信息后发布',
+        'publishok':'发布成功',
+        'aiEval_cancelSuccess':'取消成功',
+        'aiEval_cancelFailed':'取消失败,请稍后再试',
+        'aiEval_publishFailed':'发布失败',
+        'aiEval_minAnswerCountLimit':'允许设置的作答次数最小为',
+        'aiEval_maxAnswerCountLimit':'允许设置的作答次数最大为',
+        'aiEval_allowStudentAnswer':'允许学生作答该实践任务',
+        'aiEval_answerTimes':'作答次数',
+        'times':'次',
+        
+        'aiEval_selectMode':'请选择模式',
+        'aiEval_selectAssessmentApp':'请选择评估应用',
+        'aiEval_maxSelection':'最多选择',
+        'aiEval_knowledgeBases':'个知识库',
+        'aiEval_taskSubmittedNoChat':'任务已提交，无法再进行对话',
+        'aiEval_maxSessionLengthExceeded':'超过最大会话字数限制',
+        'aiEval_shortenOrSplitReply':'请删减您的回复或分多次发送',
+        'aiEval_loadFailed':'加载失败,请稍后再试',
+        'aiEval_submitFailed':'提交失败,请稍后再试',
+        'aiEval_summary':'总结',
+        'aiEval_swotAnalysis':'优缺点分析',
+        'a5':'建议',
+        'aiEval_singleFileUploadOnly':'一次只能上传一个文件',
+        'aiEval_livelyFemaleVoice':'灵动女声',
+        'aiEval_sweetFemaleVoice':'甜美女声',
+        'aiEval_calmMaleVoice':'沉稳男声',
+        'aiEval_magneticMaleVoice':'磁性男声',
+        'aiEval_youthFemaleVoice': '青年女声',
+        'aiEval_youthMaleVoice': '青年男声',
+        'aiEval_guangdongVoice': '粤语阿清',
+        'aiEval_josephChenVoice': '闽南阿伯',
+        'aiEval_usEnglishVoice': '美式英语',
+        'aiEval_ukEnglishVoice': '英式英语',
+        'aiEval_tagAntiInterrupt': '抗打断',
+        'aiEval_tagMultilingual': '多语种',
+        
+        'aiEval_defaultBackground':'默认背景',
+        'aiEval_hospitalCorridor':'医院走廊',
+        'aiEval_hospitalWard':'医院病房内',
+        'aiEval_courtroom':'法庭',
+        'aiEval_laboratory':'实验室',
+        'aiEval_classroomAfternoon':'午后教室',
+        'aiEval_teacherOffice':'教师办公室',
+        'aiEval_meetingRoom':'会议室',
+        'aiEval_artStudio':'画室',
+        'aiEval_productionFloor':'生产车间',
+        'aiEval_enterAgentRole':'请填写智能体角色',
+        'aiEval_enterStudentRole':'请填写学生角色',
+        'aiEval_enterDialogueRequirements':'请填写对话要求',
+        'aiEval_studentRoleLimitExceeded':'学生角色不能大于',
+        'aiEval_agentRoleLimitExceeded':'智能体角色不能大于',
+        'aiEval_enterDialogueScene':'请输入对话情景',
+        'aiEval_dialogueSceneTooLong':'对话情景不能大于',
+        'aiEval_enterDimensionName':'请输入维度名称',
+        'aiEval_enterDimensionDesc':'请输入维度描述',
+        'aiEval_enterIntegerScore':'请输入整数分数',
+        'aiEval_maxAttachments':'最多上传5个附件',
+        'aiEval_callDurationLimitError':'通话限制时长错误',
+        'aiEval_avatarSelectionError':'形象选择错误',
+        'aiEval_voiceToneError':'音色选择错误',
+        'aiEval_avatarCreated':'生成头像成功',
+        'aiEval_avatarCreationFailed':'生成头像失败',
+        'aiEval_avatarCreationFailedRetry':'生成头像失败，请重试',
+        'aiEval_wanwan':'婉婉',
+        'aiEval_doctorChen':'陈医生',
+        'aiEval_patientXiaoLi':'患者小李',
+        'aiEval_roleSetting':'角色设定',
+        'aiEval_dialogueBackground':'对话背景',
+        'aiEval_dialogueGoal':'对话目标',
+        'aiLoad':'正在加载，请稍候…',
+        'changeSuccess':'更改成功',
+        'CET_4':'CET-4 （英语四级）',
+        'DELE_A1':'DELE A1',
+        'DELF_A1':'DELF A1',
+        'systemDefault':'系统默认',
+        'dimensionsRepetitive':'评分维度重复',
+        'dimensionsEnterName':'请输入评分维度',
+        'dimensionsLess50':'评分维度名称需少于50个字',
+        'dimensionsLessStart':'评分维度名称需少于',
+        'dimensionsLessEnd':'个字',
+        'dimensionsEntryBaseScore':'请输入基础分',
+        'dimensionsEntryLowScore':'请输入最低分',
+        'dimensionsAiLoading':'AI生成中，请稍后...',
+        'aiEval_codeEditorSettings':'代码编辑设置',
+        'aiEval_hideUsecase':'学生作答不展示用例',
+        'aiEval_forbidUseAssistant':'学生作答不允许使用编程助手',
+        'aiEval_hideRevisedCode':'评估结果不展示修改后代码',
+        'aiEval_hideUploadFile':'学生作答不允许上传文件',
+        'aiEval_codeEditorNotAllowPaste':'学生作答不允许粘贴答案',
+        'shortQuestionContentCheckTips1':'公式图片有误，请重新编辑或识别公式',
+        'shortQuestionContentCheckTips2':'图片格式不支持，请下载图片后重新上传',
+        'shortQuestionContentCheckTips3':'图片分辨率过低，请重新上传题目中的公式或图片',
+        'shortQuestionContentCheckTips4':'图片分辨率过高(超过3600万像素），请压缩后重新上传',
+        'aiImageCheckLoadFailed':'图片加载失败，请重试或重新上传',
+        'aiImageCheckTimeout':'图片检查超时，请重试',
+        'createParallelPaperLimitTips':'最多支持20套子卷！',
+        'createParallelPaperMinTips':'请添加试卷！',
+        'deleteFailureTip':'删除失败,稍后再试',
+        'aiReviewCheckTips':'AI批阅功能需在考试开始前或结束后才能开启',
+        'motherCourseMappingTip':'本课程为映射课，内容自动从原课同步，不可编辑',
+        'numberOfSwitches':'系统当前仅支持每天切换两次，您已超出切换次数',
+        'scoreweighttitle':'总权重需 100%，当前总和',
+        'confirmAutoPaper':'确认组卷',
+        'confirmRegenerateTestPaper':'是否重新生成试卷？',
+        'qbankScoreReviewTip':'“试卷总分不等于 100 分，将无法提交审核！”，允许保存试卷。',
+        'aiEval_functionImplementation':'功能实现',
+        'aiEval_selectProgramLang':'请选择程序语言',
+        'aiEval_functionStandard':'代码是否准确实现核心功能且无逻辑漏洞，是否自主定义合理的输入输出规则并严格执行，能否兼容自主设计的典型场景。',
+        'aiEval_codeQuality':'代码质量',
+        'aiEval_codeQualityStandard':'代码无语法错误、格式规范，命名和注释清晰、结构合理，无重复或无效逻辑。',
+        'aiEval_problemIntegrity':'问题考虑完整性',
+        'aiEval_problemIntegrityStandard':'代码是否考虑自主设计下的极端情况和潜在错误，是否有防御性代码，体现对程序健壮性的考虑。',
+        'aiEval_innovationOptimization':'创新与优化',
+        'aiEval_innovationStandard':'代码在功能正确的前提下是否优化了效率，是否具备可复用性和可维护性，是否体现对任务需求的深度思考。',
+        'aiEval_topicCompletion':'题目要求完成度',
+        'aiEval_topicStandard':'代码是否全面满足题目所有显性要求，能否通过全部测试用例，实现的功能与题目核心目标是否完全一致。',
+        'aiEval_codeQualityStandard2':'代码无语法错误、格式规范，命名和注释清晰、结构合理，无重复或无效逻辑，长度与题目复杂度匹配。',
+        'aiEval_problemIntegrityStandard2':'代码是否处理题目隐含的边界情况和潜在错误场景，能否避免因异常输入崩溃，符合题目对健壮性的要求。',
+        'aiEval_innovationStandard2':'代码在满足功能的前提下是否优化了效率，是否具备可复用性和可维护性，是否体现对任务需求的深度思考。',
+        'aiEval_selectProgramLang':'请选择程序语言',
+        'aiEval_averageScore':'取平均分',
+        'aiEval_maxScore':'取最高分',
+        'aiEval_minScore':'取最低分',
+        'aiEval_testCase':'用例',
+        'aiEval_easy':'易',
+        'aiEval_medium':'中',
+        'aiEval_hard':'难',
+        'aiEval_accepted':'Accepted（运行通过）',
+        'aiEval_wrongAnswer':'Wrong Answer（运行结果错误）',
+        'aiEval_runTimeError':'RunTime Error(程序运行出错)',
+        'aiEval_timeLimitExceeded':'Time Limit Exceeded（超时，程序没在规定时间内出答案）',
+        'aiEval_memoryLimitExceeded':'Memory Limit Exceeded（超内存，程序没在规定空间内出答案）',
+        'aiEval_compileError':'Compile Error（编译出错）',
+        'aiEval_presentationError':'presentation error（输出格式错）',
+        'aiEval_serverTimeout':'server timeout（程序运行出错，请调试后重新运行）',
+        'aiEval_serverNonsupport':'server nonsupport（编译服务不支持该程序语言）',
+        'aiEval_copyFailedNotInit':'复制失败：编辑器未初始化',
+        'aiEval_codeCopied':'代码已复制',
+        'aiEval_copyFailed':'复制失败',
+        'aiEval_generateFailed':'生成失败',
+        'aiEval_selectTopic':'请选择题目',
+        'aiEval_caseOutputNotNull':'程序题用例输出不能为空',
+        'aiEval_selectAnswerLang':'请选择参考答案的语言',
+        'aiEval_selectTemplateLang':'请选择作答模板的语言类型',
+        'aiEval_difficultyTypeError':'难易度类型有误',
+        'aiEval_maxAssociate':'最多关联',
+        'aiEval_knowledgePointsUnit':'个知识点',
+        'aiQuestionKnowledgePointUnit':'个知识点',
+        'aiEval_labelUnit':'个标签',
+        'aiEval_testPassed':'测试通过',
+        'aiEval_pleaseSelectProgramLang':'请选择程序语言！',
+        'aiEval_pleaseInputProgramCode':'请输入程序代码！',
+        'aiEval_running':'正在运行',
+        'aiEval_checking':'正在检查',
+        'aiEval_runServiceError':'调用程序运行服务异常！',
+        'aiEval_run':'运行',
+        'aiEval_check':'检查',
+        'aiEval_runPassed':'运行通过',
+        'aiEval_compilePassed':'编译通过',
+        'aiEval_testNotPassed':'测试未通过',
+        'aiEval_copySuccess':'复制成功',
+        'aiEval_codeNotNull':'代码不能为空',
+        'aiEval_ask':'提问',
+        'aiEval_askProgramAssistant':'向编程助手提问:',
+        'aiEval_analysis':'分析',
+        'aiEval_optimize':'优化',
+        'aiEval_annotation':'注释',
+        'aiEval_codeAnalysis':'代码分析:',
+        'aiEval_codeOptimization':'代码优化:',
+        'aiEval_codeAnnotation':'代码注释:',
+        'aiEval_runResult':'运行结果',
+        'aiEval_selfTestRun':'自测运行',
+        'aiEval_runExceptionRetry':'运行过程中发生异常，请重试！',
+        'aiEval_submittedNoAnswer':'任务已提交，无法再进行作答',
+        'aiEval_answerContentLimit':'作答内容不得超过',
+        'aiEval_charactersUnit':'字符',
+        'aiEval_evaluateFailed2':'评估失败',
+        'aiEval_pleaseOperateLater':'正在评估中，请稍后操作',
+        'aiEval_aiContentTips':'内容由AI生成，仅供参考',
+        'aiEval_aiProgramGenerate':'AI程序生成',
+        'aiEval_aiProgramOptimize':'AI程序优化',
+        'aiEval_prompt':'提示',
+        'aiEval_closePopup':'关闭弹窗',
+        'aiEval_coverAnswerConfirm':'检测到参考答案区域有内容，AI程序生成内容会覆盖已有内容，确认生成？',
+        'aiEval_confirm':'确认',
+        'aiEval_cancel':'取消',
+        'pleaseSelectProgramLanguage':'请选择程序语言',
+        'enterContent':'请输入试题的题干',
+        'aiEval_pleaseAddTestCase':'请添加测试用例！',
+        'aiEval_pleaseInputAnswer':'请输入答案！',
+        'aiEval_networkError':'网络错误',
+        'aiEval_onlyProgramTopic':'只能选取程序题',
+        'aiEval_paramExceptionRetry':'参数异常，请重试',
+        'aiEval_coverSupportFormats':'支持jpg/jpeg/gif/png格式',
+        'aiEval_avatarUploadTitle':'上传自定义形象',
+        'aiEval_avatarEditTitle':'编辑形象',
+        'aiEval_avatarNameLabel':'形象名称',
+        'aiEval_avatarNamePlaceholder':'请输入角色姓名',
+        'aiEval_avatarNameRequired':'请输入形象名称',
+        'aiEval_avatarDefaultImage':'默认形象',
+        'aiEval_avatarUploadImage':'上传图片',
+        'aiEval_avatarStaticFormatTip':'支持 JPG、PNG、GIF 格式，最大5MB',
+        'aiEval_avatarStaticHint':'用于形象库和设置页展示',
+        'aiEval_avatarMotionImage':'通话动态形象',
+        'aiEval_avatarOptional':'（选填）',
+        'aiEval_avatarUploadMotion':'上传动态图片',
+        'aiEval_avatarMotionFormatTip':'支持 GIF 格式，最大5MB',
+        'aiEval_avatarMotionHint':'用于语音通话时呈现角色动作',
+        'aiEval_avatarReupload':'重新上传',
+        'aiEval_avatarSaveToCourse':'同时保存至课程形象库',
+        'aiEval_avatarSaveApply':'保存并应用',
+        'aiEval_avatarSavedToCourse':'形象已应用并保存至课程形象库',
+        'aiEval_avatarApplied':'形象已应用',
+        'aiEval_avatarDeleteTitle':'删除形象',
+        'aiEval_avatarDeleteTip':'删除后，该形象将从课程形象库中移除',
+        'aiEval_avatarDeleteBtn':'删除',
+        'aiEval_avatarDeleted':'已从课程形象库删除',
+        'aiEval_avatarNotExist':'该形象已被删除',
+        'aiEval_avatarUpdated':'角色形象已更新',
+        'aiEval_avatarUpdatedRemoved':'角色形象已更新并移出课程形象库',
+        'aiEval_avatarDeleteMsg':'确定删除"%s"吗？',
+        'aiEval_courseAvatarLibrary':'课程形象库',
+        'aiEval_uploadAvatar':'上传形象',
+        'aiEval_edit':'编辑',
+        'aiEval_delete':'删除',
+        'aiEval_avatarStaticRequired':'请上传默认形象',
+        'aiEval_avatarSizeLimit':'文件大小不能超过 5MB',
+        'aiEval_avatarStaticFormatError':'请上传 JPG、PNG 或 GIF 格式的图片',
+        'aiEval_avatarMotionFormatError':'请上传 GIF 格式的动态图片',
+        'aiEval_avatarLoadFailed':'图片加载失败，请重试',
+        'save':'保存',
+        'aiEval_coverSizeLimit':'建议图片大小不超过5M',
+        'aiEval_enterTitleFirst':'请先输入任务名称',
+        'aiEval_aiGenerate':'AI生成',
+        'aiEval_regenerate':'再次生成',
+        'aiEval_aiGenerateFailed':'AI生成失败，请稍后重试',
+        'aiEval_cropFailed':'裁剪失败，请重试',
+        'aiEval_coverSaved':'封面已设置',
+        'confirmRegenerateTestPaper':'是否重新生成试卷？',
+        'Import':'导入',
+        'aiEval_uploadOrFillScoringCriteria':'请上传附件或者填写评分标准内容',
+        'checkMonitorFaceRecognitionTips':'设置人脸识别比对不通过，不允许进入考试需开启学生电脑端考试需人脸识别设置',
+        'pleaseChoosePaper':'请选择试卷',
+        'taskFailed':'任务失败',
+        'repeatedlyClickTips':'请勿重复点击',
+        "selftestProgressTips": '自测试卷生成中，已完成',
+        "taskBusy": "任务正在加载中，请耐心等待，已完成",
+        'selectAll4': '全选',
+        'onlyClazzPublishTip': '当前仅可按班级发布',
+        'repeatedlyClickTips':'请勿重复点击',
+        'selectItem1':'请勾选条目',
+        'assignedSuccessfully': '分配成功',
+        'removeSuccess': '移除成功',
+        'createCourseInfo':'请输入课程名称',
+        'inputCreateTeacherTip1':'请输入教师名称',
+        'enterInfo':'确保输入信息完整',
+        'realNameInfo':'真实姓名为空',
+        'userNameInfo':'账号为空',
+        'updateExamTotalScoreSuccess':'修改成功，小题分数将重新平均分配',
+        'aiEval_answerEmpty':'作答内容不能为空',
+        'aiEval_forbidEmptyHref':'内容中禁止包含空链接（如 href="#"、href="##"、href=" " 等），请替换为有效链接或删除后重试！',
+        'aiEval_taskSubmittedCannotRun':'任务已提交，不能运行',
+        'aiEval_taskSubmittedCannotSave':'任务已提交，不能保存修改',
+        'aiEval_taskEvaluating':'任务正在评估中，请稍后重试',
+        'aiEval_keepLastAnswerContent':'学生作答保留上次作答内容',
+        'aiEval_savingNoRepeat':'正在保存中，请不要重复点击',
+        'saving': '正在保存...',
+        'aiEval_uploadCodeFileDesc':'仅支持{0}kb内的单个代码文件（{1}）上传，上传后将替换当前输入框中内容。',
+        'aiEval_uploadFileSizeExceed':'上传失败，当前文件大小超过{0}KB限制，请修改后重试',
+        'aiEval_editorNotReady':'编辑器未就绪，请稍后重试',
+        'aiEval_taskSubmittedCannotUpload':'任务已提交，不能上传文件',
+        'aiEval_notLatestAnswerStatus':'保存失败，当前作答状态已过期，请保留作答内容后刷新页面重试',
+        'aiEval_scoreValidateTip':'请输入0-100之间的整数',
+        'revoketip1':'确定撤销对',
+        'revoketip2':'作业的打回？',
+        'revokebatchtip1':'确定撤销对',
+        'revokebatchtip2':'等',
+        'revokebatchtip3':'人作业的打回？',
+        'terminalFeatureVerifyChooseTip':'请选勾选“单一设备特征锁定”',
+        'typeNameOverLength1':'题型名称长度不能超过',
+        'typeNameOverLength2':'个字符',
+        'chooseUpdateType': '请选择要修改为的题型',
+        'aiPaperStoreTip': '试卷入库后，其中 AI 生成的题目会同步至题库，建议检查题目准确性',
+        'completeTips': '批阅完成，没有下一份待批题目！',
+        'skipTips': '已批阅，不能跳过！',
+        'pywork': '待批',
+        'similarity': '相似度',
+        'aiEval_sim_classCheck': '班级内查重',
+        'aiEval_sim_aigcCheck': 'AIGC检测',
+        'aiEval_sim_all': '全部',
+        'aiEval_sim_currentAnswer': '当前作答',
+        'aiEval_sim_nthAnswerPrefix': '第',
+        'aiEval_sim_nthAnswerSuffix': '次作答',
+        'aiEval_sim_scorePrefix': '（',
+        'aiEval_sim_scoreSuffix': '分）',
+        'aiEval_sim_queryStatusFail': '查询查重状态失败',
+        'aiEval_sim_checkFailRetry': '查重失败，点击重试',
+        'aiEval_sim_networkFail': '网络请求失败',
+        'aiEval_sim_createTaskFail': '创建查重任务失败',
+        'aiEval_sim_networkFailRetry': '网络请求失败，请稍后重试',
+        'aiEval_sim_queryFail': '查询状态失败',
+        'aiEval_sim_loadResultFail': '加载查重结果失败',
+        'aiEval_sim_getDetailFail': '获取详情失败',
+        'aiEval_sim_queryAigcFail': '查询AIGC状态失败',
+        'aiEval_sim_detectFailRetry': '检测失败，点击重试',
+        'aiEval_sim_submitAigcFail': '提交AIGC检测任务失败',
+        'aiEval_sim_reportNotExist': '报告地址不存在',
+        'aiEval_sim_check': '查重',
+        'aiEval_sim_answerRecord': '作答记录',
+        'aiEval_sim_pleaseChoose': '请选择',
+        'aiEval_sim_pleaseInput': '请输入',
+        'aiEval_sim_filter': '筛选',
+        'aiEval_sim_classCheckDesc': '班级内查重：对该学生与已提交学生的答案进行两两对比',
+        'aiEval_sim_querying': '正在查询...',
+        'aiEval_sim_checking': '查重中...',
+        'aiEval_sim_startCheck': '开始查重',
+        'aiEval_sim_allResults': '全部结果',
+        'aiEval_sim_totalPrefix': '共',
+        'aiEval_sim_totalSuffix': '个',
+        'aiEval_sim_seqNo': '序号',
+        'aiEval_sim_compareStudent': '对比学生',
+        'aiEval_sim_studentSubmitTime': '对比学生提交时间',
+        'aiEval_sim_viewDetail': '查看详情',
+        'aiEval_sim_back': '返回',
+        'aiEval_sim_answerSuffix': '的答案',
+        'aiEval_sim_aigcDesc': 'AIGC检测：可快速、准确识别出学生答案中不同程度疑似AI生成内容',
+        'aiEval_sim_detectStudent': '检测学生：',
+        'aiEval_sim_submitTime': '本次作答提交时间：',
+        'aiEval_sim_detecting': '检测中...',
+        'aiEval_sim_aigcPercent': '疑似AIGC占比：',
+        'aiEval_sim_recheck': '再次查重',
+        'aiEval_sim_downloadReport': '下载AIGC检测报告',
+        'aiEval_sim_aigcDescShort': '（可快速、准确识别出学生答案中不同程度疑似AI生成内容）',
+        'aiEval_sim_detectAlt': 'AIGC检测',
+        'aiEval_sim_operation': '操作',
+        'checkPaperQuestionTips1': '该试卷下共',
+        'checkPaperQuestionTips2': '套子卷。各子卷类型、题型、题量、分值需保持一致',
+        'subvolume': '子卷',
+        'checkNumTips1': '请少于',
+        'checkNumTips2': '份子卷',
+        'firstTip': '已经是第一份了',
+        'lastTip': '已经是最后一份了',
+        'checkNumTips2': '份子卷',
+        'nameField1': '院系',
+        'nameField2': '专业',
+        'class': '班级',
+        'setFilter': '设置筛选项',
+        'reset': '重置',
+        'aiPractice_nextQuestion': '下一题',
+        'aiPractice_prevQuestion': '上一题',
+        'aiPractice_questionFeedback': '问题反馈',
+        'aiPractice_newPractice': '新建陪练',
+        'aiPractice_practiceRecord': '陪练记录',
+        'aiPractice_topicGenerate': '知识点出题',
+        'aiPractice_textGenerate': '文本出题',
+        'aiPractice_imageGenerate': '图片出题',
+        'aiPractice_more': '更多',
+        'aiPractice_questionScope': '出题范围',
+        'aiPractice_selectTopic': '选择本课知识点',
+        'aiPractice_questionSettings': '出题设置',
+        'aiPractice_gradeStage': '题目使用阶段',
+        'aiPractice_selectGradeTip': '请选择题目使用学段',
+        'aiPractice_direction': '题目方向',
+        'aiQuestion_selectDirectionTip': '请选择题目方向',
+        'aiQuestion_uploadAttachTip': '请上传出题附件',
+        'aiQuestionAttachMaxFiles': '最多添加 {0} 个文件（含图片）',
+        'aiQuestionImageSizeLimit': '单张图片不能超过 10MB，请选择 JPG、JPEG 或 PNG 图片。',
+        'aiPractice_knowledgeMode': '知识库模式',
+        'aiPractice_knowledgeModeTip': '开启后优先匹配课程知识库出题，更贴合课程内容',
+        'aiPractice_clearAll': '一键清空',
+        'aiPractice_parseTopic': '解析知识点',
+        'aiPractice_uploadTip': '点击上传或将文件拖动入此区域',
+        'aiPractice_selectImage': '选择图片',
+        'aiPractice_uploadLimit': '最多可上传5张图片，单张图片限制5MB',
+        'aiPractice_supportedFormat': '支持格式：jpeg, png, jpg, bmp',
+        'aiPractice_startPractice': '开始练习',
+        'aiPractice_search': '搜索',
+        'aiPractice_inputPlaceholder': '在此输入内容',
+        'aiPractice_image': '图片',
+        'aiPractice_send': '发送',
+        'aiPractice_aiEvaluationResult': 'AI 评估结果',
+        'aiPractice_summary': '总结',
+        'aiPractice_totalAnswer': '共作答',
+        'aiPractice_correct': '做对',
+        'aiPractice_scoreRate': '得分率',
+        'aiPractice_studySuggestion': '学习建议',
+        'aiPractice_resourceRecommendation': '资源推荐',
+        'aiPractice_video': '视频',
+        'aiPractice_document': '文档',
+        'aiPractice_change': '换一换',
+        'aiPractice_tip': '提示',
+        'aiPractice_confirm': '确定',
+        'aiPractice_cancel': '取消',
+        'aiPractice_expandedResources': '拓展资源',
+        'aiPractice_weakKnowledgePoints': '弱轻知识点',
+        'aiPractice_knowledgePoint': '知识点',
+        'aiPractice_masteryRate': '掌握率',
+        'aiPractice_notKnow': '不会',
+        'aiPractice_inputAnswerTip': '请在输入框输入你的答案并发送',
+        'aiPractice_incorrect': '不正确',
+        'aiPractice_correctAnswer': '你的答案是正确的，很棒！',
+        'aiPractice_rightAnswer': '正确答案',
+        'aiPractice_answerAnalysis': '答案解析',
+        'aiPractice_question': '疑问',
+        'aiPractice_askQuestionTip': '您是否有不理解的地方？如果有，请在下方输入问题；若没有，可以点继续',
+        'aiPractice_continue': '继续',
+        'aiPractice_endPractice': '结束陪练',
+        'aiPractice_practiceAgain': '再次练习',
+        'aiPractice_reviewConcepts': '复习概念：重新学习章节',
+        'aiPractice_expandedResourcesTip': '学习拓展资源：触类旁通深度掌握知识',
+        'aiPractice_practiceQuestionsTip': '练习题目：通过刷题来巩固知识',
+        'aiPractice_pleaseFillQuestionReq': '请填写出题要求',
+        'aiPractice_pleaseSelectTopicOrFill': '请选择知识点或填写出题要求',
+        'aiPractice_questionReqLimit': '出题要求不能超过{0}个字符',
+        'aiPractice_pleaseSelectTopicFirst': '请先选择知识点',
+        'aiPractice_inputCannotEmpty': '输入内容不能为空',
+        'aiPractice_copySuccess': '复制成功',
+        'aiPractice_operationFailed': '操作失败',
+        'aiPractice_formulaLoadFailed': '公式加载失败',
+        'aiPractice_topicLimit': '选择知识点不能超过{0}个',
+        'aiPractice_generatePracticeByTopic': '请根据这些知识点生成练习',
+        'aiPractice_keywordCannotEmpty': '关键字不能为空',
+        'aiPractice_unknownQuestionType': '未知题型',
+        'aiPractice_typeException': '类型异常',
+        'aiPractice_practiceLimit': '练题上限为{0}题，陪练已结束',
+        'aiPractice_loadFailed': '加载失败',
+        'aiPractice_imageLoadFailed': '图片加载失败',
+        'aiPractice_noRepeatUpload': '请不重复上传图片',
+        'aiPractice_fileFormatNotSupported': '文件格式不支持',
+        'aiPractice_maxUploadImages': '最多上传{0}张图片',
+        'aiPractice_imageSizeLimit': '图片大小不能超过{0}MB',
+        'aiPractice_uploading': '正在上传',
+        'aiPractice_uploadSuccess': '上传成功',
+        'aiPractice_uploadFailed': '上传失败',
+        'aiPractice_maxOneImage': '最多只能上传一张图片哦',
+        'aiPractice_questionNotFound': '题目不存在',
+        'aiPractice_weakPointsTitle': '以下是您掌握较为薄弱的知识点:',
+        'aiPractice_weakPointsTip': '(完成率 > {0}% 且掌握率 < {1}% 的为薄弱知识点)',
+        'aiPractice_generating': '生成中，请稍候...',
+        'aiPractice_practiceCountTip': '亲爱的同学，你作答了{0}题！是否需要结束练习，给大脑一些时间来消化知识？适当的休息能帮助你更好地掌握所学内容哦。',
+        'aiPractice_practiceCompleteTip': '太棒了！你已经完成了所有练习，快来看看本次陪练总结吧~',
+        'aiPractice_createQuestionFail': '出题失败，请刷新页面后重试',
+        'aiPractice_restTip': '亲爱的同学，你作答了{0}题！是否需要结束练习，给大脑一些时间来消化知识？适当的休息能帮助你更好地掌握所学内容哦。',
+        'aiPractice_practiceComplete': '太棒了！你已经完成了所有练习，快来看看本次陪练总结吧~',
+        'aiPractice_selectTopicOrFillReq': '请选择知识点或填写出题要求',
+        'aiPractice_inputNotEmpty': '输入内容不能为空',
+        'aiPractice_generatingPleaseWait': '生成中，请稍候...',
+        'aiPractice_thinking': '正在思考中...',
+        'aiPractice_keywordNotEmpty': '关键字不能为空',
+        'aiPractice_selectedImageCount': '已选择 {0} 张图片，最多上传 {1} 张图片',
+        'aiPractice_selectedTopicCount': '已选择 {0} 个知识点',
+        'aiPractice_pleaseEndPractice': '请先结束本次AI陪练',
+        'aiPractice_creatingQuestionNotEditable': '正在出题中，不可编辑',
+        'aiPractice_nextRoundEndPractice': '如果您想进行下一轮AI陪练，请先结束本次AI陪练',
+        'aiPractice_pleaseSelectTopic': '请先选择知识点',
+        'aiPractice_formulaSizeTooSmall': '公式区域最小尺寸不能小于14像素，当前：{0}×{1}',
+        'aiPractice_topicCountLimit': '选择知识点不能超过{0}个',
+        'aiPractice_score': '得分',
+        'aiPractice_scoreUnit': '分',
+        'aiPractice_fullScore': '满分',
+        'aiPractice_tipSelectTopic': '1.在左侧选择您想要练习的知识点',
+        'aiPractice_tipInputDirection': '1.在左侧输入您想要练习的方向，如：我想练习化学有机反应的练习题，比如加成反应',
+        'aiPractice_tipUploadImage': '1.在左侧上传您想要练习的知识点相关图片',
+        'aiPractice_parseTopicFailed': '解析知识点失败，请重试',
+        'aiPractice_unsupportedPracticeMode': '暂不支持该练习模式，请重新练习！',
+        'aiPractice_noMatchedTopicQuestion': '暂未匹配到该知识点相关题目，已结束陪练！',
+        'aiPractice_replyingPleaseWait': '回复中，请稍后操作',
+        'aiPractice_unknownError': '未知错误！',
+        'aiPractice_uploadFailedWithReason': '上传失败，{0}',
+        'aiPractice_imageMinSizeError': '图片最小尺寸不能小于14像素，当前：{0}×{1}。',
+        'aiPractice_networkError': '网络异常！',
+        'singleChoice': '单选题',
+        'aiPractice_multipleChoice': '多选题',
+        'aiPractice_blankFilling': '填空题',
+        'aiPractice_trueFalse': '判断题',
+        'shortAnswer': '简答题',
+        'groupScreenCutTips2': '设置允许电脑客户端切屏，需要至少勾选一个分卷，请确认操作',
+        'workFolderDeleteConfirm': '确定删除此文件夹？',
+        'workFolderRestoreConfirm': '确定还原此文件夹？',
+        'addfail': '添加失败',
+        'selectMoveFolder': '请选择要移动至的文件夹',
+        'aigcDetectionMode': '检测模式',
+        'aigcDetectionDescription': '（可快速、准确识别出学生答案中不同程度疑似AI生成内容）',
+        'aigcSuspectedRatio': '疑似AIGC占比',
+        'duplicateInvalidParams': '参数异常',
+        'duplicateRequestError': '请求异常',
+        'duplicateCheckFailed': '查重失败',
+        'duplicateCheckFailedWithReason': '查重失败（{0}）',
+        'duplicateCheckRetry': '重试',
+        'weipuReportDownloadFailed': '维普报告获取失败，请稍后重试',
+        'download': '下载',
+        'backobj': '已打回',
+        'networkError': '网络异常',
+        'pleaseChoose': '--请选择--',
+        'aigcCheckFailed': '检测失败',
+        'aigcChecking': '检测中',
+        'selectDuplicateClass': '请选择查重班级',
+        'dayaOnlyDuplicate': '仅大雅查重',
+        'aigcAndDayaDuplicate': 'AIGC检测和大雅查重',
+        'downloadAigcReport': '下载AIGC检测报告',
+        'deleteTestTips': '当前考试已发布补考，删除后学生补考成绩无法统计，是否删除？',
+        'submitScoreTips1': '当前考试为',
+        'submitScoreTips2': '的补考，原考试已删除，请在回收站还原后再提交成绩。',
+        'workOneDecimalTip': '小数点后只能保留一位',
+        'workPublishSelectedPeople': '已选 {0} 人',
+        'workPublishSelectedClasses': '已选 {0} 班',
+        'workPublishSelectedGroups': '已选 {0} 组',
+        'workPublishSelectedStudents': '已选 {0} 学生',
+        'workPublishStudentDataFailed': '请求学生数据失败',
+        'workPublishKeepAnswerBlocksNewQuestions': '重做保留作答记录时不允许重新出题',
+        'workPublishNewQuestionsBlocksKeepAnswer': '重做重新出题时不允许保留作答记录',
+        'workPublishEnableViewAfterSubmitFirst': '请先勾选允许学生提交后查看作业',
+        'workPublishPeerReviewBlocksHighestScore': '生生互评作业不允许取历史最高分',
+        'workPublishHighestScoreBlocksPeerReview': '取历史最高分作业不允许生生互评',
+        'workPublishDisableNoTeacherReviewFirst': '请先取消勾选主观题无需教师批阅',
+        'workPublishDisablePeerReviewFirst': '请先取消勾选生生互评',
+        'workPublishClaimedSettingLocked': '学生已领取作业，不支持修改此设置',
+        'workPublishEndTimeRequiredForSetting': '未选择结束时间，不支持修改此设置',
+        'workPublishClassLimit': '单次发放班级不能超过1000',
+        'workPublishSetStartTime': '请设置开始时间',
+        'workPublishStartBeforeNow': '开始日期不能小于当前日期',
+        'workPublishLateDeadlineBeforeEnd': '补交截止时间不能小于作业有效时间',
+        'workPublishInvalidRedoCount': '您输入的重做次数不正确',
+        'workPublishSelectRandomType': '请选择抽题类型',
+        'workPublishTopicRandomTooMany': '{0}抽题数不能大于知识点题目总数',
+        'workPublishTypeScoreTotalMismatch': '按题型抽题自定义分值总分需等于作业总分，作业总分100',
+        'workPublishTypeRandomTooMany': '{0}随机抽题数不能大于题型总数',
+        'workPublishEnterTypeScore': '请输入{0}分数',
+        'workPublishSetTypeRandomCount': '请设置{0}随机抽题数量',
+        'workPublishRandomSettingsTooLong': '随机出题设置超出长度',
+        'workPublishSetRandomCount': '请设置随机出题数量',
+        'workPublishRandomCountAtLeastTotal': '随机出题数不能大于或等于作业总题数{0}',
+        'workPublishSetRandomCountFirst': '请先设置随机出题数目',
+        'workPublishSetEndReminder': '请设置作业结束通知时间',
+        'workPublishReminderMax72': '最多提前72小时提醒',
+        'workPublishEndReminderBeforeDuration': '作业结束通知时间必须小于作业作答时长',
+        'workPublishSetSecondReminder': '请设置再次提醒时间',
+        'workPublishSecondReminderBeforeEnd': '再次提醒时间需小于结束提醒时间',
+        'workPublishSecondReminderMin1': '再次提醒时间不能小于1小时',
+        'workPublishSecondReminderMax72': '再次提醒时间不能大于72小时',
+        'workPublishPassScoreExceedsTotal': '及格标准不能大于满分{0}',
+        'workPublishEnterPeerCount': '请输入互评数量',
+        'workPublishEnterPeerEndTime': '请输入互评截止时间',
+        'workPublishSetWorkEndFirst': '请先设置作业截止时间',
+        'workPublishPeerStartAfterWorkEnd': '互评开始时间需大于作业截止时间',
+        'workPublishWeightMust100': '总权重必须等于100',
+        'workPublishWeightMax100': '总权重不能超过100',
+        'workPublishEnterCommentLength': '请输入学生批语字数要求',
+        'workPublishReviewerScoreAutoAdjusted': '未设置学生批阅得分，已取消学生批阅去掉最低分与最高分',
+        'workPublishPeerReviewConflict': '生生互评和主观题无需教师批阅设置冲突',
+        'workPublishSelectReviewTeacher': '请选择批阅教师',
+        'workPublishTemplateLimit': '已达模板数量上限（{0}），无法继续保存新模板',
+        'workPublishPublishing': '正在发布',
+        'workPublishTopicSettingsFailed': '知识点 {0} 设置未通过',
+        'workPublishScoreRangeBetween': '评分范围需在0-100之间',
+        'workPublishRedoMax100': '重做次数不能超过100次',
+        'workPublishSetEndReminderFirst': '请先设置结束前提醒时间',
+        'workPublishSaveTemplateFailed': '保存模板失败',
+        'workPublishTeacherDataFailed': '请求班级教师数据失败',
+        'workPublishReviewTeacherPlaceholder': '请输入批阅教师姓名',
+        'workPublishAfterSubmit': '学生提交后',
+        'workPublishAfterEnd': '作业结束后',
+        'workPublishAfterReview': '教师批阅后',
+        'workPublishUpdateFailed': '更新失败',
+        'workPublishGetTemplateFailed': '获取模板失败',
+        'workPublishDeleteFailed': '删除失败',
+        'qbankScoreRequired': '请输入分数',
+        'qbankScoreNumber': '分数必须是数字',
+        'qbankScorePositive': '分数必须大于0',
+        'qbankScoreScale': '分数最多保留{0}位小数',
+        'qbankScoreMax': '分数不能超过{0}',
+        'qbankScoreTotalMismatch': '小题分数合计与总分不一致',
+        'qbankScoreDistribution': '请调整总分或任选题数，使小题分数符合小数位规则',
+        'attachmentCommonGetDataFailed': '获取数据失败',
+        'attachmentCommonLoadDataFailed': '加载数据失败',
+        'attachmentCommonUploadError': '上传出错',
+        'uploading': '上传中',
+        'attachmentCommonMaxFiles': '最多支持选择{0}个文件',
+        'attachmentCommonFolderEmpty': '文件夹为空',
+        'attachmentCommonLoadChildrenFailed': '加载子节点失败',
+        'attachmentCommonCloudListFailed': '获取云盘列表失败',
+        'addGradientScoreTips': '最多添加10个梯度评分',
+        'reviewCompleteChoiceTip': '请您注意选择批阅类型，谨慎操作',
+        'reviewCompleteOnlySubmit': '仅提交批阅',
+        'reviewCompleteOnlySubmitDesc': '保存当前批阅结果，可继续修改',
+        'reviewCompleteFinish': '完成批阅',
+        'reviewCompleteFinishDesc': '确认批阅完成，需审批通过后才可修改',
+        'reviewCompleteLockedByQuestion': '已完成批阅并锁定，不支持按题批阅',
+        'reviewCompleteSuccess': '批阅已完成',
+        'reviewCompleteConfirmTip': '确认批阅完成后，如需修改，须提交复核审批，审批通过后方可重新批阅。确认继续？',
+        'reviewCompleteImportLocked': '已完成批阅并锁定，不支持导入成绩',
+        'reviewCompleteBatchScoreLocked': '已完成批阅并锁定，不支持批量打分',
+        'copySuccess': '已复制',
+        'copyError': '复制失败，请手动复制',
+        'shortcutSuccess': '已复制选中学生答案，评分框已收起',
+        'aiGeneratedPrefix': 'AI 一共为您生成了',
+        'aiGeneratedUnit': '道',
+        'autoAddKnowledge': '自动新增知识点',
+        'autoAddKnowledgeTip': '若导入的知识点在课程中不存在，系统将自动在课程内新增对应知识点',
+        'chapterNotSupportedTip': '暂不支持没有文本内容的章节，请重新选择',
+        'emptyAnswerConfirmTip': '答案为空，确定要{0}吗？',
+        'modifyVerb': '修改',
+        'addVerb': '添加',
+        'followTextRequired': '跟读文本不能为空',
+        'generateAgain': '再次出题',
+        'generateNow': '立即出题',
+        'importKeepFolder': '导入ti文件保留文件夹',
+        'noQuestionRecognized': '未识别到题目',
+        'noSchoolQbankTip': '暂无可使用的本校题库，请根据单位开通资源库并上传题目',
+        'noAvailableCourseTip': '\u6682\u65E0\u53EF\u4F7F\u7528\u7684\u8BFE\u7A0B',
+        'qbankFetchRemove': '\u79FB\u9664',
+        'qbankFetchNoChoice': '\u8BF7\u9009\u62E9\u9898\u76EE',
+        'qbankFetchSelectionLimit': '\u9009\u9898\u6570\u91CF\u6700\u591A {0} \u4E2A',
+        'qbankFetchLockedCourse': '\u4F60\u5DF2\u8BBE\u7F6E {0}\u8BFE\u7A0B\u9898\u5E93\u52A0\u5BC6\uFF0C\u8BBF\u95EE\u9700\u8981\u9A8C\u8BC1\u5B89\u5168\u5BC6\u7801',
+        'qbankFetchEmptyFileName': '\u6587\u4EF6\u540D\u4E3A\u7A7A',
+        'qbankFetchCollapse': '\u6536\u8D77',
+        'qbankFetchExpand': '\u5C55\u5F00',
+        'qbankFetchSelectAll': '\u5168\u9009',
+        'qbankFetchUnselectAll': '\u53D6\u6D88\u5168\u9009',
+        'qbankFetchNoContent': '\u6682\u65E0\u5185\u5BB9',
+        'optionalCountLimitTip': '选做小题数量必须小于该题的总小题数',
+        'plainTextImport': '纯文本导入',
+        'selectChapterTip': '请选择出题章节',
+        'selectMarkMode': '请选择批阅模式',
+        'selectQuestionTypeTip': '请选择题目类型',
+        'setClockHourTip': '请设置钟表{0}的时钟',
+        'setClockMinuteTip': '请设置钟表{0}的分钟',
+        'setClockPeriodTip': '请设置钟表{0}的时段',
+        'stopGenerate': '停止生成',
+        'updateSameQueImport': '导入重复题目更新原题',
+        'importResultBase': '共{0}条数据，成功导入{1}条',
+        'importResultFailedTi': '，失败导入{0}条，第{1}条未导入，请检查这些试题的格式是否正确',
+        'importResultFailed': '，失败导入{0}条，{1}未导入，请检查试题的格式是否正确',
+        'importResultSameChoiceTi': '，选项重复题目{0}条，第{1}条选项重复，我们将过滤选项重复题目',
+        'importResultSameChoice': '，选项重复题目{0}条，{1}选项重复，我们将过滤选项重复题目',
+        'importResultIgnoreTi': '，过滤题目{0}条，第{1}条内容重复或内容过长',
+        'importResultIgnore': '，过滤题目{0}条，{1}重复或内容过长',
+        'importResultIgnoreSuffix': '，我们将过滤这些题目',
+        'importResultIgnoreSuffixUpdate': '，其中重复题目已在原题基础上进行更新',
+        'importResultNoDir': '，失败题目{0}条，{1}条题目对应目录不存在，我们将过滤该题目',
+        'importFileFormatTip': '文件格式不支持',
+        'importLoadingLabel': '导入',
+        'minQuestionCountTip': '至少出 {0} 道',
+        'minTypeQuestionCountTip': '单个题型至少出 {0} 道',
+        'maxTypeQuestionCountTip': '单个题型出题数不能超过 {0} 道',
+        'maxTotalQuestionCountTip': '所有题型总出题数不能超过 {0} 道',
+        'minOptionCountTip': '选项数不能少于{0}个',
+        'maxOptionCountTip': '选项数不能超过{0}个',
+        "aiFeedbackDraftLimited": '暂存只保存已登记AI题的分数、批语和反馈决定。其他批阅修改请使用原保存或提交按钮。',
+        "aiFeedbackTitle": '学生反馈',
+        "aiFeedbackExpand": '展开',
+        "aiFeedbackCollapse": '收起',
+        "aiFeedbackQuestion": '题目记录 {0}',
+        "aiFeedbackFormalScore": '正式分数：{0}',
+        "aiFeedbackFormalComment": '正式批语：{0}',
+        "aiFeedbackOriginalScore": 'AI原始分数：{0}',
+        "aiFeedbackOriginalComment": 'AI原始批语：{0}',
+        "aiFeedbackStudentType": '反馈类型：{0}',
+        "aiFeedbackStudentContent": '学生反馈：{0}',
+        "aiFeedbackSubmittedAt": '反馈时间：{0}',
+        "aiFeedbackDraftHint": '暂存仅保存当前编辑题目的草稿。正式提交沿页面原提交按钮生效，未选择的反馈和未使用的草稿保留。',
+        "aiFeedbackHandleRequired": '请选择采纳或驳回',
+        "aiFeedbackScoreInvalid": '请输入有效的非负分数',
+        "aiFeedbackAction": '处理方式',
+        "aiFeedbackChoose": '暂不处理',
+        "aiFeedbackModify": '采纳反馈',
+        "aiFeedbackReject": '驳回反馈',
+        "aiFeedbackReasonOptional": '处理说明（选填）',
+        "aiFeedbackSaveDraft": '暂存草稿',
+        "aiFeedbackDraftSaved": '草稿已保存，正式分评和处理状态未变。',
+        "aiFeedbackStoredDraft": '已保存的草稿（尚未生效）',
+        "aiFeedbackUseDraft": '使用此草稿',
+        "aiFeedbackLeaveConfirm": '有尚未暂存或提交的编辑，请确认后离开。',
+        "aiFeedbackClosed": '该反馈已处理或暂不可处理。',
+        "aiFeedbackRequestFailed": '请求失败，请重试。',
+        "aiFeedbackLoading": '正在加载反馈…',
+        "aiFeedbackOpenAnswer": '打开完整作答以正式处理反馈',
+        "aiFeedbackPending": '待处理',
+        "aiFeedbackHandled": '已采纳',
+        "aiFeedbackIgnored": '已忽略',
+        "aiFeedbackAgree": '采纳',
+        "aiFeedbackIgnore": '忽略',
+        "aiFeedbackNoFeedback": '本题暂无学生反馈',
+        "aiFeedbackListTypeScore": '分数有误',
+        "aiFeedbackListTypeComment": '评语有误',
+        "aiFeedbackListTypeOther": '其他',
+        "aiFeedbackContentInvalid": '该条反馈内容异常，无法显示。',
+        "aiFeedbackImagePreview": '查看反馈图片',
+        "aiFeedbackLoadFailed": '反馈加载失败，请稍后重试。',
+        "aiFeedbackSaveFailed": '反馈保存失败，请刷新后核对。',
+        "aiFeedbackPermissionDenied": '无权批阅当前作答。',
+        "aiFeedbackPartialFailure": '正式成绩已按原流程保存，但反馈处理未保存成功，请刷新核对。',
+        "aiFeedbackOrdinarySubmitRequired": '请修改分数和批语，正式提交批阅后生效。',
+        "aiFeedbackScoreChangeSubmitRequired": '修改本题分数并提交整份批阅后，采纳才会生效。',
+        "examEntryConditionNumberTip": '请输入大于0的整数',
+        "examFaceIntervalInvalid": '人脸识别对比间隔仅支持填写2-99的整数',
+        "examSuperviseAsk": '系统将自动通知未交学生，督促其完成考试',
+        "examFromExam": '来自考试：',
+        "examCorrectAnswer": '正确答案：',
+        "examExcellentAnswer": '精品答案',
+        "teacherAnnotation": '教师批注',
+        "examDownloadProgressToast": '可前往下载中心查看进度并下载'
+    };
+</script>
+<div id="divbox" class="box">
+    <div class="content">
+        <input type="hidden" id="showForbidTip" value="0">
+        <input type="hidden" id="superstarClass" value="0">
+        <input type="hidden" id="tchPageHeader" value="-1">
+        <input type="hidden" id="stuPageHeader" value="-1">
+        <input type="hidden" id="loadStuJobInfo" value="true">
+        <input type="hidden" id="checkUserToken" value="2b38cf8c158a2dd553146e5df6af548b">
+        <input type="hidden" id="single" value="0">
+        <input type="hidden" id="courseType" value="1">
+        <input type="hidden" id="courseFolderId" value="0">
+        <input type="hidden" id="isFirefly" value="0">
+        <input type="hidden" id="from" value="">
+        <input type="hidden" id="sufeJoinCourseMode" value="false">
+        <input type="hidden" id="filterFid" value="">
+        <input type="hidden" id="jobTip" value="任务点进度">
+
+        <div class="main" style="min-height: 492px;">
+            <div class="course-tab">
+	                    <div class="tab-item current" id="myLearn" coursetype="1">
+我学的课	                    </div>
+	                    <div class="tab-item" id="myTeach" coursetype="0">
+我教的课	                    </div>
+            </div>
+            <div class="course-con">
+                <!--我教的课 ----start-->
+                <div class="course-list-con" style="    min-height: 700px;">
+                    <div class="btn_group tab_index_style" tabindex="-1" aria-hidden="true">
+
+                        <a tabindex="-1" aria-hidden="true" id="addCourse" class="jb_btn jb_btn_104 fs14 tab_index_style" href="http://www.fanya.chaoxing.com/schoolcourse/zixuan2?fid=1733" target="_blank">
+	                            <i class="PlusIcon">
+	                                <img src="/mooc2-ans/images/add.png">
+	                            </i>添加课程
+	                        </a>
+                            <a tabindex="-1" aria-hidden="true" class="add-folder btnBlue btn_104 fs14 tab_index_style" href="javascript:;" id="addFolder">新建文件夹</a>
+                        <div class="fr tab_index_style" tabindex="-1" aria-hidden="true">
+                            <div class="dataSearch fl tab_index_style" tabindex="-1" aria-hidden="true">
+                                <a tabindex="-1" aria-hidden="true" class="dataSearch_dele tab_index_style" href="javascript:"></a>
+                                <input tabindex="-1" aria-hidden="true" type="text" name="" value="" class="dataSearch_input fl tab_index_style" placeholder="搜索" id="searchInput">
+                                <span class="icon icon-search" id="searchBtn"></span>
+                            </div>
+                        </div>
+                        <a class="fr assistantBtn" href="https://stat2-ans.chaoxing.com/stat2-vue/studyPlanAssistant" target="_blank" style="">
+                            <span class="assistantBtn_text"><i></i>学习规划助手</span>
+                            <div class="assistantBtn_bulle">任务提醒 · 进度总览 · 薄弱诊断 · Al 学习规划</div>
+                        </a>
+                    </div>
+                    <div class="courselistArea" id="courselistArea"><!--无课程提示-->
+    <div class="null-data" style="display: none;">暂无课程</div>
+    <div class="path-box clear">
+        <ul class="breadcrumb fl" style="display:none;" id="courseNav">
+            <li><a href="javascript:void(0)" onclick="searchAllCourse()">全部课程</a></li>
+                <li></li>
+            <li class="active"></li>
+        </ul>
+    </div>
+
+    <div>
+        <div class="course-list" id="courseList">
+            <div id="stuTopCourseListDiv">
+            </div>
+
+            <div id="stuNormalCourseListDiv">
+                    <div class="course clearfix  learnCourse stu_158361941" info="158361941_570511780" roleid="stu_158361941" id="c_261465925">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="158361941">
+                            <input type="hidden" class="courseId" name="courseId" value="261465925">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=261465925&amp;clazzid=158361941&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/6ce77a10dd3268daa7ba6c93e5e76459/240_130c.jpg">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 261465925, 158361941, 570511780, 0)">移动到</li>
+                                    <li class="quit-course" onclick="quitTheCourse(this, '261465925', '158361941')">退课</li>
+                                    <li onclick="setCourseTop('261465925', '158361941','570511780', 1,1)">置顶</li>
+                                    <li class="more-box">
+                                        <i class="icon-move move-btn"></i>
+                                    </li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=261465925&amp;clazzid=158361941&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="人工智能应用基础">人工智能应用基础</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title="武汉职业技术学院大学生文化素质教育云平台">武汉职业技术学院大学生文化素质教育云平台</p>
+                            <p class="line2 color3" title="高源">高源</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_156232476" info="156232476_570511780" roleid="stu_156232476" id="c_267693806">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="156232476">
+                            <input type="hidden" class="courseId" name="courseId" value="267693806">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267693806&amp;clazzid=156232476&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/f817821bbf7af06b624e83b61a61ba8a/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267693806, 156232476, 570511780, 0)">移动到</li>
+                                    <li onclick="setCourseTop('267693806', '156232476','570511780', 1,1)">置顶</li>
+                                    <li class="more-box">
+                                        <i class="icon-move move-btn"></i>
+                                    </li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                        <div class="btm-cover clearfix">
+     <div class="fl l-txt">任务点进度: 34/34</div>
+     <div class="fr">
+     <div class="bar-box">
+          <div class="w-bar" style="width: 100%"></div>
+     </div>
+          <span class="bar-tip">100%</span>
+     </div>
+     </div></div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267693806&amp;clazzid=156232476&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="信息设计">信息设计</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="陈航平">陈航平</p>
+                                <p>开课时间：2026-09-30～2028-09-30</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_156171188" info="156171188_570511780" roleid="stu_156171188" id="c_267669616">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="156171188">
+                            <input type="hidden" class="courseId" name="courseId" value="267669616">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267669616&amp;clazzid=156171188&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/669ca80d6a0c5f74835bb936a41aabca/240_130c.jpg">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267669616, 156171188, 570511780, 0)">移动到</li>
+                                    <li onclick="setCourseTop('267669616', '156171188','570511780', 1,1)">置顶</li>
+                                    <li class="more-box">
+                                        <i class="icon-move move-btn"></i>
+                                    </li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                        <div class="btm-cover clearfix">
+     <div class="fl l-txt">任务点进度: 73/73</div>
+     <div class="fr">
+     <div class="bar-box">
+          <div class="w-bar" style="width: 100%"></div>
+     </div>
+          <span class="bar-tip">100%</span>
+     </div>
+     </div></div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267669616&amp;clazzid=156171188&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="信创产业导论">信创产业导论</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="项阳阳">项阳阳</p>
+                                <p>开课时间：2026-09-29～2028-09-29</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_155917502" info="155917502_570511780" roleid="stu_155917502" id="c_267565428">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="155917502">
+                            <input type="hidden" class="courseId" name="courseId" value="267565428">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267565428&amp;clazzid=155917502&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="https://p.cldisk.com/star4/be2c2fdefe407cc4ae0be5a45a77bb1c/origin.jpg">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267565428, 155917502, 570511780, 0)">移动到</li>
+                                    <li class="quit-course" onclick="quitTheCourse(this, '267565428', '155917502')">退课</li>
+                                    <li onclick="setCourseTop('267565428', '155917502','570511780', 1,1)">置顶</li>
+                                    <li class="more-box">
+                                        <i class="icon-move move-btn"></i>
+                                    </li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                        <div class="btm-cover clearfix">
+     <div class="fl l-txt">任务点进度: 264/264</div>
+     <div class="fr">
+     <div class="bar-box">
+          <div class="w-bar" style="width: 100%"></div>
+     </div>
+          <span class="bar-tip">100%</span>
+     </div>
+     </div></div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267565428&amp;clazzid=155917502&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="Python程序设计">Python程序设计</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="程琼">程琼</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_155698630" info="155698630_570511780" roleid="stu_155698630" id="c_267463082">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="155698630">
+                            <input type="hidden" class="courseId" name="courseId" value="267463082">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267463082&amp;clazzid=155698630&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/8725bfe47a8afe1d7731530418c5b71d/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267463082, 155698630, 570511780, 0)">移动到</li>
+                                    <li class="quit-course" onclick="quitTheCourse(this, '267463082', '155698630')">退课</li>
+                                    <li onclick="setCourseTop('267463082', '155698630','570511780', 1,1)">置顶</li>
+                                    <li class="more-box">
+                                        <i class="icon-move move-btn"></i>
+                                    </li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                        <div class="btm-cover clearfix">
+     <div class="fl l-txt">任务点进度: 29/29</div>
+     <div class="fr">
+     <div class="bar-box">
+          <div class="w-bar" style="width: 100%"></div>
+     </div>
+          <span class="bar-tip">100%</span>
+     </div>
+     </div></div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267463082&amp;clazzid=155698630&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="《大学英语进阶》第19期">《大学英语进阶》第19期</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="汪洋">汪洋</p>
+
+                        </div>
+                    </div>
+            </div>
+
+            <div id="isState">
+                    <div class="course clearfix  learnCourse stu_136553378" info="136553378_570511780" roleid="stu_136553378" id="c_242687214">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="136553378">
+                            <input type="hidden" class="courseId" name="courseId" value="242687214">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=242687214&amp;clazzid=136553378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/9174689c27d963269306ec804da8261b/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 242687214, 136553378, 570511780, 0)">移动到</li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                                            <a class="not-open-tip" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=242687214&amp;clazzid=136553378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+课程已结束                                            </a>
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=242687214&amp;clazzid=136553378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="图形叙事（信息版）">图形叙事（信息版）</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title="让数据会说话，图表会跳舞，简历会发光——卷得漂亮，美得有理！&nbsp;在这里，你不只是做图，而是给信息“整容+写剧本”：让枯燥数字讲段子，让非遗故事上热搜，让社会议题既清晰又有态度。课程采用“小项目练手&nbsp;+&nbsp;大项目冲奖”的双段式打法，前期轻松入门不劝退，后期直接对接专业竞赛，作品集+奖项+实战经验三连收割！&nbsp;技术？有！艺术？必须！文化深度？安排！">让数据会说话，图表会跳舞，简历会发光——卷得漂亮，美得有理！&nbsp;在这里，你不只是做图，而是给信息“整容+写剧本”：让枯燥数字讲段子，让非遗故事上热搜，让社会议题既清晰又有态度。课程采用“小项目练手&nbsp;+&nbsp;大项目冲奖”的双段式打法，前期轻松入门不劝退，后期直接对接专业竞赛，作品集+奖项+实战经验三连收割！&nbsp;技术？有！艺术？必须！文化深度？安排！</p>
+                            <p class="line2 color3" title="罗瑞兰">罗瑞兰</p>
+                                <p>开课时间：2025-12-18～2026-01-31</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_156739562" info="156739562_570511780" roleid="stu_156739562" id="c_267872389">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="156739562">
+                            <input type="hidden" class="courseId" name="courseId" value="267872389">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267872389&amp;clazzid=156739562&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/fee921aece7f3cb62c5f6a5962baadd0/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267872389, 156739562, 570511780, 0)">移动到</li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                                            <a class="not-open-tip" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267872389&amp;clazzid=156739562&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+课程已结束                                            </a>
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267872389&amp;clazzid=156739562&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="大学生健康教育">大学生健康教育</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title="复旦大学&nbsp;等">复旦大学&nbsp;等</p>
+                            <p class="line2 color3" title="闻玉梅&nbsp;彭裕文&nbsp;等">闻玉梅&nbsp;彭裕文&nbsp;等</p>
+                                <p>开课时间：2026-10-10～2026-12-10</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_156739378" info="156739378_570511780" roleid="stu_156739378" id="c_267862512">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="156739378">
+                            <input type="hidden" class="courseId" name="courseId" value="267862512">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267862512&amp;clazzid=156739378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/94ea68193c3a1400d10290e655afed46/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267862512, 156739378, 570511780, 0)">移动到</li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                                            <a class="not-open-tip" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267862512&amp;clazzid=156739378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+课程已结束                                            </a>
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267862512&amp;clazzid=156739378&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="劳动教育广场">劳动教育广场</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="通识教育广场">通识教育广场</p>
+                                <p>开课时间：2026-10-10～2026-12-10</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_156738776" info="156738776_570511780" roleid="stu_156738776" id="c_267857140">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="156738776">
+                            <input type="hidden" class="courseId" name="courseId" value="267857140">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="570511780">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267857140&amp;clazzid=156738776&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/f01bc30632e023f83b3e8879cdeea2c7/240_130c.jpg">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 267857140, 156738776, 570511780, 0)">移动到</li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                                            <a class="not-open-tip" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267857140&amp;clazzid=156738776&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+课程已结束                                            </a>
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=267857140&amp;clazzid=156738776&amp;cpi=570511780&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="军事理论（同济大学版）">军事理论（同济大学版）</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title="同济大学">同济大学</p>
+                            <p class="line2 color3" title="张国清">张国清</p>
+                                <p>开课时间：2026-10-10～2026-12-10</p>
+
+                        </div>
+                    </div>
+                    <div class="course clearfix  learnCourse stu_150894730" info="150894730_562866832" roleid="stu_150894730" id="c_265626190">
+                        <div class="course-cover">
+                            <input type="hidden" class="clazzId" name="clazzId" value="150894730">
+                            <input type="hidden" class="courseId" name="courseId" value="265626190">
+                            <input type="hidden" class="role" name="role" value="0">
+                            <input type="hidden" class="curPersonId" value="562866832">
+                                        <a href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=265626190&amp;clazzid=150894730&amp;cpi=562866832&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+                                            <img src="http://p.ananas.chaoxing.com/star4/3a7c4e2929905646967168696f78ff01/240_130c.png">
+                                        </a>
+
+
+                            <ul class="hanlde-list">
+                                <li class="move-to" onclick="openMovePop(this, 265626190, 150894730, 562866832, 0)">移动到</li>
+                            </ul>
+
+                            <!--智慧课程标签-->
+                            <div class="wisdomBtn" style="display: none;"></div>
+
+                                            <a class="not-open-tip" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=265626190&amp;clazzid=150894730&amp;cpi=562866832&amp;ismooc2=1&amp;v=2" target="_blank" tabindex="-1" style="outline: none;">
+课程已结束                                            </a>
+                        </div>
+
+                        <div class="course-info">
+                            <h3 class="inlineBlock">
+                                            <a class="color1" href="https://mooc1.chaoxing.com/visit/stucoursemiddle?courseid=265626190&amp;clazzid=150894730&amp;cpi=562866832&amp;ismooc2=1&amp;v=2" target="_blank">
+                                                <span class="course-name overHidden2" style="word-break: break-all;" title="大学生安全教育（2026）">大学生安全教育（2026）</span>
+                                                <i class="icon-news"></i>
+                                            </a>
+                            </h3>
+                                <p class="margint10 line2 color2" title=""></p>
+                            <p class="line2 color3" title="安全教育教师">安全教育教师</p>
+
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+<!--课程列表 end-->
+
+<script>
+
+    function checkSuperClassStatus(courseId, classId) {
+        $.ajax({
+            type : "get",
+            url : "/mooc2-ans/visit/checksuperclassstatus",
+            data : {
+                courseId : courseId,
+                clazzId : classId
+            },
+            dataType : "json",
+            success : function(data){
+                if(data.status){
+                    location.href = "ChaoxingClassroomPc://open_type=openMeeting&courseId=" + courseId + "&classId=" + classId + "&browser_uid=" + userId + "&ut=s";
+                }else{
+                    alert("该班级暂无在线课堂。");
+                }
+            }
+        })
+
+    }
+</script></div>
+
+                    <!--文件夹列表-->
+                    <ul class="file-list" id="fileList">
+                    </ul>
+
+                </div>
+            </div>
+            <div class="archiveCourseBtn">
+                <a href="/mooc2-ans/visit/archivecourse/teacher" class="fl btn-handle icon-gd color5" style="display: none;" id="deletedCourse">已删除课程</a>
+                <a href="/mooc2-ans/visit/archivecourse/student" class="fl btn-handle icon-clock3 color5" style="" id="endCourse">已结束课程</a>
+                <a href="/mooc2-ans/visit/getdropclazzlist" class="fl btn-handle icon_dropclazz color5 courseOperationBtn" style="margin-left: 30px;" id="dropCourseListHref">已退课课程</a>
+            </div>
+        </div>
+    </div>
+    <div class="floatLayer" id="to_top" style="z-index:1000;position: fixed;_position: absolute;_top: expression(eval(document.documentElement.scrollTop+document.documentElement.clientHeight-this.offsetHeight-(parseInt(this.currentStyle.marginTop, 10)||0)-(parseInt(this.currentStyle.marginBottom, 10)||0)));right: 30px;bottom:0px;">
+                <div class="update-notice">
+                    <a href="//mooc2-ans.chaoxing.com/mooc2-ans/visit/announcement" target="_blank" onclick="$('.mark-red-hander').hide()">
+                        <img src="//mooc-res2.chaoxing.com/mooc2-ans/images/courselist/publicnotice.png">
+                        <span>更新公告</span>
+                        <i id="showRedPoint" style="display: none" class="mark-red mark-red-hander"></i>
+                    </a>
+                    <div id="showRedTip" style="display: none" class="notice-tip mark-red-hander">
+                        <p class="color-white fs14">发现新版本</p>
+                    </div>
+                </div>
+                <a href="https://mooc1.chaoxing.com/zt/216847184.html" target="_blank">
+                        <img src="//mooc-res2.chaoxing.com/mooc2-ans/images/courselist/usehelp2.png">
+                        <span>使用帮助</span>
+
+                </a>
+                    <a href="javascript:;" id="goTop" style="display: none;" onclick="$('html,body').animate({scrollTop:0},600);">
+            <img src="//mooc-res2.chaoxing.com/mooc2-ans/images/courselist/backtop.png">
+            <span>返回顶部</span>
+        </a>
+    </div>
+</div>
+<script type="text/javascript" src="/mooc2-ans/js/iframeResizer.contentWindow.min.js"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/jquery.min.js"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/jquery.nicescroll.min.js"></script><script src="/mooc2-ans/js/courselist/sortable.min.js"></script>
+<script type="text/javascript" src="/mooc2-ans/js/statistic/lib/layui-v2.5.4/layui/layui.js"></script>
+<script type="text/javascript" src="/mooc2-ans/js/courselist/courseEvent.js?v=2026-0720-0943"></script>
+<script type="text/javascript" src="/mooc2-ans/js/tcmanage/lib/cropper/cropper.js"></script>
+<script type="text/javascript" src="/mooc2-ans/js/courselist/selectBox.js"></script>
+<script type="text/javascript" src="/mooc2-ans/js/common.js?v=2023-0606-1826"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/common.js?v=2023-0707-0033"></script>
+<script type="text/javascript" src="/mooc2-ans/js/courselist/poptoast.js?v=2020-0625-1719"></script>
+<script type="text/javascript" src="//mooc-res2.chaoxing.com/mooc2-ans/js/common/poplayout.js?v=2023-0707-0033"></script>
+<script type="text/javascript" src="/mooc2-ans/js/courseJobInfo.js?v=2023-0316-2000"></script>
+<script type="text/javascript" src="/mooc2-ans/js/courselist/course.js?v=2025-0811-1929"></script>
+<script>
+    $(document).ready(function (){
+
+        $.ajax({ //一个Ajax过程
+            type: "get", //以get方式与后台沟通
+            url : "/mooc2-ans/visit/version-status",
+            dataType: 'json',//返回的值
+            data: {
+            },
+            success: function (data) {//如果调用成功
+                if (data.status) {
+                    if (data.newVersionStatus) {
+                        try{
+                            $(window.parent.document.body).find("#showRedPoint").attr("style", "");
+                            $(window.parent.document.body).find("#showRedTip").attr("style", "");
+                        }catch (e) {
+                            $("#showRedPoint").attr("style", "");
+                            $("#showRedTip").attr("style", "")
+                        }
+
+                    }
+                }
+            }
+
+        });
+
+        $(".course-tab .current").click();
+
+        var top1= $('#goTop', document);
+        var  backToTopFun = function() {
+            try {
+                var st = $(document).scrollTop();
+                (st > 0)? top1.show(): top1.hide();
+            } catch (e) {
+            }
+        };
+        $(document).bind("scroll", backToTopFun);
+    })
+	function toOldCourseList(){
+	    var url =  "https://mooc1.chaoxing.com/visit/interaction?clearLocalStorage=1";
+	    window.location.href = url;
+	}
+    function openSufeAddCourse() {
+        if ($("#from").val() == "portal") {
+            open({
+                weburl: "http://www.fanya.chaoxing.com/schoolcourse/zixuan2?fid=1733",
+                width: 640,
+                height: 400
+            });
+            return;
+        }
+        var popupUrl = "http://www.fanya.chaoxing.com/schoolcourse/zixuan2?fid=1733";
+        var popupOrigin = new URL(popupUrl, window.location.href).origin;
+        var popupFrame;
+        var popupIndex;
+        function onSufeAddCourseMessage(event) {
+            if (!popupFrame || event.source !== popupFrame.contentWindow || event.origin !== popupOrigin || !event.data) {
+                return;
+            }
+            if (event.data.type === "portal-close-messagebox") {
+                layer.close(popupIndex);
+            } else if (event.data.type === "portal-update-messagebox") {
+                var heightMatch = /height:\s*(400|520|528)px/.exec(event.data.customStyle || "");
+                if (heightMatch) {
+                    var height = 400;
+                    layer.style(popupIndex, {
+                        width: '640px',
+                        height: height + 'px',
+                        top: Math.max(0, (window.innerHeight - height) / 2) + 'px'
+                    });
+                }
+            }
+        }
+        window.addEventListener("message", onSufeAddCourseMessage);
+        popupIndex = layer.open({
+            type: 2,
+            title: false,
+            closeBtn: 0,
+            shadeClose: true,
+            area: ['640px', '400px'],
+            content: popupUrl,
+            success: function (layero) {
+                popupFrame = layero.find('iframe')[0];
+            },
+            end: function () {
+                window.removeEventListener("message", onSufeAddCourseMessage);
+            }
+        });
+    }
+    function alertTips(){
+        alert("访问高峰时段，此功能暂时关闭");
+    }
+    $("#myLearn").click(function() {
+        $("#myTeach").removeClass("current");
+        $(this).addClass("current");
+        if ($("#sufeJoinCourseMode").val() == "false") {
+            $("#addFolder").show();
+        }
+        $("#courseNav").hide();
+        $("#newCourse").hide();
+        $("#addCourse").show();
+        $("#endCourse").show();
+        $("#dropCourseListHref").show();
+        $("#deletedCourse").hide();
+        $(".assistantBtn").show();
+        var courseType = $(this).attr("courseType");
+        $("#courseType").val(courseType);
+        updateCourseLevelFilterVisibility();
+        $("#courseFolderId").val(0);
+        ajaxGetCourseList();
+    })
+    $("#myTeach").click(function() {
+        $("#myLearn").removeClass("current");
+        $(this).addClass("current");
+        if ($("#sufeJoinCourseMode").val() == "false") {
+            $("#addFolder").show();
+        }
+        $("#courseNav").hide();
+        $("#newCourse").show();
+        $("#addCourse").hide();
+        $("#endCourse").hide();
+        $("#dropCourseListHref").hide();
+        $("#deletedCourse").show();
+        $(".assistantBtn").hide();
+        var courseType = $(this).attr("courseType");
+        $("#courseType").val(courseType);
+        updateCourseLevelFilterVisibility();
+        $("#courseFolderId").val(0);
+        ajaxGetCourseList();
+    })
+    function updateCourseLevelFilterVisibility() {
+        $("#courseLevelFilter").toggle($("#courseType").val() == 0 && $("#myTeach").hasClass("current"));
+    }
+    updateCourseLevelFilterVisibility();
+    if ($("body").width() < 1000) {
+        $(".content .main").css("min-width", "920px");
+    }
+
+    var normalBeginIndex = "";
+    var topBeginIndex = "";
+
+    var stuNormalBeginIndex = "";
+    var stuTopBeginIndex = "";
+
+    function ajaxGetCourseList(){
+
+        var courseFolderId = $("#courseFolderId").val();
+        var courseType = $("#courseType").val();
+        var superstarClass = $("#superstarClass").val();
+        var query = $("#searchInput").val();
+        var single = $("#single").val();
+        var filterFid = $("#filterFid").val();
+        var from = $("#from").val();
+        var pageHeader = $("#tchPageHeader").val();
+        if(courseType == 1){
+            pageHeader = $("#stuPageHeader").val();
+        }
+        var isFirefly =0;
+        if ($("#isFirefly").val() == "1"){
+            isFirefly = 1;
+        }
+
+
+        $.ajax({
+            url : "/mooc2-ans/visit/courselistdata",
+            type : "post",
+            data : {
+                courseType : courseType,
+                courseFolderId : courseFolderId,
+                query : query,
+                pageHeader : pageHeader,
+                single : single,
+                superstarClass : superstarClass,
+                isFirefly : isFirefly,
+                courseLevelLabelId : courseType == 0 ? ($("#courseLevelLabelId").val() || 0) : 0,
+                fid : filterFid,
+                from : from
+            },
+            dataType : "html",
+            success : function(data){
+                if(typeof requestArray != "undefined") {
+                    requestArray = [];
+                }
+
+                $("#courselistArea").empty();
+                $("#courselistArea").html(data);
+                if (courseType == 0 && ($("#sufeJoinCourseMode").val() == "true" || "false" == "true")) {
+                    var courseHandles = $("#courselistArea .teachCourse .hanlde-list");
+                    courseHandles.find(".endcourse, .archive, .move-to, [onclick^='deleteCourse']").remove();
+                    courseHandles.find(".more-box").filter(function () {
+                        return $(this).find(".more-btns span, .move-btn").length == 0;
+                    }).remove();
+                }
+                updateToCourseUrl();
+                getLayer();
+                if(courseType == 1){
+                    loadJobFinishProgress();
+                }
+
+                if(courseFolderId == 0){
+                    $("#fileList").show();
+                    if ($("#sufeJoinCourseMode").val() == "false") {
+                        $("#addFolder").show();
+                    }
+                }else{
+                    $("#fileList").hide();
+                    $("#addFolder").hide();
+                }
+
+                if($("#courseList").find(".course").length == 0){
+                    if($("#fileList").find("li").length == 0 || $("#fileList").css("display") == "none"){
+                        $(".null-data").show();
+                    }
+                }
+
+                try {
+                    if(courseType == 1){
+                        Sortable.create(
+                                document.getElementById('stuNormalCourseListDiv'),
+                                {
+                                    animation: 200,
+                                    // 可拖拽的元素
+                                    handle: '.move-btn',
+                                    group: 'stuNormalCourseListDiv',
+                                    onStart: function (evt) {
+                                        stuNormalBeginIndex = queryBeginIndex("#stuNormalCourseListDiv .learnCourse",evt,stuNormalBeginIndex);
+                                    },
+                                    //拖动结束
+                                    onEnd: function (evt) {
+                                        onEndFunc(evt.item,stuNormalBeginIndex,"#stuNormalCourseListDiv .learnCourse");
+                                        stuNormalBeginIndex = "";
+                                    }
+                                }
+                        );
+
+                        Sortable.create(
+                                document.getElementById('stuTopCourseListDiv'),
+                                {
+                                    animation: 200,
+                                    // 可拖拽的元素
+                                    handle: '.move-btn',
+                                    group: 'stuTopCourseListDiv',
+                                    onStart: function (evt) {
+                                        stuTopBeginIndex = queryBeginIndex("#stuTopCourseListDiv .learnCourse",evt,stuTopBeginIndex);
+                                    },
+                                    //拖动结束
+                                    onEnd: function (evt) {
+                                        onEndFunc(evt.item,stuTopBeginIndex,"#stuTopCourseListDiv .learnCourse");
+                                        stuTopBeginIndex = "";
+                                    }
+                                }
+                        );
+                    }else {
+                        Sortable.create(
+                                document.getElementById('normalCourseListDiv'),
+                                {
+                                    animation: 200,
+                                    // 可拖拽的元素
+                                    handle: '.move-btn',
+                                    group: 'normalCourseListDiv',
+                                    onStart: function (evt) {
+                                        normalBeginIndex = queryBeginIndex("#normalCourseListDiv .teachCourse",evt,normalBeginIndex);
+                                    },
+                                    //拖动结束
+                                    onEnd: function (evt) {
+                                        onEndFunc(evt.item,normalBeginIndex,"#normalCourseListDiv .teachCourse");
+                                        normalBeginIndex = "";
+                                    }
+                                }
+                        );
+
+                        Sortable.create(
+                                document.getElementById('topCourseListDiv'),
+                                {
+                                    animation: 200,
+                                    // 可拖拽的元素
+                                    handle: '.move-btn',
+                                    group: 'topCourseListDiv',
+                                    onStart: function (evt) {
+                                        topBeginIndex = queryBeginIndex("#topCourseListDiv .teachCourse",evt,topBeginIndex);
+                                    },
+                                    //拖动结束
+                                    onEnd: function (evt) {
+                                        onEndFunc(evt.item,topBeginIndex,"#topCourseListDiv .teachCourse");
+                                        topBeginIndex = "";
+                                    }
+                                }
+                        );
+                    }
+                } catch (e) {
+                    console.log(e)
+                }
+            }
+        })
+    }
+
+    function queryBeginIndex(divId,evt,index) {
+        var allArray = [];
+        $(divId).each(function () {
+            var courseId = $(this).find(".courseId").val();
+            var personId = $(this).find(".curPersonId").val();
+            var clazzId = $(this).find(".clazzId").val();
+            allArray.push(courseId + "_" + personId + "_" + clazzId);
+        });
+
+        var targetIndex = -1;
+        var curId = $(evt.item).find(".courseId").val();
+        for (var i=0; i < allArray.length; i++) {
+            var courseId = allArray[i].split("_")[0];
+            if(parseInt(curId) === parseInt(courseId)) {
+                targetIndex = i;
+            }
+        }
+
+        if(targetIndex === index){
+            return -1;
+        }else {
+            return targetIndex;
+        }
+    }
+
+    function onEndFunc(item, beginIndex, selectId) {
+        try {
+            var allArray = [];
+            var endId = $(item).find(".courseId").val();
+
+            $(selectId).each(function () {
+                var courseId = $(this).find(".courseId").val();
+                var personId = $(this).find(".curPersonId").val();
+                var clazzId = $(this).find(".clazzId").val();
+                allArray.push(courseId + "_" + personId + "_" + clazzId);
+            });
+
+            var endIndex = -1;
+            for (var i=0; i < allArray.length; i++) {
+                var courseId = allArray[i].split("_")[0];
+
+                if(parseInt(endId) === parseInt(courseId)) {
+                    endIndex = i;
+                }
+            }
+
+            if(endIndex < 0 && beginIndex < 0) {
+                return;
+            }
+
+            if(beginIndex > endIndex){
+                var temp = beginIndex;
+                beginIndex = endIndex;
+                endIndex = temp;
+            }
+
+            if (beginIndex === -1 || endIndex === -1 || beginIndex === endIndex) {
+                return;
+            }
+
+            var moveCourseIds = allArray.slice(beginIndex, endIndex +1);
+            var firstPrev = "";
+            if(beginIndex > 0) {
+                firstPrev = allArray[beginIndex - 1];
+            }
+
+            var endNext = "";
+            if(endIndex < (allArray.length - 1)) {
+                endNext = allArray[endIndex + 1];
+            }
+
+            sortCourse(allArray, moveCourseIds, firstPrev, endNext)
+        } catch (e) {
+            console.log(e)
+        }
+    }
+
+    function sortCourse(allArray, moveCourseIds, firstPrev, endNext) {
+        var catalogId = $("#courseFolderId").val();
+        $.ajax({
+            url: "/mooc2-ans/mycourse/sort-course",
+            type: "post",
+            data: {
+                "allCourseIds": allArray.join(","),
+                "moveCourseIds": moveCourseIds.join(","),
+                "firstPrev": firstPrev,
+                "endNext": endNext,
+                "catalogId": catalogId
+            },
+            dataType: "json",
+            success: function (data) {
+                if(data.status == false) {
+                    $.toast({type: 'failure', content: data.msg});
+                }
+            }
+        });
+    }
+
+    //搜索框支持enter键搜索
+    $('#searchInput').on('keydown', function(e){
+        if (e.which === 13) {
+            if($(this).val() === "") {
+                searchAllCourse();
+            } else {
+                searchPartCourseList();
+            }
+        }
+    });
+
+    //搜索展示全部课程
+    function searchAllCourse() {
+        $("#courseFolderId").val(0)
+        $("#courseNav").hide();
+        $("#searchInput").val("");
+        if ($("#sufeJoinCourseMode").val() == "false") {
+            $("#addFolder").show();
+        }
+        $("#fileList").show();
+        ajaxGetCourseList();
+    }
+
+    //搜索展示部分课程
+    function searchPartCourseList() {
+        var searchName = $("#searchInput").val();
+        if (searchName == "") {
+            searchAllCourse();
+        } else {
+            $("#fileList").hide();
+            $("#nullCourse").hide();
+            ajaxGetCourseList();
+        }
+    }
+
+    $('#searchInput').on('input', function(){
+        var thisVal = $(this).val();
+        var dataSearchDeleteEle = $(".dataSearch_dele");
+        if(thisVal === ""){
+            dataSearchDeleteEle.hide()
+        } else{
+            dataSearchDeleteEle.show()
+        }
+    });
+
+    $('.dataSearch_dele').on('click', function(){
+        $("#searchInput").val("");
+        $(this).hide();
+        searchAllCourse();
+    });
+
+    $("#searchBtn").click(function (){
+        searchPartCourseList();
+    })
+
+    if ($("#courseLevelSelector").length) {
+        var courseLevelOptions = [];
+        $("#courseLevelOptions option").each(function () {
+            courseLevelOptions.push({id: $(this).val(), texts: $(this).text()});
+        });
+        $.zSelect({
+            ele: "#courseLevelSelector",
+            text: "texts",
+            selectedId: 0,
+            data: courseLevelOptions,
+            selected: function (data) {
+                $("#courseLevelLabelId").val(data.id);
+                ajaxGetCourseList();
+            }
+        });
+    }
+
+    function updateToCourseUrl(){
+        if(document.domain.indexOf('chaoxing.com') >= 0){
+            $('.teachCourse').each(function(){
+                var aArr = $(this).find("a");
+                for (var i = 0, len = aArr.length; i < len; i++) {
+                    var href = aArr.eq(i).attr("href");
+                    if (undefined != href) {
+                        if (href.indexOf('http:') != -1) {
+                            href = href.replace("http:", "https:");
+                            $(this).find("a").eq(i).attr("href", href);
+                        }
+                    }
+                }
+            });
+            $('.learnCourse').each(function(){
+                var lcArr = $(this).find("a");
+                for (var j = 0, len = lcArr.length; j < len; j++) {
+                    var href = lcArr.eq(j).attr("href");
+                    if (undefined != href) {
+                        if (href.indexOf('http:') != -1) {
+                            href = href.replace("http:", "https:");
+                        }
+                        $(this).find("a").eq(j).attr("href", href);
+                    }
+                }
+            });
+        }
+    }
+
+    //进入文件夹的操作
+    function intoFolder(courseFolderId){
+        $("#courseFolderId").val(courseFolderId);
+
+
+        ajaxGetCourseList();
+    }
+
+
+    function getFileCourseList(obj, id, name) {
+        intoFolder(id)
+    }
+
+</script>
+
+
+</body></html>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  新图标是一张位图（3D 的 X + smart 字样），所以不再用矢量图，
+  背景层是模糊过的同一张图，前景层是缩进安全区的原图。
+  没有 monochrome：给单色主题图标用会变成一个纯色块，不如不给。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>

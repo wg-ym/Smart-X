@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  rawdump：导出同步原始数据（分享给开发者核对字段）。
+  updates：检查更新时下载到的 APK，交给系统安装器安装。
+  只暴露这两个子目录，不要把整个外部私有目录暴露出去。
+-->
+<paths>
+    <external-files-path
+        name="rawdump"
+        path="rawdump/" />
+    <external-files-path
+        name="updates"
+        path="updates/" />
+</paths>

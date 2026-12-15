@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Smart X</string>
+    <string name="login_title">登录学习通</string>
+    <string name="tab_schedule">课表</string>
+    <string name="tab_today">今日</string>
+    <string name="tab_settings">设置</string>
+    <string name="action_login">登录学习通</string>
+    <string name="action_sync">同步课表</string>
+    <string name="action_logout">退出登录</string>
+    <string name="not_logged_in_title">还没登录学习通</string>
+    <string name="not_logged_in_desc">登录后就能自动获取你的课表和上课提醒。账号密码只在你自己的手机上输入，App 不会保存。</string>
+    <string name="reminder_channel_name">上课提醒</string>
+    <string name="reminder_channel_desc">上课前提醒你准备去教室</string>
+    <string name="todo_channel_name">待办提醒</string>
+    <string name="todo_channel_desc">到点提醒你自己建的任务</string>
+</resources>
